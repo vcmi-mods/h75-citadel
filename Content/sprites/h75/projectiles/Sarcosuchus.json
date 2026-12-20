@@ -1,0 +1,19 @@
+{
+	"basepath": "h75/projectiles/Sarcosuchus/",
+	"sequences": [
+		{
+			"group": 0,
+			"frames": [
+				"a+90.png",
+				"a+60.png",
+				"a+45.png",
+				"a+30.png",
+				"a+00.png",
+				"a-30.png",
+				"a-45.png",
+				"a-60.png",
+				"a-90.png"
+			]
+		}
+	]
+}

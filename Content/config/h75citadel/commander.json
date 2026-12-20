@@ -1,0 +1,96 @@
+{
+	"h75CitCommander": {
+		"name": {
+			"singular": "Toad Elder",
+			"plural": "Toad Elders"
+		},
+		"description": "The Toad Elder is the commander of Citadel heroes, an old toad in a tall crown of gold and green, older than the first stone steps. It floats cross-legged above the marsh, lost in meditation, and recites the sayings of Ylath, the Dragon of Air, bringing luck and healing to those beside it. It also calls packs of little Marsh Runners. It neither walks nor leaps: it finishes a saying and is already somewhere else.",
+		"faction": "h75Citadel",
+		"level": 0,
+		"special": true,
+		"excludeFromRandomization": true,
+		"cost": {
+			"gold": 550
+		},
+		"speed": 5,
+		"hitPoints": 50,
+		"attack": 5,
+		"defense": 5,
+		"damage": {
+			"min": 8,
+			"max": 16
+		},
+		"doubleWide": false,
+		"fightValue": 810,
+		"aiValue": 866,
+		"growth": 1,
+		"shots": 0,
+		"graphics": {
+			"animation": "h75/CitPriestHero/battle.json",
+			"iconLarge": "h75/CitPriestHero/iconLarge.png",
+			"iconSmall": "h75/CitPriestHero/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 58,
+					"upperY": -93,
+					"middleX": 69,
+					"middleY": -73,
+					"lowerX": 12,
+					"lowerY": -24
+				},
+				"attackClimaxFrame": 7,
+				"projectile": "h75/projectiles/CitElder.json"
+			}
+		},
+		"sound": {
+			"attack": "h75/citadel/IronRidge_attack",
+			"shoot": "h75/citadel/Idolater_shoot",
+			"wince": "h75/citadel/IronRidge_wince",
+			"killed": "h75/citadel/IronRidge_killed",
+			"move": "h75/citadel/IronRidge_move",
+			"startMoving": "TELPTOUT",
+			"endMoving": "TELPTIN"
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"teleport": {
+				"type": "FLYING",
+				"subtype": "movementTeleporting",
+				"icon": "h75/abilities/h75CitTeleport",
+				"description": "{Teleport}\nMoves in an instant to a free hex within its Speed, past obstacles and troops."
+			},
+			"castsAmount": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"spellpower": {
+				"type": "CREATURE_SPELL_POWER",
+				"val": 100
+			},
+			"canCast": {
+				"type": "SPELLCASTER",
+				"subtype": "cure",
+				"val": 3
+			}
+		}
+	}
+}

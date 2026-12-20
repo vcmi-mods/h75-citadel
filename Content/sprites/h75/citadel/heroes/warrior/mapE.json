@@ -1,0 +1,11 @@
+{
+	"basepath": "h75/citadel/heroes/warrior/mapE/",
+	"sequences": [
+		{
+			"group": 0,
+			"frames": [
+				"g00_00.png"
+			]
+		}
+	]
+}

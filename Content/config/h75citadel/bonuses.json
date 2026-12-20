@@ -1,0 +1,291 @@
+{
+	"H75_CIT_H75CT": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75CIT_LOG_H75CT": {
+		"creatureNature": false,
+		"hidden": true,
+		"valueDescriptions": {
+			"1": "%s is slowed by Electrostatic Poison.",
+			"2": "%s is weakened by Debilitating Poison.",
+			"3": "%s's maximum health is sapped by Weakening Poison.",
+			"4": "%s is gripped by Poison of Fear and loses Morale.",
+			"5": "%s loses Attack and Defense to Corrosive Poison.",
+			"6": "%s is infected with Volatile Poison.",
+			"7": "%s is infected with Revitalizing Poison.",
+			"8": "Volatile Poison hits %s for %d Earth damage.",
+			"9": "Revitalizing Poison heals %s for %d.",
+			"10": "Volatile Poison spreads to %s.",
+			"11": "%s raise a Protective Aura.",
+			"12": "%s tense up, ready to dodge the next damage.",
+			"13": "%s shelter their allies and restore %d health in all.",
+			"14": "%s are trampled for %d Air damage.",
+			"15": "The landing shock hits %s for %d Air damage.",
+			"16": "Dispersed Poison hits %s for %d Air damage.",
+			"17": "%s shoot %s with the Wind Dragon's power for %d damage.",
+			"18": "%s take %d damage in place of an ally.",
+			"19": "%s rouse their venom and paralyze the poisoned enemies.",
+			"20": "%s call down the Wind Dragon's power on %s.",
+			"21": "%s heal %s for %d.",
+			"22": "The Tornado hits %s for %d Air damage.",
+			"23": "Poisonous Vibration hits %s for %d Air damage.",
+			"24": "%s have fallen: %d Reptilian Hydra(s) arrive from the Hydra Glade.",
+			"25": "%s molt and regain %d health.",
+			"26": "%s is infected with Swamp Venom.",
+			"27": "Swamp Venom hits %s for %d Air damage.",
+			"28": "Warrior Glory inspires the whole army: Attack +%d, Defense +%d.",
+			"29": "The brazier burns %s for %d Fire damage.",
+			"30": "Toxin Explosion hits %s for %d Air damage.",
+			"31": "The Swamp Shaman's Renewal heals %s for %d.",
+			"32": "Dragonfire burns the old skin away: %s regain %d health.",
+			"33": "%s and their comrades begin to molt: for %d rounds they regain %d% of the losses of the previous round.",
+			"34": "The Protective Totem lights up: the defenders deal +%d% damage for %d rounds.",
+			"35": "The Thick Jungle hampers the attackers: Speed and Morale -%d.",
+			"36": "Master of Poisons: the whole army gets Attack +%d this round.",
+			"37": "%s have fallen. Their comrades fight to survive: Health +%d% until the end of the next round.",
+			"38": "The fanaticism of %s strips %s of %s.",
+			"39": "Ouroboros: %s molt once more and regain %d health.",
+			"40": "Renewal of Forces: %s act again, base damage +%d until the end of the next round.",
+			"41": "Vicious Venom eats into %s: damage dealt -%d%.",
+			"42": "Dragonfire engulfs the army: for %d rounds it burns back at enemies who strike it in melee.",
+			"43": "%d Saurian Centaur(s) answer the call; %d now fight on the field.",
+			"44": "The fall of its allies stirs the Wrath of the Brood in %s: Attack +%d."
+		}
+	},
+	"H75CIT_STRATEGIC_H75CT": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75CitStrategic"
+		}
+	},
+	"H75CIT_REVITAL_SRC_H75CT": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75CIT_GUARDIAN_H75CT": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75CIT_WALLED_H75CT": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75CIT_STATIC_H75CT": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75CitStatic"
+		},
+		"description": "{Electrostatic Poison}\nSpeed reduced, ${val} round(s) left.",
+		"hidden": true
+	},
+	"H75CIT_WEAKEN_H75CT": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75CitWeaken"
+		},
+		"description": "{Debilitating Poison}\nDeals less damage, ${val} round(s) left.",
+		"hidden": true
+	},
+	"H75CIT_BRITTLE_H75CT": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75CitBrittle"
+		},
+		"description": "{Weakening Poison}\nMaximum health reduced, ${val} round(s) left.",
+		"hidden": true
+	},
+	"H75CIT_FEAR_H75CT": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75CitFear"
+		},
+		"description": "{Poison of Fear}\nMorale reduced, ${val} round(s) left.",
+		"hidden": true
+	},
+	"H75CIT_CORRODE_H75CT": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75CitCorrode"
+		},
+		"description": "{Corrosive Poison}\nAttack and Defense reduced, ${val} round(s) left.",
+		"hidden": true
+	},
+	"H75CIT_VOLATILE_H75CT": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75CitVolatile"
+		},
+		"description": "{Volatile Poison}\nTakes damage each round and spreads it to adjacent allies. ${val} round(s) left.",
+		"hidden": true
+	},
+	"H75CIT_REVITAL_H75CT": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75CitRevital"
+		},
+		"description": "{Revitalizing Poison}\nHeals the enemy Hydras each round. ${val} round(s) left.",
+		"hidden": true
+	},
+	"H75CIT_REPTILE_H75CT": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75CIT_SHELL_H75CT": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75CIT_WARD_H75CT": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75CitAura"
+		},
+		"description": "{Protective Aura}\nDamage taken from attacks -${val}%, borne by the crocodiles."
+	},
+	"H75CIT_CARAPACE_H75CT": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75CIT_REFLEX_H75CT": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75CIT_REQUEST_H75CT": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75CIT_SUPPORT_H75CT": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75CitSupport"
+		},
+		"description": "{Military Support}\nDamage +${val}%."
+	},
+	"H75CIT_GLADE_H75CT": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75CIT_TOTEM_H75CT": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75CitTotem"
+		},
+		"description": "{Protective Totem}\nDamage dealt +${val}% (first 3 rounds).",
+		"hidden": true
+	},
+	"H75CIT_JUNGLE_H75CT": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75CitJungle"
+		},
+		"description": "{Thick Jungle}\nSpeed and Morale -${val}.",
+		"hidden": true
+	},
+	"H75CIT_MOLTTURNS_H75CT": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75CIT_MOLTBASE_H75CT": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75CIT_MOLTPCT_H75CT": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75CIT_OURO_H75CT": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75CIT_SOLID_H75CT": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75CIT_LEVEL_H75CT": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75CIT_VENOMPCT_H75CT": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75CIT_BRAZIER_H75CT": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75CIT_FIERCE_H75CT": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75CIT_MOLT_H75CT": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75CitMolt"
+		},
+		"description": "{Molting}\nAt the start of each round regains ${val}% of what it lost in the last one."
+	},
+	"H75CIT_SWAMP_H75CT": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75CitSwamp"
+		},
+		"description": "{Swamp Venom}\nTakes Air damage at the start of each round, ${val} round(s) left.",
+		"hidden": true
+	},
+	"H75CIT_MASTER_H75CT": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75CitMaster"
+		},
+		"description": "{Master of Poisons}\nAttack +${val}: +1 for each poisoned enemy."
+	},
+	"H75CIT_GLORY_H75CT": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75CitGlory"
+		},
+		"description": "{Warrior Glory}\n+${val} Attack and Defense in total."
+	},
+	"H75CIT_SURVIVOR_H75CT": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75CitSurvivor"
+		},
+		"description": "{Survivalist}\nHealth +${val}% until the end of the next round.",
+		"hidden": true
+	},
+	"H75CIT_FIERCED_H75CT": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75CitFierce"
+		},
+		"description": "{Vicious Venom}\nDeals ${val}% less damage.",
+		"hidden": true
+	},
+	"H75CIT_RENEW_H75CT": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75CitRenew"
+		},
+		"description": "{Renewal}\nRestores ${val} health at the start of each round."
+	},
+	"H75CIT_SECRET_H75CT": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75CitSecret"
+		},
+		"description": "{Secret Ability}\nThe hero meets the requirement: the secret ability is active."
+	},
+	"H75CIT_STATUS_H75CT": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75CIT_WRATH_H75CT": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75CIT_REBIRTH_H75CT": {
+		"creatureNature": false,
+		"hidden": true
+	}
+}

@@ -1,0 +1,9 @@
+{
+	"basepath": "h75/citadel/town/frames/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "citJungleBounty_00.png"
+		}
+	]
+}

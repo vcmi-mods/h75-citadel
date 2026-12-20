@@ -1,0 +1,40 @@
+{
+	"h75CitShamanArt": {
+		"type": [
+			"HERO"
+		],
+		"warMachine": "h75CitShaman",
+		"class": "SPECIAL",
+		"slot": "MACH1",
+		"value": 2000,
+		"text": {
+			"name": "Swamp Shaman",
+			"description": "{Swamp Shaman}\n\nWar machine whose damage grows with the hero's Attack. At the start of each round it casts Renewal on the most wounded living ally, healing it three times for 20+5×Spell Power health (no resurrection). With Artillery the hero aims it himself.",
+			"event": "An old lizard shaman sits by a fire at the edge of the swamp. He looks over your army, picks up his staff and follows without a word."
+		},
+		"graphics": {
+			"image": "h75/citadel/artifacts/backpack/h75CitShamanArt.png",
+			"scenarioBonus": "h75/citadel/artifacts/bonus/h75CitShamanArt.png",
+			"map": "h75/Shaman/map.json"
+		}
+	},
+	"h75CitGargantuanArt": {
+		"type": [
+			"HERO"
+		],
+		"warMachine": "h75CitGargantuan",
+		"class": "SPECIAL",
+		"slot": "MACH3",
+		"value": 1500,
+		"text": {
+			"name": "Swamp Gargantuan",
+			"description": "{Swamp Gargantuan}\n\nWar machine that takes the First Aid Tent slot. Its damage grows with the hero's Attack, and it can also bombard walls and towers, with one extra shot each time. With Artillery the hero aims it himself.",
+			"event": "A huge beast with a mortar on its back is wallowing in the mud. After a few baskets of fish it decides to come with you."
+		},
+		"graphics": {
+			"image": "h75/citadel/artifacts/backpack/h75CitGargantuanArt.png",
+			"scenarioBonus": "h75/citadel/artifacts/bonus/h75CitGargantuanArt.png",
+			"map": "h75/Gargantuan/map.json"
+		}
+	}
+}

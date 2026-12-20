@@ -1,0 +1,1120 @@
+{
+	"h75CitAbParalyze": {
+		"type": "ability",
+		// Original 7.5 name: Paralytic Poison
+		"name": "Paralytic Poison",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"graphics": {
+			"iconBook": "h75/spells/h75CitAbParalyze/Book",
+			"iconScroll": "h75/spells/h75CitAbParalyze/Scroll",
+			"iconScenarioBonus": "h75/spells/h75CitAbParalyze/Scenario",
+			"iconEffect": "h75/spells/h75CitAbParalyze/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"battleEffects": {
+					"main": {
+						"type": "h75CitNova",
+						"kind": "paralyze"
+					},
+					"count": {
+						"type": "citH7AbUse",
+						"key": "h75CitAbParalyze",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Paralytic Poison}\n\nOnce per battle: every enemy infected with Volatile Poison cannot act or retaliate until the end of its next turn."
+			},
+			"basic": {
+				"description": "{Paralytic Poison}\n\nOnce per battle: every enemy infected with Volatile Poison cannot act or retaliate until the end of its next turn."
+			},
+			"advanced": {
+				"description": "{Paralytic Poison}\n\nOnce per battle: every enemy infected with Volatile Poison cannot act or retaliate until the end of its next turn."
+			},
+			"expert": {
+				"description": "{Paralytic Poison}\n\nOnce per battle: every enemy infected with Volatile Poison cannot act or retaliate until the end of its next turn."
+			}
+		}
+	},
+	"h75CitAbTornado": {
+		"type": "ability",
+		// Original 7.5 name: Tornado
+		"name": "Tornado",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"graphics": {
+			"iconBook": "h75/spells/h75CitAbTornado/Book",
+			"iconScroll": "h75/spells/h75CitAbTornado/Scroll",
+			"iconScenarioBonus": "h75/spells/h75CitAbTornado/Scenario",
+			"iconEffect": "h75/spells/h75CitAbTornado/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"battleEffects": {
+					"main": {
+						"type": "h75CitNova",
+						"kind": "tornado",
+						"min": 25,
+						"max": 35,
+						"radius": 1
+					},
+					"count": {
+						"type": "citH7AbUse",
+						"key": "h75CitAbTornado",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Tornado}\n\nOnce per battle: strikes where the enemies stand closest together; those on that hex and the ring around it take 25-35 × Enraged Terradon count Air damage."
+			},
+			"basic": {
+				"description": "{Tornado}\n\nOnce per battle: strikes where the enemies stand closest together; those on that hex and the ring around it take 25-35 × Enraged Terradon count Air damage."
+			},
+			"advanced": {
+				"description": "{Tornado}\n\nOnce per battle: strikes where the enemies stand closest together; those on that hex and the ring around it take 25-35 × Enraged Terradon count Air damage."
+			},
+			"expert": {
+				"description": "{Tornado}\n\nOnce per battle: strikes where the enemies stand closest together; those on that hex and the ring around it take 25-35 × Enraged Terradon count Air damage."
+			}
+		}
+	},
+	"h75CitAbVibrate": {
+		"type": "ability",
+		// Original 7.5 name: Poisonous Vibration
+		"name": "Poisonous Vibration",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"graphics": {
+			"iconBook": "h75/spells/h75CitAbVibrate/Book",
+			"iconScroll": "h75/spells/h75CitAbVibrate/Scroll",
+			"iconScenarioBonus": "h75/spells/h75CitAbVibrate/Scenario",
+			"iconEffect": "h75/spells/h75CitAbVibrate/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"battleEffects": {
+					"main": {
+						"type": "h75CitNova",
+						"kind": "vibrate",
+						"min": 5,
+						"max": 8
+					},
+					"count": {
+						"type": "citH7AbUse",
+						"key": "h75CitAbVibrate",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Poisonous Vibration}\n\nOnce per battle: all enemies take 5-8 × Reptilian Hydra count Air damage, once more for each Citadel poison on them."
+			},
+			"basic": {
+				"description": "{Poisonous Vibration}\n\nOnce per battle: all enemies take 5-8 × Reptilian Hydra count Air damage, once more for each Citadel poison on them."
+			},
+			"advanced": {
+				"description": "{Poisonous Vibration}\n\nOnce per battle: all enemies take 5-8 × Reptilian Hydra count Air damage, once more for each Citadel poison on them."
+			},
+			"expert": {
+				"description": "{Poisonous Vibration}\n\nOnce per battle: all enemies take 5-8 × Reptilian Hydra count Air damage, once more for each Citadel poison on them."
+			}
+		}
+	},
+	"h75CitAbRequest": {
+		"type": "ability",
+		// Original 7.5 name: Wind Dragon's Boon
+		"name": "Wind Dragon's Boon",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"positive": true,
+			"rising": true
+		},
+		"graphics": {
+			"iconBook": "h75/spells/h75CitAbRequest/Book",
+			"iconScroll": "h75/spells/h75CitAbRequest/Scroll",
+			"iconScenarioBonus": "h75/spells/h75CitAbRequest/Scenario",
+			"iconEffect": "h75/spells/h75CitAbRequest/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"battleEffects": {
+					"main": {
+						"type": "h75CitAid",
+						"kind": "request",
+						"val": 50
+					},
+					"count": {
+						"type": "citH7AbUse",
+						"key": "h75CitAbRequest",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Wind Dragon's Boon}\n\nOnce per battle: the allied Citadel stack with the greatest firepower gains the Wind Dragon's power for the rest of the battle: whenever it does not attack on its turn, it then shoots the nearest enemy for 50% damage."
+			},
+			"basic": {
+				"description": "{Wind Dragon's Boon}\n\nOnce per battle: the allied Citadel stack with the greatest firepower gains the Wind Dragon's power for the rest of the battle: whenever it does not attack on its turn, it then shoots the nearest enemy for 50% damage."
+			},
+			"advanced": {
+				"description": "{Wind Dragon's Boon}\n\nOnce per battle: the allied Citadel stack with the greatest firepower gains the Wind Dragon's power for the rest of the battle: whenever it does not attack on its turn, it then shoots the nearest enemy for 50% damage."
+			},
+			"expert": {
+				"description": "{Wind Dragon's Boon}\n\nOnce per battle: the allied Citadel stack with the greatest firepower gains the Wind Dragon's power for the rest of the battle: whenever it does not attack on its turn, it then shoots the nearest enemy for 50% damage."
+			}
+		}
+	},
+	"h75CitAbCare": {
+		"type": "ability",
+		// Original 7.5 name: Wind Dragon's Care
+		"name": "Wind Dragon's Care",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"positive": true,
+			"rising": true
+		},
+		"graphics": {
+			"iconBook": "h75/spells/h75CitAbCare/Book",
+			"iconScroll": "h75/spells/h75CitAbCare/Scroll",
+			"iconScenarioBonus": "h75/spells/h75CitAbCare/Scenario",
+			"iconEffect": "h75/spells/h75CitAbCare/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"battleEffects": {
+					"main": {
+						"type": "h75CitAid",
+						"kind": "care",
+						"min": 6,
+						"max": 10
+					},
+					"count": {
+						"type": "citH7AbUse",
+						"key": "h75CitAbCare",
+						"uses": 3
+					}
+				}
+			},
+			"none": {
+				"description": "{Wind Dragon's Care}\n\nThree times per battle: the most wounded allied stack restores 6-10 × caster count health (no resurrection). Secret ability: with hero Knowledge ≥10 it heals all allies."
+			},
+			"basic": {
+				"description": "{Wind Dragon's Care}\n\nThree times per battle: the most wounded allied stack restores 6-10 × caster count health (no resurrection). Secret ability: with hero Knowledge ≥10 it heals all allies."
+			},
+			"advanced": {
+				"description": "{Wind Dragon's Care}\n\nThree times per battle: the most wounded allied stack restores 6-10 × caster count health (no resurrection). Secret ability: with hero Knowledge ≥10 it heals all allies."
+			},
+			"expert": {
+				"description": "{Wind Dragon's Care}\n\nThree times per battle: the most wounded allied stack restores 6-10 × caster count health (no resurrection). Secret ability: with hero Knowledge ≥10 it heals all allies."
+			}
+		}
+	},
+	"h75CitStMolt": {
+		"type": "ability",
+		// Original 7.5 name: Molting
+		"name": "Molting",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"persistent": true,
+			"nonMagical": true,
+			"positive": true
+		},
+		"graphics": {
+			"iconBook": "h75/spells/h75CitStMolt/Effect",
+			"iconScroll": "h75/spells/h75CitStMolt/Effect",
+			"iconEffect": "h75/spells/h75CitStMolt/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0"
+			},
+			"none": {
+				"description": "{Molting}\n\nAt the start of each round regains part of the health lost in the previous one, resurrecting fallen creatures."
+			},
+			"basic": {
+				"description": "{Molting}\n\nAt the start of each round regains 10% of the health lost in the previous one, resurrecting fallen creatures. For the first 3 rounds single-hex stacks get +1 base damage, and +2 more after a second action from high Morale."
+			},
+			"advanced": {
+				"description": "{Molting}\n\nAt the start of each round regains 15% of the health lost in the previous one, resurrecting fallen creatures. For the first 3 rounds single-hex stacks get +1 base damage, and +2 more after a second action from high Morale. Luck +2 in the first round."
+			},
+			"expert": {
+				"description": "{Molting}\n\nAt the start of each round regains 20% of the health lost in the previous one, resurrecting fallen creatures. For the first 3 rounds single-hex stacks get +1 base damage, and +2 more after a second action from high Morale. Luck +2 in the first round. Once the molt is over, a second action restores 10% of everything lost in this battle."
+			}
+		}
+	},
+	"h75CitStSwamp": {
+		"type": "ability",
+		// Original 7.5 name: Swamp Venom
+		"name": "Swamp Venom",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"persistent": true,
+			"nonMagical": true,
+			"negative": true
+		},
+		"graphics": {
+			"iconBook": "h75/spells/h75CitStSwamp/Effect",
+			"iconScroll": "h75/spells/h75CitStSwamp/Effect",
+			"iconEffect": "h75/spells/h75CitStSwamp/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0"
+			},
+			"none": {
+				"description": "{Swamp Venom}\n\nTakes Air damage at the start of each round; the higher the level of the enemy hero, the greater the damage."
+			},
+			"basic": {
+				"description": "{Swamp Venom}\n\nTakes Air damage at the start of each round; the higher the level of the enemy hero, the greater the damage."
+			},
+			"advanced": {
+				"description": "{Swamp Venom}\n\nTakes Air damage at the start of each round; the higher the level of the enemy hero, the greater the damage."
+			},
+			"expert": {
+				"description": "{Swamp Venom}\n\nTakes Air damage at the start of each round; the higher the level of the enemy hero, the greater the damage."
+			}
+		}
+	},
+	"h75CitStMaster": {
+		"type": "ability",
+		// Original 7.5 name: Master of Poisons
+		"name": "Master of Poisons",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"persistent": true,
+			"nonMagical": true,
+			"positive": true
+		},
+		"graphics": {
+			"iconBook": "h75/spells/h75CitStMaster/Effect",
+			"iconScroll": "h75/spells/h75CitStMaster/Effect",
+			"iconEffect": "h75/spells/h75CitStMaster/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0"
+			},
+			"none": {
+				"description": "{Master of Poisons}\n\nAttack +1 for each enemy infected with Swamp Venom, up to +5."
+			},
+			"basic": {
+				"description": "{Master of Poisons}\n\nAttack +1 for each enemy infected with Swamp Venom, up to +5."
+			},
+			"advanced": {
+				"description": "{Master of Poisons}\n\nAttack +1 for each enemy infected with Swamp Venom, up to +5."
+			},
+			"expert": {
+				"description": "{Master of Poisons}\n\nAttack +1 for each enemy infected with Swamp Venom, up to +5."
+			}
+		}
+	},
+	"h75CitStGlory": {
+		"type": "ability",
+		// Original 7.5 name: Warrior Glory
+		"name": "Warrior Glory",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"persistent": true,
+			"nonMagical": true,
+			"positive": true
+		},
+		"graphics": {
+			"iconBook": "h75/spells/h75CitStGlory/Effect",
+			"iconScroll": "h75/spells/h75CitStGlory/Effect",
+			"iconEffect": "h75/spells/h75CitStGlory/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0"
+			},
+			"none": {
+				"description": "{Warrior Glory}\n\nEach melee attack has a 30% chance to raise the Attack and a 30% chance to raise the Defense of the whole army by 1 for the rest of the battle, up to +5 each."
+			},
+			"basic": {
+				"description": "{Warrior Glory}\n\nEach melee attack has a 30% chance to raise the Attack and a 30% chance to raise the Defense of the whole army by 1 for the rest of the battle, up to +5 each."
+			},
+			"advanced": {
+				"description": "{Warrior Glory}\n\nEach melee attack has a 30% chance to raise the Attack and a 30% chance to raise the Defense of the whole army by 1 for the rest of the battle, up to +5 each."
+			},
+			"expert": {
+				"description": "{Warrior Glory}\n\nEach melee attack has a 30% chance to raise the Attack and a 30% chance to raise the Defense of the whole army by 1 for the rest of the battle, up to +5 each."
+			}
+		}
+	},
+	"h75CitStSurvivor": {
+		"type": "ability",
+		// Original 7.5 name: Survivalist
+		"name": "Survivalist",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"persistent": true,
+			"nonMagical": true,
+			"positive": true
+		},
+		"graphics": {
+			"iconBook": "h75/spells/h75CitStSurvivor/Effect",
+			"iconScroll": "h75/spells/h75CitStSurvivor/Effect",
+			"iconEffect": "h75/spells/h75CitStSurvivor/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0"
+			},
+			"none": {
+				"description": "{Survivalist}\n\nThe loss of an allied stack drives the others to survive: Health +15%."
+			},
+			"basic": {
+				"description": "{Survivalist}\n\nThe loss of an allied stack drives the others to survive: Health +15%."
+			},
+			"advanced": {
+				"description": "{Survivalist}\n\nThe loss of an allied stack drives the others to survive: Health +15%."
+			},
+			"expert": {
+				"description": "{Survivalist}\n\nThe loss of an allied stack drives the others to survive: Health +15%."
+			}
+		}
+	},
+	"h75CitStFierce": {
+		"type": "ability",
+		// Original 7.5 name: Vicious Venom
+		"name": "Vicious Venom",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"persistent": true,
+			"nonMagical": true,
+			"negative": true
+		},
+		"graphics": {
+			"iconBook": "h75/spells/h75CitStFierce/Effect",
+			"iconScroll": "h75/spells/h75CitStFierce/Effect",
+			"iconEffect": "h75/spells/h75CitStFierce/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0"
+			},
+			"none": {
+				"description": "{Vicious Venom}\n\nThe venom saps its strength: it deals less damage."
+			},
+			"basic": {
+				"description": "{Vicious Venom}\n\nThe venom saps its strength: it deals less damage."
+			},
+			"advanced": {
+				"description": "{Vicious Venom}\n\nThe venom saps its strength: it deals less damage."
+			},
+			"expert": {
+				"description": "{Vicious Venom}\n\nThe venom saps its strength: it deals less damage."
+			}
+		}
+	},
+	"h75CitStTotem": {
+		"type": "ability",
+		// Original 7.5 name: Protective Totem
+		"name": "Protective Totem",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"persistent": true,
+			"nonMagical": true,
+			"positive": true
+		},
+		"graphics": {
+			"iconBook": "h75/spells/h75CitStTotem/Effect",
+			"iconScroll": "h75/spells/h75CitStTotem/Effect",
+			"iconEffect": "h75/spells/h75CitStTotem/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0"
+			},
+			"none": {
+				"description": "{Protective Totem}\n\nDamage dealt +20%."
+			},
+			"basic": {
+				"description": "{Protective Totem}\n\nDamage dealt +20%."
+			},
+			"advanced": {
+				"description": "{Protective Totem}\n\nDamage dealt +20%."
+			},
+			"expert": {
+				"description": "{Protective Totem}\n\nDamage dealt +20%."
+			}
+		}
+	},
+	"h75CitStJungle": {
+		"type": "ability",
+		// Original 7.5 name: Thick Jungle
+		"name": "Thick Jungle",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"persistent": true,
+			"nonMagical": true,
+			"negative": true
+		},
+		"graphics": {
+			"iconBook": "h75/spells/h75CitStJungle/Effect",
+			"iconScroll": "h75/spells/h75CitStJungle/Effect",
+			"iconEffect": "h75/spells/h75CitStJungle/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0"
+			},
+			"none": {
+				"description": "{Thick Jungle}\n\nSpeed and Morale -1 for the whole siege."
+			},
+			"basic": {
+				"description": "{Thick Jungle}\n\nSpeed and Morale -1 for the whole siege."
+			},
+			"advanced": {
+				"description": "{Thick Jungle}\n\nSpeed and Morale -1 for the whole siege."
+			},
+			"expert": {
+				"description": "{Thick Jungle}\n\nSpeed and Morale -1 for the whole siege."
+			}
+		}
+	},
+	"h75CitStRebirth": {
+		"type": "ability",
+		// Original 7.5 name: Dragonfire Shroud
+		"name": "Dragonfire Shroud",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"persistent": true,
+			"nonMagical": true,
+			"positive": true
+		},
+		"graphics": {
+			"iconBook": "h75/spells/h75CitStRebirth/Effect",
+			"iconScroll": "h75/spells/h75CitStRebirth/Effect",
+			"iconEffect": "h75/spells/h75CitStRebirth/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0"
+			},
+			"none": {
+				"description": "{Dragonfire Shroud}\n\nEnemies attacking it in melee take Fire damage equal to 30% of the damage they deal."
+			},
+			"basic": {
+				"description": "{Dragonfire Shroud}\n\nEnemies attacking it in melee take Fire damage equal to 30% of the damage they deal."
+			},
+			"advanced": {
+				"description": "{Dragonfire Shroud}\n\nEnemies attacking it in melee take Fire damage equal to 30% of the damage they deal."
+			},
+			"expert": {
+				"description": "{Dragonfire Shroud}\n\nEnemies attacking it in melee take Fire damage equal to 30% of the damage they deal."
+			}
+		}
+	},
+	"h75CitStWrath": {
+		"type": "ability",
+		// Original 7.5 name: Wrath of the Brood
+		"name": "Wrath of the Brood",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"persistent": true,
+			"nonMagical": true,
+			"positive": true
+		},
+		"graphics": {
+			"iconBook": "h75/spells/h75CitStWrath/Effect",
+			"iconScroll": "h75/spells/h75CitStWrath/Effect",
+			"iconEffect": "h75/spells/h75CitStWrath/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0"
+			},
+			"none": {
+				"description": "{Wrath of the Brood}\n\nAttack +4 for each allied stack destroyed, up to +20."
+			},
+			"basic": {
+				"description": "{Wrath of the Brood}\n\nAttack +4 for each allied stack destroyed, up to +20."
+			},
+			"advanced": {
+				"description": "{Wrath of the Brood}\n\nAttack +4 for each allied stack destroyed, up to +20."
+			},
+			"expert": {
+				"description": "{Wrath of the Brood}\n\nAttack +4 for each allied stack destroyed, up to +20."
+			}
+		}
+	},
+	"h75CitStRenew": {
+		"type": "ability",
+		// Original 7.5 name: Shaman's Renewal
+		"name": "Shaman's Renewal",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"persistent": true,
+			"nonMagical": true,
+			"positive": true
+		},
+		"graphics": {
+			"iconBook": "h75/spells/h75CitStRenew/Effect",
+			"iconScroll": "h75/spells/h75CitStRenew/Effect",
+			"iconEffect": "h75/spells/h75CitStRenew/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0"
+			},
+			"none": {
+				"description": "{Shaman's Renewal}\n\nRestores health at the start of each round."
+			},
+			"basic": {
+				"description": "{Shaman's Renewal}\n\nRestores health at the start of each round."
+			},
+			"advanced": {
+				"description": "{Shaman's Renewal}\n\nRestores health at the start of each round."
+			},
+			"expert": {
+				"description": "{Shaman's Renewal}\n\nRestores health at the start of each round."
+			}
+		}
+	},
+	"h75CitStStatic": {
+		"type": "ability",
+		// Original 7.5 name: Electrostatic Poison
+		"name": "Electrostatic Poison",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"persistent": true,
+			"nonMagical": true,
+			"negative": true
+		},
+		"graphics": {
+			"iconBook": "h75/spells/h75CitStStatic/Effect",
+			"iconScroll": "h75/spells/h75CitStStatic/Effect",
+			"iconEffect": "h75/spells/h75CitStStatic/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0"
+			},
+			"none": {
+				"description": "{Electrostatic Poison}\n\nSpeed -2."
+			},
+			"basic": {
+				"description": "{Electrostatic Poison}\n\nSpeed -2."
+			},
+			"advanced": {
+				"description": "{Electrostatic Poison}\n\nSpeed -2."
+			},
+			"expert": {
+				"description": "{Electrostatic Poison}\n\nSpeed -2."
+			}
+		}
+	},
+	"h75CitStWeaken": {
+		"type": "ability",
+		// Original 7.5 name: Debilitating Poison
+		"name": "Debilitating Poison",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"persistent": true,
+			"nonMagical": true,
+			"negative": true
+		},
+		"graphics": {
+			"iconBook": "h75/spells/h75CitStWeaken/Effect",
+			"iconScroll": "h75/spells/h75CitStWeaken/Effect",
+			"iconEffect": "h75/spells/h75CitStWeaken/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0"
+			},
+			"none": {
+				"description": "{Debilitating Poison}\n\nDeals 20% less damage."
+			},
+			"basic": {
+				"description": "{Debilitating Poison}\n\nDeals 20% less damage."
+			},
+			"advanced": {
+				"description": "{Debilitating Poison}\n\nDeals 20% less damage."
+			},
+			"expert": {
+				"description": "{Debilitating Poison}\n\nDeals 20% less damage."
+			}
+		}
+	},
+	"h75CitStBrittle": {
+		"type": "ability",
+		// Original 7.5 name: Weakening Poison
+		"name": "Weakening Poison",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"persistent": true,
+			"nonMagical": true,
+			"negative": true
+		},
+		"graphics": {
+			"iconBook": "h75/spells/h75CitStBrittle/Effect",
+			"iconScroll": "h75/spells/h75CitStBrittle/Effect",
+			"iconEffect": "h75/spells/h75CitStBrittle/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0"
+			},
+			"none": {
+				"description": "{Weakening Poison}\n\nMaximum health -20%. Does not stack with other poisons that lower maximum health; only the strongest applies."
+			},
+			"basic": {
+				"description": "{Weakening Poison}\n\nMaximum health -20%. Does not stack with other poisons that lower maximum health; only the strongest applies."
+			},
+			"advanced": {
+				"description": "{Weakening Poison}\n\nMaximum health -20%. Does not stack with other poisons that lower maximum health; only the strongest applies."
+			},
+			"expert": {
+				"description": "{Weakening Poison}\n\nMaximum health -20%. Does not stack with other poisons that lower maximum health; only the strongest applies."
+			}
+		}
+	},
+	"h75CitStFear": {
+		"type": "ability",
+		// Original 7.5 name: Poison of Fear
+		"name": "Poison of Fear",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"persistent": true,
+			"nonMagical": true,
+			"negative": true
+		},
+		"graphics": {
+			"iconBook": "h75/spells/h75CitStFear/Effect",
+			"iconScroll": "h75/spells/h75CitStFear/Effect",
+			"iconEffect": "h75/spells/h75CitStFear/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0"
+			},
+			"none": {
+				"description": "{Poison of Fear}\n\nMorale reduced."
+			},
+			"basic": {
+				"description": "{Poison of Fear}\n\nMorale reduced."
+			},
+			"advanced": {
+				"description": "{Poison of Fear}\n\nMorale reduced."
+			},
+			"expert": {
+				"description": "{Poison of Fear}\n\nMorale reduced."
+			}
+		}
+	},
+	"h75CitStCorrode": {
+		"type": "ability",
+		// Original 7.5 name: Corrosive Poison
+		"name": "Corrosive Poison",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"persistent": true,
+			"nonMagical": true,
+			"negative": true
+		},
+		"graphics": {
+			"iconBook": "h75/spells/h75CitStCorrode/Effect",
+			"iconScroll": "h75/spells/h75CitStCorrode/Effect",
+			"iconEffect": "h75/spells/h75CitStCorrode/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0"
+			},
+			"none": {
+				"description": "{Corrosive Poison}\n\nAttack and Defense -30%."
+			},
+			"basic": {
+				"description": "{Corrosive Poison}\n\nAttack and Defense -30%."
+			},
+			"advanced": {
+				"description": "{Corrosive Poison}\n\nAttack and Defense -30%."
+			},
+			"expert": {
+				"description": "{Corrosive Poison}\n\nAttack and Defense -30%."
+			}
+		}
+	},
+	"h75CitStVolatile": {
+		"type": "ability",
+		// Original 7.5 name: Volatile Poison
+		"name": "Volatile Poison",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"persistent": true,
+			"nonMagical": true,
+			"negative": true
+		},
+		"graphics": {
+			"iconBook": "h75/spells/h75CitStVolatile/Effect",
+			"iconScroll": "h75/spells/h75CitStVolatile/Effect",
+			"iconEffect": "h75/spells/h75CitStVolatile/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0"
+			},
+			"none": {
+				"description": "{Volatile Poison}\n\nTakes Earth damage at the start of each round and passes the poison to adjacent allies when its turn ends."
+			},
+			"basic": {
+				"description": "{Volatile Poison}\n\nTakes Earth damage at the start of each round and passes the poison to adjacent allies when its turn ends."
+			},
+			"advanced": {
+				"description": "{Volatile Poison}\n\nTakes Earth damage at the start of each round and passes the poison to adjacent allies when its turn ends."
+			},
+			"expert": {
+				"description": "{Volatile Poison}\n\nTakes Earth damage at the start of each round and passes the poison to adjacent allies when its turn ends."
+			}
+		}
+	},
+	"h75CitStRevital": {
+		"type": "ability",
+		// Original 7.5 name: Revitalizing Poison
+		"name": "Revitalizing Poison",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"persistent": true,
+			"nonMagical": true,
+			"negative": true
+		},
+		"graphics": {
+			"iconBook": "h75/spells/h75CitStRevital/Effect",
+			"iconScroll": "h75/spells/h75CitStRevital/Effect",
+			"iconEffect": "h75/spells/h75CitStRevital/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0"
+			},
+			"none": {
+				"description": "{Revitalizing Poison}\n\nHeals the enemy Hydras at the start of each round."
+			},
+			"basic": {
+				"description": "{Revitalizing Poison}\n\nHeals the enemy Hydras at the start of each round."
+			},
+			"advanced": {
+				"description": "{Revitalizing Poison}\n\nHeals the enemy Hydras at the start of each round."
+			},
+			"expert": {
+				"description": "{Revitalizing Poison}\n\nHeals the enemy Hydras at the start of each round."
+			}
+		}
+	}
+}

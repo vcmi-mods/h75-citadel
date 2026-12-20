@@ -1,0 +1,62 @@
+// Script registrations of the bundled Heroes VII library
+{
+	"citH7StatusTick": {
+		"implements": "battleEvent",
+		"script": "cith7/h7StatusTick",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"citH7MagicImmunity": {
+		"implements": "battleEvent",
+		"script": "cith7/h7Immunity",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"school": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"citH7AbUse": {
+		"implements": "spellEffect",
+		"script": "cith7/h7AbUse",
+		"patches": [],
+		"schema": {
+			"properties": {
+				"type": {},
+				"indirect": {},
+				"optional": {},
+				"key": {
+					"type": "string"
+				},
+				"uses": {
+					"type": "number"
+				},
+				"recharge": {
+					"type": "boolean"
+				},
+				"notInMelee": {
+					"type": "boolean"
+				},
+				"noRoot": {
+					"type": "boolean"
+				},
+				"shape": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		}
+	}
+}

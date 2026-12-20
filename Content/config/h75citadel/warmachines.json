@@ -1,0 +1,235 @@
+{
+	"h75CitShaman": {
+		"name": {
+			"singular": "Swamp Shaman",
+			"plural": "Swamp Shamans"
+		},
+		"description": "The shamans keep away from the front line, yet they watch over the whole battlefield. They are said to link the mind of the commander with those of the fighters, so they always know first which troops need help, and their healing magic pulls them back from the brink.\n\nWar machine whose damage grows with the hero's Attack. At the start of each round it casts Renewal on the most wounded living ally, healing it three times for 20+5×Spell Power health (no resurrection). With Artillery the hero aims it himself.",
+		"faction": "h75Citadel",
+		"level": 5,
+		"special": true,
+		"cost": {
+			"gold": 2000
+		},
+		"speed": 0,
+		"doubleWide": false,
+		"growth": 0,
+		"hitPoints": 260,
+		"attack": 10,
+		"defense": 8,
+		"damage": {
+			"min": 2,
+			"max": 3
+		},
+		"shots": 24,
+		"aiValue": 700,
+		"fightValue": 600,
+		"abilities": {
+			"warMachine": {
+				"type": "SIEGE_WEAPON",
+				"val": 0
+			},
+			"shooter": {
+				"type": "SHOOTER",
+				"val": 0
+			},
+			"noRetaliation": {
+				"type": "NO_RETALIATION",
+				"val": 0,
+				"description": "{War Machine}\nWar machines cannot retaliate."
+			},
+			"blocksRangedRetaliation": {
+				"type": "BLOCKS_RANGED_RETALIATION",
+				"val": 0,
+				"hidden": true
+			},
+			"cpuControlled": {
+				"type": "CPU_CONTROLLED",
+				"val": 0,
+				"hidden": true
+			},
+			"heroAttackDamage": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "ballistaDamage",
+				"val": 5
+			},
+			"cit": {
+				"type": "H75_CIT_H75CT",
+				"val": 0,
+				"hidden": true
+			},
+			"h75CitRenew": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitRenew",
+				"val": 0,
+				"addInfo": {
+					"min": 20,
+					"max": 5,
+					"turns": 3
+				},
+				"icon": "h75/abilities/h75CitRenew",
+				"description": "{Renewal}\nEach round it heals the most wounded living ally, three times."
+			}
+		},
+		"graphics": {
+			"animation": "h75/Shaman/battle.json",
+			"map": "h75/Shaman/map.json",
+			"mapMask": [
+				"VA"
+			],
+			"iconLarge": "h75/Shaman/iconLarge.png",
+			"iconSmall": "h75/Shaman/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"projectile": "h75/projectiles/Idolater.json",
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"attackClimaxFrame": 5,
+				"offset": {
+					"upperX": 34,
+					"upperY": -91,
+					"middleX": 61,
+					"middleY": -66,
+					"lowerX": 31,
+					"lowerY": -31
+				}
+			}
+		},
+		"sound": {
+			"attack": "BALLSHOT",
+			"shoot": "BALLSHOT",
+			"wince": "BALLWNCE",
+			"killed": "BALLKILL"
+		}
+	},
+	"h75CitGargantuan": {
+		"name": {
+			"singular": "Swamp Gargantuan",
+			"plural": "Swamp Gargantuans"
+		},
+		"description": "Swamp Gargantuans are reptiles the size of mammoths, bred only for war. They are slow and clumsy, but their hide is all but impenetrable and their endurance seems endless, which makes them ideal for long sieges, in the deepest snow or on the rim of a volcano.\n\nWar machine that takes the First Aid Tent slot. Its damage grows with the hero's Attack, and it can also bombard walls and towers, with one extra shot each time. With Artillery the hero aims it himself.",
+		"faction": "h75Citadel",
+		"level": 5,
+		"special": true,
+		"cost": {
+			"gold": 1500
+		},
+		"speed": 0,
+		"doubleWide": false,
+		"growth": 0,
+		"hitPoints": 450,
+		"attack": 6,
+		"defense": 12,
+		"damage": {
+			"min": 1,
+			"max": 2
+		},
+		"shots": 16,
+		"aiValue": 650,
+		"fightValue": 600,
+		"abilities": {
+			"warMachine": {
+				"type": "SIEGE_WEAPON",
+				"val": 0
+			},
+			"shooter": {
+				"type": "SHOOTER",
+				"val": 0
+			},
+			"noRetaliation": {
+				"type": "NO_RETALIATION",
+				"val": 0,
+				"description": "{War Machine}\nWar machines cannot retaliate."
+			},
+			"blocksRangedRetaliation": {
+				"type": "BLOCKS_RANGED_RETALIATION",
+				"val": 0,
+				"hidden": true
+			},
+			"cpuControlled": {
+				"type": "CPU_CONTROLLED",
+				"val": 0,
+				"hidden": true
+			},
+			"heroAttackDamage": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "ballistaDamage",
+				"val": 5
+			},
+			"cit": {
+				"type": "H75_CIT_H75CT",
+				"val": 0,
+				"hidden": true
+			},
+			"catapult": {
+				"type": "CATAPULT",
+				"subtype": "catapultShot",
+				"description": "{Siege}\nCan bombard walls and towers, with one extra shot."
+			},
+			"extraShot": {
+				"type": "CATAPULT_EXTRA_SHOTS",
+				"subtype": "catapultShot",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h75/Gargantuan/battle.json",
+			"map": "h75/Gargantuan/map.json",
+			"mapMask": [
+				"VA"
+			],
+			"iconLarge": "h75/Gargantuan/iconLarge.png",
+			"iconSmall": "h75/Gargantuan/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"projectile": "PCYCLBX.DEF",
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"attackClimaxFrame": 8,
+				"offset": {
+					"upperX": 5,
+					"upperY": -111,
+					"middleX": 12,
+					"middleY": -104,
+					"lowerX": -5,
+					"lowerY": -97
+				}
+			}
+		},
+		"sound": {
+			"attack": "BALLSHOT",
+			"shoot": "BALLSHOT",
+			"wince": "BALLWNCE",
+			"killed": "BALLKILL"
+		}
+	}
+}

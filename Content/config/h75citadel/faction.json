@@ -1,0 +1,2260 @@
+{
+	"h75Citadel": {
+		"name": "Citadel",
+		"description": "{Citadel}\nAlignment: Neutral, Chaos\nNative terrain: Swamp\nLocation: Ashan - Jungles and Swamps\nThe Citadel is the home of the reptilian peoples. Iron Ridges, Saurians, Kroxigors and the huge Tyrant Lizards raise their pyramid temples deep in the jungle and worship Ylath, Dragon of Air. Poison means nothing to their bodies, yet their own fangs and claws drip with many kinds of venom; Fetishes and Kroxigor priests beg the Wind Dragon for power and let lightning and storms fight for them. The jungle itself is their wall: the deeper an enemy marches, the slower he goes.",
+		"alignment": "neutral",
+		"boat": "boatH75Citadel",
+		"puzzleMap": {
+			"prefix": "h75/citadel/puzzle/",
+			"pieces": [
+				{
+					"x": 7,
+					"y": 8,
+					"index": 2
+				},
+				{
+					"x": 11,
+					"y": 12,
+					"index": 7
+				},
+				{
+					"x": 97,
+					"y": 19,
+					"index": 12
+				},
+				{
+					"x": 115,
+					"y": 8,
+					"index": 11
+				},
+				{
+					"x": 191,
+					"y": 15,
+					"index": 24
+				},
+				{
+					"x": 206,
+					"y": 8,
+					"index": 19
+				},
+				{
+					"x": 309,
+					"y": 53,
+					"index": 35
+				},
+				{
+					"x": 318,
+					"y": 8,
+					"index": 15
+				},
+				{
+					"x": 370,
+					"y": 13,
+					"index": 22
+				},
+				{
+					"x": 463,
+					"y": 8,
+					"index": 3
+				},
+				{
+					"x": 507,
+					"y": 43,
+					"index": 5
+				},
+				{
+					"x": 7,
+					"y": 145,
+					"index": 13
+				},
+				{
+					"x": 7,
+					"y": 32,
+					"index": 4
+				},
+				{
+					"x": 7,
+					"y": 120,
+					"index": 16
+				},
+				{
+					"x": 68,
+					"y": 66,
+					"index": 27
+				},
+				{
+					"x": 131,
+					"y": 105,
+					"index": 37
+				},
+				{
+					"x": 181,
+					"y": 37,
+					"index": 39
+				},
+				{
+					"x": 274,
+					"y": 106,
+					"index": 41
+				},
+				{
+					"x": 385,
+					"y": 124,
+					"index": 36
+				},
+				{
+					"x": 468,
+					"y": 103,
+					"index": 20
+				},
+				{
+					"x": 514,
+					"y": 97,
+					"index": 9
+				},
+				{
+					"x": 7,
+					"y": 206,
+					"index": 26
+				},
+				{
+					"x": 63,
+					"y": 144,
+					"index": 31
+				},
+				{
+					"x": 131,
+					"y": 166,
+					"index": 44
+				},
+				{
+					"x": 304,
+					"y": 167,
+					"index": 45
+				},
+				{
+					"x": 410,
+					"y": 159,
+					"index": 33
+				},
+				{
+					"x": 357,
+					"y": 197,
+					"index": 34
+				},
+				{
+					"x": 7,
+					"y": 290,
+					"index": 32
+				},
+				{
+					"x": 119,
+					"y": 194,
+					"index": 43
+				},
+				{
+					"x": 264,
+					"y": 235,
+					"index": 48
+				},
+				{
+					"x": 260,
+					"y": 297,
+					"index": 47
+				},
+				{
+					"x": 337,
+					"y": 246,
+					"index": 46
+				},
+				{
+					"x": 428,
+					"y": 240,
+					"index": 38
+				},
+				{
+					"x": 7,
+					"y": 362,
+					"index": 8
+				},
+				{
+					"x": 7,
+					"y": 330,
+					"index": 17
+				},
+				{
+					"x": 7,
+					"y": 403,
+					"index": 10
+				},
+				{
+					"x": 67,
+					"y": 344,
+					"index": 30
+				},
+				{
+					"x": 201,
+					"y": 390,
+					"index": 40
+				},
+				{
+					"x": 277,
+					"y": 349,
+					"index": 42
+				},
+				{
+					"x": 363,
+					"y": 274,
+					"index": 18
+				},
+				{
+					"x": 7,
+					"y": 495,
+					"index": 1
+				},
+				{
+					"x": 60,
+					"y": 503,
+					"index": 6
+				},
+				{
+					"x": 38,
+					"y": 380,
+					"index": 28
+				},
+				{
+					"x": 155,
+					"y": 460,
+					"index": 25
+				},
+				{
+					"x": 220,
+					"y": 499,
+					"index": 21
+				},
+				{
+					"x": 292,
+					"y": 464,
+					"index": 29
+				},
+				{
+					"x": 376,
+					"y": 372,
+					"index": 23
+				},
+				{
+					"x": 418,
+					"y": 453,
+					"index": 14
+				}
+			]
+		},
+		"nativeTerrain": [
+			"swamp"
+		],
+		"creatureBackground": {
+			"120px": "h75/citadel/town/crbkg120.png",
+			"130px": "h75/citadel/town/crbkg130.png"
+		},
+		"town": {
+			"names": [
+				"Mistmarsh",
+				"Temple of the Sun Ring",
+				"Vinewall",
+				"Jadescale",
+				"Windserpent Terrace",
+				"Thousandstep",
+				"Elderwood",
+				"Dragonbone Fen",
+				"Fern Hollow",
+				"Stormrain",
+				"Golden Croc Ford",
+				"Sleeping Pyramid",
+				"Emerald Falls",
+				"Stonelizard Gate",
+				"Primeval Nursery",
+				"Orchid City"
+			],
+			"creatures": [
+				[
+					"h75CitIronRidge",
+					"h75CitSteelRidge"
+				],
+				[
+					"h75CitFetish",
+					"h75CitIdolater"
+				],
+				[
+					"h75CitDragonFly",
+					"h75CitDragonSerpent"
+				],
+				[
+					"h75CitSaurian",
+					"h75CitWarriorSaurian"
+				],
+				[
+					"h75CitTroglodon",
+					"h75CitAncientTroglodon"
+				],
+				[
+					"h75CitKroxigor",
+					"h75CitSacredKroxigor",
+					"h75CitSarcosuchus",
+					"h75CitDeinosuchus"
+				],
+				[
+					"h75CitTyrant",
+					"h75CitPlatedTyrant",
+					"h75CitTerradon",
+					"h75CitEnragedTerradon"
+				]
+			],
+			"horde": [
+				0,
+				1
+			],
+			"primaryResource": "crystal",
+			"mageGuild": 5,
+			"defaultTavern": 5,
+			"moatAbility": "fortressMoat",
+			"hallSlots": [
+				[
+					[
+						"villageHall",
+						"tavern",
+						"blacksmith",
+						"marketplace",
+						"townHall",
+						"resourceSilo",
+						"cityHall",
+						"capitol"
+					],
+					[
+						"fort",
+						"mageGuild1",
+						"citadel",
+						"mageGuild2",
+						"mageGuild3",
+						"castle",
+						"mageGuild4",
+						"mageGuild5"
+					],
+					[
+						"special3"
+					],
+					[
+						"special4"
+					]
+				],
+				[
+					[
+						"horde2"
+					],
+					[
+						"horde1Upgr3"
+					],
+					[
+						"horde1Upgr4"
+					],
+					[
+						"horde1Upgr5"
+					]
+				],
+				[
+					[
+						"special2",
+						"horde1",
+						"horde1Upgr2",
+						"extraCityHall",
+						"horde2Upgr4",
+						"horde2Upgr5"
+					],
+					[
+						"extraCapitol",
+						"special1",
+						"extraTownHall"
+					],
+					[
+						"dwellingLvl1",
+						"dwellingUpLvl1"
+					],
+					[
+						"dwellingLvl2",
+						"dwellingUpLvl2"
+					]
+				],
+				[
+					[
+						"dwellingLvl3",
+						"dwellingUpLvl3"
+					],
+					[
+						"dwellingLvl4",
+						"dwellingUpLvl4"
+					],
+					[
+						"dwellingLvl5",
+						"dwellingUpLvl5"
+					],
+					[
+						"dwellingUp2Lvl6",
+						"dwellingUp3Lvl6",
+						"horde2Upgr3"
+					]
+				],
+				[
+					[
+						"dwellingLvl7",
+						"dwellingUpLvl7"
+					],
+					[
+						"dwellingUp2Lvl7",
+						"dwellingUp3Lvl7"
+					],
+					[
+						"horde1Upgr"
+					],
+					[
+						"dwellingLvl6",
+						"dwellingUpLvl6",
+						"horde2Upgr2"
+					]
+				]
+			],
+			"buildings": {
+				"villageHall": {
+					"name": "Village Hall",
+					"description": "The Village Hall allows you to purchase town buildings and provides you with 500 gold per day."
+				},
+				"townHall": {
+					"name": "Town Hall",
+					"description": "The Town Hall allows you to purchase town buildings and provides you with 1000 gold per day.",
+					"cost": {
+						"gold": 2500
+					},
+					"requires": [
+						"tavern"
+					]
+				},
+				"cityHall": {
+					"name": "City Hall",
+					"description": "The City Hall allows you to purchase town buildings and provides you with 2000 gold per day.",
+					"cost": {
+						"gold": 5000
+					},
+					"requires": [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"blacksmith"
+						]
+					],
+					"mode": "normal"
+				},
+				"capitol": {
+					"name": "Capitol",
+					"description": "The Capitol provides you with 4000 gold per day. You may own only one Capitol.",
+					"cost": {
+						"gold": 10000,
+						"ore": 10,
+						"wood": 10
+					},
+					"requires": [
+						"castle"
+					]
+				},
+				"fort": {
+					"name": "Fort",
+					"description": "The Fort provides your town with walls.",
+					"cost": {
+						"gold": 5000,
+						"wood": 20,
+						"ore": 20
+					}
+				},
+				"citadel": {
+					"name": "Citadel",
+					"description": "The Citadel increases the base growth of creatures by 50% and strengthens the town's defenses.",
+					"cost": {
+						"gold": 2500,
+						"ore": 5
+					}
+				},
+				"castle": {
+					"name": "Castle",
+					"description": "The Castle adds two arrow towers to the town's defenses and doubles the base growth of creatures.",
+					"cost": {
+						"gold": 5000,
+						"wood": 10,
+						"ore": 10
+					}
+				},
+				"tavern": {
+					"name": "Tavern",
+					"description": "The Tavern increases the morale of the garrison; you can also recruit heroes and gather news of your rivals there.",
+					"cost": {
+						"gold": 500,
+						"wood": 5
+					}
+				},
+				"tavern_thieves": {
+					"name": "Thieves Guild",
+					"description": "The Thieves Guild deep in the jungle appears automatically once the Tavern is built. Rumours about your rivals can be heard there (click the Tavern to view them).",
+					"requires": [
+						"tavern"
+					],
+					"mode": "auto",
+					"id": 160
+				},
+				"marketplace": {
+					"name": "Marketplace",
+					"description": "The Marketplace allows you to trade resources (the more marketplaces you own, the better the rates).",
+					"cost": {
+						"gold": 500,
+						"wood": 5
+					}
+				},
+				"resourceSilo": {
+					"name": "Resource Silo",
+					"description": "The Resource Silo provides you with 1 extra crystal per day.",
+					"cost": {
+						"gold": 5000,
+						"ore": 5
+					},
+					"requires": [
+						"marketplace"
+					],
+					"produce": {
+						"crystal": 1
+					}
+				},
+				"mageGuild1": {
+					"name": "Mage Guild Level 1",
+					"description": "Visiting heroes can learn the spells in the Mage Guild.",
+					"cost": {
+						"gold": 2000,
+						"wood": 5,
+						"ore": 5
+					}
+				},
+				"mageGuild2": {
+					"name": "Mage Guild Level 2",
+					"description": "Visiting heroes can learn the spells in the Mage Guild.",
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5,
+						"mercury": 4,
+						"sulfur": 4,
+						"crystal": 4,
+						"gems": 4
+					}
+				},
+				"mageGuild3": {
+					"name": "Mage Guild Level 3",
+					"description": "Visiting heroes can learn the spells in the Mage Guild.",
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5,
+						"mercury": 6,
+						"sulfur": 6,
+						"crystal": 6,
+						"gems": 6
+					}
+				},
+				"mageGuild4": {
+					"name": "Mage Guild Level 4",
+					"description": "Visiting heroes can learn the spells in the Mage Guild.",
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5,
+						"mercury": 8,
+						"sulfur": 8,
+						"crystal": 8,
+						"gems": 8
+					}
+				},
+				"mageGuild5": {
+					"name": "Mage Guild Level 5",
+					"description": "Visiting heroes can learn the spells in the Mage Guild.",
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5,
+						"mercury": 10,
+						"sulfur": 10,
+						"crystal": 10,
+						"gems": 10
+					}
+				},
+				"blacksmith": {
+					"name": "Blacksmith",
+					"description": "The Blacksmith provides your army with a Swamp Shaman.",
+					"cost": {
+						"gold": 1000,
+						"ore": 5
+					},
+					"warMachine": "h75CitShamanArt"
+				},
+				"special1": {
+					"name": "Watchtowers",
+					"description": "While defending the town, the garrison and its hero get +2 Attack and +3 Defense.",
+					"cost": {
+						"gold": 2000,
+						"ore": 10,
+						"wood": 10
+					},
+					"requires": [
+						"allOf",
+						[
+							"blacksmith"
+						],
+						[
+							"citadel"
+						]
+					],
+					"bonuses": [
+						{
+							"type": "PRIMARY_SKILL",
+							"subtype": "attack",
+							"val": 2,
+							"propagator": "TOWN_AND_VISITOR"
+						},
+						{
+							"type": "PRIMARY_SKILL",
+							"subtype": "defence",
+							"val": 3,
+							"propagator": "TOWN_AND_VISITOR"
+						}
+					]
+				},
+				"grail": {
+					"name": "Arkath's Eternal Flame",
+					"description": "Arkath's Eternal Flame adds 5000 gold per day and raises creature growth by 50%.\nUndying Dragonfire: Reptilian Molt works for the first 5 rounds of battle instead of 3 in all your armies; without the skill, your Citadel creatures still molt at Basic level (each round they regain 10% of what they lost in the last one).\nVisiting heroes of the Citadel classes learn {Dragonfire Molt}: once per battle the whole army regains part of its losses and is wrapped in dragonfire that burns melee attackers.",
+					"bonuses": [
+						{
+							"type": "H75CIT_MOLTTURNS_H75CT",
+							"val": 2,
+							"hidden": true,
+							"propagator": "PLAYER",
+							"stacking": "h75CitGrail"
+						},
+						{
+							"type": "H75CIT_MOLTBASE_H75CT",
+							"val": 10,
+							"hidden": true,
+							"propagator": "PLAYER",
+							"limiters": [
+								{
+									"type": "HAS_ANOTHER_BONUS_LIMITER",
+									"bonusType": "H75_CIT_H75CT"
+								}
+							],
+							"stacking": "h75CitGrail"
+						},
+						{
+							"type": "BATTLE_EVENT_TRIGGER",
+							"subtype": "h75CitMoltBase",
+							"val": 0,
+							"hidden": true,
+							"addInfo": {
+								"kind": "moltbase"
+							},
+							"propagator": "PLAYER",
+							"limiters": [
+								{
+									"type": "HAS_ANOTHER_BONUS_LIMITER",
+									"bonusType": "H75_CIT_H75CT"
+								}
+							],
+							"stacking": "h75CitMoltBase"
+						}
+					],
+					"configuration": {
+						"visitMode": "hero",
+						"rewards": [
+							{
+								"limiter": {
+									"heroClasses": [
+										"h75CitWarrior",
+										"h75CitPriest"
+									]
+								},
+								"message": "The priests lead you before the Eternal Flame. Its tongues lick your scales, yet do not burn. (You learn Dragonfire Molt)",
+								"bonuses": [
+									{
+										"type": "SPELL",
+										"subtype": "h75CitRebirth",
+										"val": 0,
+										"duration": "PERMANENT",
+										"stacking": "h75CitRebirth"
+									}
+								]
+							},
+							{
+								"limiter": {
+									"noneOf": [
+										{
+											"heroClasses": [
+												"h75CitWarrior",
+												"h75CitPriest"
+											]
+										}
+									]
+								},
+								"message": "The Eternal Flame answers only to heroes of the reptilian peoples."
+							}
+						]
+					}
+				},
+				"horde1": {
+					"name": "Camp",
+					"description": "Iron Ridge and Steel Ridge growth +7 per week.",
+					"cost": {
+						"gold": 1000,
+						"wood": 5
+					},
+					"requires": [
+						"dwellingLvl1"
+					]
+				},
+				"horde2": {
+					"name": "Temple of the Swamp",
+					"description": "Fetish and Idolater growth +4 per week. Excludes the Hives.",
+					"cost": {
+						"gold": 1400,
+						"ore": 5
+					},
+					"requires": [
+						"allOf",
+						[
+							"dwellingLvl2"
+						],
+						[
+							"noneOf",
+							[
+								"horde1Upgr3"
+							]
+						]
+					]
+				},
+				"horde1Upgr3": {
+					"name": "Hives",
+					"description": "Dragonfly and Dragon Serpent growth +4 per week. Excludes the Temple of the Swamp.",
+					"cost": {
+						"gold": 1700,
+						"ore": 5,
+						"wood": 5
+					},
+					"requires": [
+						"allOf",
+						[
+							"dwellingLvl3"
+						],
+						[
+							"noneOf",
+							[
+								"horde2"
+							]
+						]
+					],
+					"bonuses": [
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel3",
+							"val": 4,
+							"description": "Hives %+d"
+						}
+					],
+					"mode": "normal"
+				},
+				"horde1Upgr4": {
+					"name": "Forest of Abundance",
+					"description": "Saurian and Warrior Saurian growth +2 per week. Excludes the Primitive Buds.",
+					"cost": {
+						"gold": 2100,
+						"ore": 3,
+						"wood": 3,
+						"sulfur": 3
+					},
+					"requires": [
+						"allOf",
+						[
+							"dwellingLvl4"
+						],
+						[
+							"noneOf",
+							[
+								"horde1Upgr5"
+							]
+						]
+					],
+					"bonuses": [
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel4",
+							"val": 2,
+							"description": "Forest of Abundance %+d"
+						}
+					],
+					"mode": "normal"
+				},
+				"horde1Upgr5": {
+					"name": "Primitive Buds",
+					"description": "Troglodon and Ancient Troglodon growth +2 per week. Excludes the Forest of Abundance.",
+					"cost": {
+						"gold": 2200,
+						"ore": 5,
+						"sulfur": 3
+					},
+					"requires": [
+						"allOf",
+						[
+							"dwellingLvl5"
+						],
+						[
+							"noneOf",
+							[
+								"horde1Upgr4"
+							]
+						]
+					],
+					"bonuses": [
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel5",
+							"val": 2,
+							"description": "Primitive Buds %+d"
+						}
+					],
+					"mode": "normal"
+				},
+				"horde2Upgr2": {
+					"name": "Temple of Ylath",
+					"description": "Level 6 creature growth +1 per week. Requires the Temple (Kroxigors).",
+					"cost": {
+						"gold": 4000,
+						"ore": 3,
+						"wood": 3,
+						"gems": 3
+					},
+					"requires": [
+						"dwellingLvl6"
+					],
+					"bonuses": [
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel6",
+							"val": 1,
+							"description": "Temple of Ylath %+d"
+						}
+					],
+					"mode": "normal"
+				},
+				"horde2Upgr3": {
+					"name": "Troubled Water",
+					"description": "Level 6 creature growth +1 per week. Requires the Fossil Swamp (Sarcosuchus).",
+					"cost": {
+						"gold": 4000,
+						"ore": 3,
+						"wood": 3,
+						"gems": 3
+					},
+					"requires": [
+						"dwellingUp2Lvl6"
+					],
+					"bonuses": [
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel6",
+							"val": 1,
+							"description": "Troubled Water %+d"
+						}
+					],
+					"mode": "normal"
+				},
+				"special2": {
+					"name": "Holy Wind",
+					"description": "Visiting heroes get +2 Attack and +1 Morale for the rest of the week (once per week).",
+					"cost": {
+						"gold": 500,
+						"sulfur": 2
+					},
+					"configuration": {
+						"visitMode": "hero",
+						"resetParameters": {
+							"weeks": 1,
+							"visitors": true
+						},
+						"rewards": [
+							{
+								"message": "The Holy Wind sweeps over your army. (+2 Attack and +1 Morale this week)",
+								"bonuses": [
+									{
+										"type": "PRIMARY_SKILL",
+										"subtype": "attack",
+										"val": 2,
+										"duration": "ONE_WEEK"
+									},
+									{
+										"type": "MORALE",
+										"val": 1,
+										"duration": "ONE_WEEK"
+									}
+								]
+							}
+						]
+					},
+					"mode": "normal"
+				},
+				"special3": {
+					"name": "The Jungle's Bounty",
+					"description": "The Jungle's Bounty provides 1 wood and 1 ore per day. Excludes the Axe of War.",
+					"cost": {
+						"gold": 3000,
+						"crystal": 2
+					},
+					"requires": [
+						"allOf",
+						[
+							"marketplace"
+						],
+						[
+							"noneOf",
+							[
+								"special4"
+							]
+						]
+					],
+					"produce": {
+						"wood": 1,
+						"ore": 1
+					},
+					"mode": "normal"
+				},
+				"special4": {
+					"name": "Axe of War",
+					"description": "Your heroes are treated as having one more level of Diplomacy when wandering creatures consider joining. Excludes The Jungle's Bounty.",
+					"cost": {
+						"gold": 1000,
+						"ore": 5,
+						"wood": 5
+					},
+					"requires": [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"townHall"
+						],
+						[
+							"noneOf",
+							[
+								"special3"
+							]
+						]
+					],
+					"bonuses": [
+						{
+							"type": "WANDERING_CREATURES_JOIN_BONUS",
+							"val": 1,
+							"valueType": "BASE_NUMBER",
+							"propagator": "PLAYER",
+							"stacking": "h75CitWarAxe"
+						}
+					],
+					"mode": "normal"
+				},
+				"extraTownHall": {
+					"name": "Protective Totem",
+					"description": "In the visiting hero's next battle, the whole army deals +20% damage for the first 3 rounds (once per week). The garrison gets it in sieges too.",
+					"cost": {
+						"gold": 3000,
+						"sulfur": 2
+					},
+					"requires": [
+						"allOf",
+						[
+							"dwellingLvl5"
+						],
+						[
+							"citadel"
+						]
+					],
+					"bonuses": [
+						{
+							"type": "BATTLE_EVENT_TRIGGER",
+							"subtype": "h75CitTotem",
+							"val": 20,
+							"hidden": true,
+							"addInfo": {
+								"kind": "totem"
+							},
+							"propagator": "TOWN_AND_VISITOR"
+						}
+					],
+					"configuration": {
+						"visitMode": "hero",
+						"resetParameters": {
+							"weeks": 1,
+							"visitors": true
+						},
+						"rewards": [
+							{
+								"message": "The power of the Totem fills your troops. (+20% damage for the first 3 rounds of the next battle)",
+								"bonuses": [
+									{
+										"type": "BATTLE_EVENT_TRIGGER",
+										"subtype": "h75CitTotem",
+										"val": 20,
+										"hidden": true,
+										"addInfo": {
+											"kind": "totem"
+										},
+										"duration": "ONE_BATTLE"
+									}
+								]
+							}
+						]
+					},
+					"mode": "normal"
+				},
+				"extraCityHall": {
+					"name": "Climate Amplifier",
+					"description": "For the rest of the week the visiting hero casts Air and Earth spells one level higher, up to Expert (once per week). A hero staying in the town has it too; the two do not stack.",
+					"cost": {
+						"gold": 1000,
+						"ore": 1,
+						"mercury": 1,
+						"sulfur": 1,
+						"crystal": 1,
+						"gems": 1
+					},
+					"requires": [
+						"mageGuild2"
+					],
+					"bonuses": [
+						{
+							"type": "MAGIC_SCHOOL_SKILL",
+							"subtype": "air",
+							"val": 1,
+							"stacking": "h75CitAmplifier",
+							"propagator": "TOWN_AND_VISITOR"
+						},
+						{
+							"type": "MAGIC_SCHOOL_SKILL",
+							"subtype": "earth",
+							"val": 1,
+							"stacking": "h75CitAmplifier",
+							"propagator": "TOWN_AND_VISITOR"
+						}
+					],
+					"configuration": {
+						"visitMode": "hero",
+						"resetParameters": {
+							"weeks": 1,
+							"visitors": true
+						},
+						"rewards": [
+							{
+								"message": "Wind and earth answer your call. (Air and Earth spells one level higher this week)",
+								"bonuses": [
+									{
+										"type": "MAGIC_SCHOOL_SKILL",
+										"subtype": "air",
+										"val": 1,
+										"stacking": "h75CitAmplifier",
+										"duration": "ONE_WEEK"
+									},
+									{
+										"type": "MAGIC_SCHOOL_SKILL",
+										"subtype": "earth",
+										"val": 1,
+										"stacking": "h75CitAmplifier",
+										"duration": "ONE_WEEK"
+									}
+								]
+							}
+						]
+					},
+					"mode": "normal"
+				},
+				"extraCapitol": {
+					"name": "Thick Jungle",
+					"description": "Enemy units besieging the town get -1 Speed and -1 Morale, with or without a defending hero.",
+					"cost": {
+						"gold": 1000,
+						"ore": 5
+					},
+					"requires": [
+						"fort"
+					],
+					"bonuses": [
+						{
+							"type": "BATTLE_EVENT_TRIGGER",
+							"subtype": "h75CitJungle",
+							"val": 1,
+							"hidden": true,
+							"addInfo": {
+								"kind": "jungle"
+							},
+							"propagator": "TOWN_AND_VISITOR"
+						}
+					],
+					"mode": "normal"
+				},
+				"horde1Upgr2": {
+					"name": "Prolific Culture",
+					"description": "At the start of each week, provides 1-4 of one random rare resource.",
+					"cost": {
+						"gold": 3000,
+						"ore": 2,
+						"wood": 2
+					},
+					"requires": [
+						"blacksmith"
+					],
+					"type": "mysticPond",
+					"mode": "normal"
+				},
+				"horde2Upgr4": {
+					"name": "Town Portal",
+					"description": "Visiting heroes with a spellbook and enough Wisdom for level 4 spells learn Town Portal (those who cannot may come back later).",
+					"cost": {
+						"gold": 1500,
+						"ore": 2,
+						"wood": 2,
+						"crystal": 2
+					},
+					"requires": [
+						"mageGuild2"
+					],
+					"configuration": {
+						"visitMode": "hero",
+						"rewards": [
+							{
+								"message": "The runes of the portal are inscribed in your spellbook. (You learn Town Portal)",
+								"spells": [
+									"townPortal"
+								],
+								"limiter": {
+									"canLearnSpells": [
+										"townPortal"
+									]
+								}
+							}
+						]
+					},
+					"mode": "normal"
+				},
+				"horde2Upgr5": {
+					"name": "Centaur Caves",
+					"description": "Visiting heroes learn Summon Centaurs: summons a stack of Saurian Centaurs equal to Spell Power. Wisdom is not needed, but casting requires a spellbook.",
+					"cost": {
+						"gold": 8000,
+						"ore": 10,
+						"wood": 10,
+						"mercury": 5
+					},
+					"requires": [
+						"allOf",
+						[
+							"dwellingLvl5"
+						],
+						[
+							"mageGuild2"
+						]
+					],
+					"configuration": {
+						"visitMode": "hero",
+						"rewards": [
+							{
+								"message": "The elders of the Centaur Caves agree to march with you. (You learn Summon Centaurs)",
+								"bonuses": [
+									{
+										"type": "SPELL",
+										"subtype": "h75CitSummonCentaur",
+										"val": 0,
+										"duration": "PERMANENT",
+										"stacking": "h75CitSummonCentaur"
+									}
+								]
+							}
+						]
+					},
+					"mode": "normal"
+				},
+				"horde1Upgr": {
+					"name": "Hydra Glade",
+					"description": "While your kingdom has a Hydra Glade, the first time one of your Citadel stacks is wiped out in a battle (clones, summons and war machines do not count), Reptilian Hydras arrive beside it: one per 10 hero levels, at least one. Once per battle; they leave afterwards.",
+					"cost": {
+						"gold": 20000,
+						"ore": 20,
+						"crystal": 15,
+						"gems": 15
+					},
+					"requires": [
+						"allOf",
+						[
+							"castle"
+						],
+						[
+							"mageGuild4"
+						],
+						[
+							"anyOf",
+							[
+								"dwellingUpLvl7"
+							],
+							[
+								"dwellingUp3Lvl7"
+							]
+						]
+					],
+					"bonuses": [
+						{
+							"type": "BATTLE_EVENT_TRIGGER",
+							"subtype": "h75CitGlade",
+							"val": 1,
+							"hidden": true,
+							"addInfo": {
+								"kind": "glade"
+							},
+							"propagator": "PLAYER"
+						},
+						{
+							"type": "H75CIT_GLADE_H75CT",
+							"val": 1,
+							"valueType": "BASE_NUMBER",
+							"updater": "TIMES_HERO_LEVEL",
+							"hidden": true,
+							"stacking": "h75CitGlade",
+							"propagator": "PLAYER"
+						}
+					],
+					"mode": "normal"
+				},
+				"dwellingLvl1": {
+					"name": "Garrison of Ridges",
+					"description": "The Garrison of Ridges lets you recruit Iron Ridges.",
+					"cost": {
+						"gold": 400
+					},
+					"requires": [
+						"fort"
+					]
+				},
+				"dwellingUpLvl1": {
+					"name": "Upg. Garrison of Ridges",
+					"description": "The Upg. Garrison of Ridges lets you recruit Steel Ridges.",
+					"cost": {
+						"gold": 1000,
+						"ore": 5
+					},
+					"upgrades": "dwellingLvl1"
+				},
+				"dwellingLvl2": {
+					"name": "Temple of Contemplations",
+					"description": "The Temple of Contemplations lets you recruit Fetishes.",
+					"cost": {
+						"gold": 1000,
+						"wood": 5
+					},
+					"requires": [
+						"dwellingLvl1"
+					]
+				},
+				"dwellingUpLvl2": {
+					"name": "Upg. Temple of Contemplations",
+					"description": "The Upg. Temple of Contemplations lets you recruit Idolaters.",
+					"cost": {
+						"gold": 1400,
+						"gems": 2
+					},
+					"upgrades": "dwellingLvl2"
+				},
+				"dwellingLvl3": {
+					"name": "Dark Cave",
+					"description": "The Dark Cave lets you recruit Dragonflies.",
+					"cost": {
+						"gold": 1400,
+						"wood": 5
+					},
+					"requires": [
+						"dwellingLvl1"
+					]
+				},
+				"dwellingUpLvl3": {
+					"name": "Upg. Dark Cave",
+					"description": "The Upg. Dark Cave lets you recruit Dragon Serpents.",
+					"cost": {
+						"gold": 1700,
+						"mercury": 5
+					},
+					"upgrades": "dwellingLvl3"
+				},
+				"dwellingLvl4": {
+					"name": "Rainforest",
+					"description": "The Rainforest lets you recruit Saurians.",
+					"cost": {
+						"gold": 2000,
+						"ore": 5
+					},
+					"requires": [
+						"allOf",
+						[
+							"dwellingLvl2"
+						],
+						[
+							"special2"
+						]
+					]
+				},
+				"dwellingUpLvl4": {
+					"name": "Upg. Rainforest",
+					"description": "The Upg. Rainforest lets you recruit Warrior Saurians.",
+					"cost": {
+						"gold": 2500,
+						"mercury": 3,
+						"ore": 5
+					},
+					"upgrades": "dwellingLvl4"
+				},
+				"dwellingLvl5": {
+					"name": "Troglodon Bud",
+					"description": "The Troglodon Bud lets you recruit Troglodons.",
+					"cost": {
+						"gold": 2500,
+						"ore": 5,
+						"wood": 5,
+						"crystal": 3
+					},
+					"requires": [
+						"allOf",
+						[
+							"dwellingLvl4"
+						],
+						[
+							"dwellingLvl3"
+						],
+						[
+							"mageGuild1"
+						]
+					]
+				},
+				"dwellingUpLvl5": {
+					"name": "Upg. Troglodon Bud",
+					"description": "The Upg. Troglodon Bud lets you recruit Ancient Troglodons.",
+					"cost": {
+						"gold": 3500,
+						"ore": 5,
+						"wood": 5,
+						"mercury": 3
+					},
+					"upgrades": "dwellingLvl5"
+				},
+				"dwellingLvl6": {
+					"name": "Temple",
+					"description": "The Temple lets you recruit Kroxigors.\nYou can build either the Temple or the Fossil Swamp, not both.",
+					"cost": {
+						"gold": 5000,
+						"wood": 5,
+						"ore": 5,
+						"gems": 3
+					},
+					"requires": [
+						"allOf",
+						[
+							"dwellingLvl5"
+						],
+						[
+							"citadel"
+						],
+						[
+							"noneOf",
+							[
+								"dwellingUp2Lvl6"
+							]
+						]
+					]
+				},
+				"dwellingUpLvl6": {
+					"name": "Upg. Temple",
+					"description": "The Upg. Temple lets you recruit Sacred Kroxigors.",
+					"cost": {
+						"gold": 7000,
+						"wood": 5,
+						"crystal": 5
+					},
+					"upgrades": "dwellingLvl6"
+				},
+				"dwellingUp2Lvl6": {
+					"name": "Fossil Swamp",
+					"description": "The Fossil Swamp lets you recruit Sarcosuchuses.\nYou can build either the Fossil Swamp or the Temple, not both.",
+					"cost": {
+						"gold": 5000,
+						"wood": 5,
+						"ore": 5,
+						"mercury": 3
+					},
+					"requires": [
+						"allOf",
+						[
+							"dwellingLvl5"
+						],
+						[
+							"citadel"
+						],
+						[
+							"noneOf",
+							[
+								"dwellingLvl6"
+							]
+						]
+					]
+				},
+				"dwellingUp3Lvl6": {
+					"name": "Upg. Fossil Swamp",
+					"description": "The Upg. Fossil Swamp lets you recruit Deinosuchuses.",
+					"cost": {
+						"gold": 7000,
+						"ore": 5,
+						"sulfur": 5
+					},
+					"upgrades": "dwellingUp2Lvl6"
+				},
+				"dwellingLvl7": {
+					"name": "Tyrant Lizard Stomping Grounds",
+					"description": "The Tyrant Lizard Stomping Grounds lets you recruit Tyrant Lizards.\nYou can build either the Tyrant Lizard Stomping Grounds or the Mountain Nests, not both.",
+					"cost": {
+						"gold": 12000,
+						"ore": 10,
+						"wood": 5,
+						"crystal": 10
+					},
+					"requires": [
+						"allOf",
+						[
+							"anyOf",
+							[
+								"dwellingLvl6"
+							],
+							[
+								"dwellingUp2Lvl6"
+							]
+						],
+						[
+							"mageGuild3"
+						],
+						[
+							"noneOf",
+							[
+								"dwellingUp2Lvl7"
+							]
+						]
+					]
+				},
+				"dwellingUpLvl7": {
+					"name": "Upg. Tyrant Lizard Stomping Grounds",
+					"description": "The Upg. Tyrant Lizard Stomping Grounds lets you recruit Plated Tyrants.",
+					"cost": {
+						"gold": 15000,
+						"sulfur": 10,
+						"wood": 10,
+						"ore": 5
+					},
+					"upgrades": "dwellingLvl7"
+				},
+				"dwellingUp2Lvl7": {
+					"name": "Mountain Nests",
+					"description": "The Mountain Nests lets you recruit Terradons.\nYou can build either the Mountain Nests or the Tyrant Lizard Stomping Grounds, not both.",
+					"cost": {
+						"gold": 12000,
+						"ore": 10,
+						"wood": 5,
+						"gems": 10
+					},
+					"requires": [
+						"allOf",
+						[
+							"anyOf",
+							[
+								"dwellingLvl6"
+							],
+							[
+								"dwellingUp2Lvl6"
+							]
+						],
+						[
+							"mageGuild3"
+						],
+						[
+							"noneOf",
+							[
+								"dwellingLvl7"
+							]
+						]
+					]
+				},
+				"dwellingUp3Lvl7": {
+					"name": "Upg. Mountain Nests",
+					"description": "The Upg. Mountain Nests lets you recruit Enraged Terradons.",
+					"cost": {
+						"gold": 15000,
+						"mercury": 10,
+						"ore": 10,
+						"wood": 5
+					},
+					"upgrades": "dwellingUp2Lvl7"
+				}
+			},
+			"guildSpells": {
+				"summonBoat": 4,
+				"scuttleBoat": 5,
+				"visions": 2,
+				"viewEarth": 3,
+				"disguise": 2,
+				"viewAir": 3,
+				"fly": 11,
+				"waterWalk": 10,
+				"dimensionDoor": 11,
+				"townPortal": 10,
+				"quicksand": 10,
+				"landMine": 8,
+				"forceField": 5,
+				"fireWall": 4,
+				"earthquake": 5,
+				"magicArrow": 30,
+				"iceBolt": 35,
+				"lightningBolt": 38,
+				"implosion": 10,
+				"chainLightning": 20,
+				"frostRing": 16,
+				"fireball": 8,
+				"inferno": 5,
+				"meteorShower": 20,
+				"destroyUndead": 9,
+				"shield": 6,
+				"airShield": 14,
+				"fireShield": 5,
+				"protectAir": 2,
+				"protectFire": 3,
+				"protectWater": 3,
+				"protectEarth": 4,
+				"antiMagic": 9,
+				"dispel": 10,
+				"magicMirror": 10,
+				"cure": 8,
+				"resurrection": 20,
+				"bless": 7,
+				"curse": 1,
+				"precision": 10,
+				"weakness": 2,
+				"stoneSkin": 14,
+				"disruptingRay": 10,
+				"prayer": 7,
+				"mirth": 4,
+				"sorrow": 5,
+				"fortune": 10,
+				"misfortune": 4,
+				"haste": 14,
+				"slow": 8,
+				"slayer": 5,
+				"frenzy": 5,
+				"counterstrike": 14,
+				"berserk": 5,
+				"hypnotize": 10,
+				"forgetfulness": 7,
+				"blind": 4,
+				"teleport": 8,
+				"removeObstacle": 5,
+				"clone": 7,
+				"earthElemental": 20,
+				"waterElemental": 10,
+				"airElemental": 10,
+				"armageddon": 5,
+				"bloodlust": 5,
+				"fireElemental": 5,
+				"animateDead": 2,
+				"deathRipple": 2,
+				"sacrifice": 2
+			},
+			"siege": {
+				"shooter": "h75CitFetish",
+				"imagePrefix": "h75/citadel/siege/SgCt",
+				"gate": {
+					"arch": {
+						"x": 483,
+						"y": 236
+					},
+					"gate": {
+						"x": 392,
+						"y": 253
+					}
+				},
+				"moat": {
+					"bank": {
+						"x": 376,
+						"y": 70
+					},
+					"moat": {
+						"x": 383,
+						"y": 95
+					}
+				},
+				"static": {
+					"background": {
+						"x": 599,
+						"y": 62
+					},
+					"bottom": {
+						"x": 522,
+						"y": 382
+					},
+					"top": {
+						"x": 508,
+						"y": 130
+					}
+				},
+				"towers": {
+					"bottom": {
+						"battlement": {
+							"x": 599,
+							"y": 505
+						},
+						"creature": {
+							"x": 372,
+							"y": 308
+						},
+						"tower": {
+							"x": 599,
+							"y": 505
+						}
+					},
+					"keep": {
+						"battlement": {
+							"x": 721,
+							"y": 178
+						},
+						"creature": {
+							"x": 541,
+							"y": -37
+						},
+						"tower": {
+							"x": 721,
+							"y": 178
+						}
+					},
+					"top": {
+						"battlement": {
+							"x": 548,
+							"y": 27
+						},
+						"creature": {
+							"x": 326,
+							"y": -182
+						},
+						"tower": {
+							"x": 548,
+							"y": 27
+						}
+					}
+				},
+				"walls": {
+					"bottom": {
+						"x": 546,
+						"y": 441
+					},
+					"bottomMid": {
+						"x": 486,
+						"y": 306
+					},
+					"upper": {
+						"x": 526,
+						"y": 80
+					},
+					"upperMid": {
+						"x": 498,
+						"y": 184
+					}
+				},
+				"towerIconSmall": "h75/citadel/town/icons/tower-small.png",
+				"towerIconLarge": "h75/citadel/town/icons/tower-large.png"
+			},
+			"structures": {
+				"dwellingLvl3": {
+					"animation": "h75/citadel/town/dwellingLvl3.json",
+					"area": "h75/citadel/town/area/dwellingLvl3.png",
+					"border": "h75/citadel/town/border/dwellingLvl3.png",
+					"x": 724,
+					"y": 35,
+					"z": 1
+				},
+				"dwellingUp2Lvl7": {
+					"animation": "h75/citadel/town/dwellingUp2Lvl7.json",
+					"area": "h75/citadel/town/area/dwellingUp2Lvl7.png",
+					"border": "h75/citadel/town/border/dwellingUp2Lvl7.png",
+					"x": 102,
+					"y": 66,
+					"z": 2
+				},
+				"dwellingUp3Lvl7": {
+					"animation": "h75/citadel/town/dwellingUp3Lvl7.json",
+					"area": "h75/citadel/town/area/dwellingUp3Lvl7.png",
+					"border": "h75/citadel/town/border/dwellingUp3Lvl7.png",
+					"x": 93,
+					"y": 56,
+					"z": 3
+				},
+				"dwellingUpLvl3": {
+					"animation": "h75/citadel/town/dwellingUpLvl3.json",
+					"area": "h75/citadel/town/area/dwellingUpLvl3.png",
+					"border": "h75/citadel/town/border/dwellingUpLvl3.png",
+					"x": 713,
+					"y": 19,
+					"z": 4
+				},
+				"grail": {
+					"animation": "h75/citadel/town/grail.json",
+					"area": "h75/citadel/town/area/grail.png",
+					"border": "h75/citadel/town/border/grail.png",
+					"x": 350,
+					"y": 65,
+					"z": 5
+				},
+				"special2": {
+					"animation": "h75/citadel/town/citHolyWind.json",
+					"area": "h75/citadel/town/area/citHolyWind.png",
+					"border": "h75/citadel/town/border/citHolyWind.png",
+					"x": 203,
+					"y": 58,
+					"z": 6
+				},
+				"dwellingUp2Lvl6": {
+					"animation": "h75/citadel/town/dwellingUp2Lvl6.json",
+					"area": "h75/citadel/town/area/dwellingUp2Lvl6.png",
+					"border": "h75/citadel/town/border/dwellingUp2Lvl6.png",
+					"x": 518,
+					"y": 52,
+					"z": 7
+				},
+				"dwellingUpLvl6": {
+					"animation": "h75/citadel/town/dwellingUpLvl6.json",
+					"area": "h75/citadel/town/area/dwellingUpLvl6.png",
+					"border": "h75/citadel/town/border/dwellingUpLvl6.png",
+					"x": 524,
+					"y": 29,
+					"z": 8
+				},
+				"dwellingUp3Lvl6": {
+					"animation": "h75/citadel/town/dwellingUp3Lvl6.json",
+					"area": "h75/citadel/town/area/dwellingUp3Lvl6.png",
+					"border": "h75/citadel/town/border/dwellingUp3Lvl6.png",
+					"x": 512,
+					"y": 39,
+					"z": 9
+				},
+				"dwellingLvl6": {
+					"animation": "h75/citadel/town/dwellingLvl6.json",
+					"area": "h75/citadel/town/area/dwellingLvl6.png",
+					"border": "h75/citadel/town/border/dwellingLvl6.png",
+					"x": 526,
+					"y": 89,
+					"z": 10
+				},
+				"horde2Upgr2": {
+					"animation": "h75/citadel/town/citYlathTemple.json",
+					"area": "h75/citadel/town/area/citYlathTemple.png",
+					"border": "h75/citadel/town/border/citYlathTemple.png",
+					"x": 407,
+					"y": 65,
+					"z": 11
+				},
+				"horde2Upgr3": {
+					"animation": "h75/citadel/town/citSurgingWater.json",
+					"area": "h75/citadel/town/area/citSurgingWater.png",
+					"border": "h75/citadel/town/border/citSurgingWater.png",
+					"x": 417,
+					"y": 93,
+					"z": 12
+				},
+				"extraCapitol": {
+					"animation": "h75/citadel/town/citThickJungle.json",
+					"area": "h75/citadel/town/area/citThickJungle.png",
+					"border": "h75/citadel/town/border/citThickJungle.png",
+					"x": 361,
+					"y": 125,
+					"z": 13
+				},
+				"dwellingLvl2": {
+					"animation": "h75/citadel/town/dwellingLvl2.json",
+					"area": "h75/citadel/town/area/dwellingLvl2.png",
+					"border": "h75/citadel/town/border/dwellingLvl2.png",
+					"x": 459,
+					"y": 126,
+					"z": 14
+				},
+				"dwellingUpLvl2": {
+					"animation": "h75/citadel/town/dwellingUpLvl2.json",
+					"area": "h75/citadel/town/area/dwellingUpLvl2.png",
+					"border": "h75/citadel/town/border/dwellingUpLvl2.png",
+					"x": 456,
+					"y": 88,
+					"z": 15
+				},
+				"special1": {
+					"animation": "h75/citadel/town/special1.json",
+					"area": "h75/citadel/town/area/special1.png",
+					"border": "h75/citadel/town/border/special1.png",
+					"x": 15,
+					"y": 127,
+					"z": 16
+				},
+				"villageHall": {
+					"animation": "h75/citadel/town/villageHall.json",
+					"area": "h75/citadel/town/area/villageHall.png",
+					"border": "h75/citadel/town/border/villageHall.png",
+					"x": 568,
+					"y": 156,
+					"z": 17
+				},
+				"horde2": {
+					"animation": "h75/citadel/town/horde2.json",
+					"area": "h75/citadel/town/area/horde2.png",
+					"border": "h75/citadel/town/border/horde2.png",
+					"x": 511,
+					"y": 194,
+					"z": 18
+				},
+				"mageGuild1": {
+					"animation": "h75/citadel/town/mageGuild1.json",
+					"area": "h75/citadel/town/area/mageGuild1.png",
+					"border": "h75/citadel/town/border/mageGuild1.png",
+					"x": 264,
+					"y": 158,
+					"z": 19
+				},
+				"special4": {
+					"animation": "h75/citadel/town/citWarAxe.json",
+					"area": "h75/citadel/town/area/citWarAxe.png",
+					"border": "h75/citadel/town/border/citWarAxe.png",
+					"x": 189,
+					"y": 137,
+					"z": 20
+				},
+				"mageGuild2": {
+					"animation": "h75/citadel/town/mageGuild2.json",
+					"area": "h75/citadel/town/area/mageGuild2.png",
+					"border": "h75/citadel/town/border/mageGuild2.png",
+					"x": 246,
+					"y": 111,
+					"z": 21
+				},
+				"mageGuild3": {
+					"animation": "h75/citadel/town/mageGuild3.json",
+					"area": "h75/citadel/town/area/mageGuild3.png",
+					"border": "h75/citadel/town/border/mageGuild3.png",
+					"x": 243,
+					"y": 111,
+					"z": 22
+				},
+				"mageGuild5": {
+					"animation": "h75/citadel/town/mageGuild5.json",
+					"area": "h75/citadel/town/area/mageGuild5.png",
+					"border": "h75/citadel/town/border/mageGuild5.png",
+					"x": 243,
+					"y": 100,
+					"z": 23
+				},
+				"mageGuild4": {
+					"animation": "h75/citadel/town/mageGuild4.json",
+					"area": "h75/citadel/town/area/mageGuild4.png",
+					"border": "h75/citadel/town/border/mageGuild4.png",
+					"x": 242,
+					"y": 100,
+					"z": 24
+				},
+				"capitol": {
+					"animation": "h75/citadel/town/capitol.json",
+					"area": "h75/citadel/town/area/capitol.png",
+					"border": "h75/citadel/town/border/capitol.png",
+					"x": 554,
+					"y": 53,
+					"z": 25
+				},
+				"townHall": {
+					"animation": "h75/citadel/town/townHall.json",
+					"area": "h75/citadel/town/area/townHall.png",
+					"border": "h75/citadel/town/border/townHall.png",
+					"x": 573,
+					"y": 78,
+					"z": 26
+				},
+				"cityHall": {
+					"animation": "h75/citadel/town/cityHall.json",
+					"area": "h75/citadel/town/area/cityHall.png",
+					"border": "h75/citadel/town/border/cityHall.png",
+					"x": 554,
+					"y": 73,
+					"z": 27
+				},
+				"horde1Upgr3": {
+					"animation": "h75/citadel/town/citHives.json",
+					"area": "h75/citadel/town/area/citHives.png",
+					"border": "h75/citadel/town/border/citHives.png",
+					"x": 508,
+					"y": 168,
+					"z": 28
+				},
+				"extraTownHall": {
+					"animation": "h75/citadel/town/citTotem.json",
+					"area": "h75/citadel/town/area/citTotem.png",
+					"border": "h75/citadel/town/border/citTotem.png",
+					"x": 354,
+					"y": 196,
+					"z": 29
+				},
+				"special3": {
+					"animation": "h75/citadel/town/citJungleBounty.json",
+					"area": "h75/citadel/town/area/citJungleBounty.png",
+					"border": "h75/citadel/town/border/citJungleBounty.png",
+					"x": 188,
+					"y": 149,
+					"z": 30
+				},
+				"tavern": {
+					"animation": "h75/citadel/town/tavern.json",
+					"area": "h75/citadel/town/area/tavern.png",
+					"border": "h75/citadel/town/border/tavern.png",
+					"x": 394,
+					"y": 185,
+					"z": 31
+				},
+				"dwellingUpLvl1": {
+					"animation": "h75/citadel/town/dwellingUpLvl1.json",
+					"area": "h75/citadel/town/area/dwellingUpLvl1.png",
+					"border": "h75/citadel/town/border/dwellingUpLvl1.png",
+					"x": 726,
+					"y": 182,
+					"z": 32
+				},
+				"dwellingLvl1": {
+					"animation": "h75/citadel/town/dwellingLvl1.json",
+					"area": "h75/citadel/town/area/dwellingLvl1.png",
+					"border": "h75/citadel/town/border/dwellingLvl1.png",
+					"x": 728,
+					"y": 243,
+					"z": 33
+				},
+				"resourceSilo": {
+					"animation": "h75/citadel/town/resourceSilo.json",
+					"area": "h75/citadel/town/area/resourceSilo.png",
+					"border": "h75/citadel/town/border/resourceSilo.png",
+					"x": 557,
+					"y": 231,
+					"z": 34
+				},
+				"fort": {
+					"animation": "h75/citadel/town/fort.json",
+					"area": "h75/citadel/town/area/fort.png",
+					"border": "h75/citadel/town/border/fort.png",
+					"x": 30,
+					"y": 215,
+					"z": 35
+				},
+				"citadel": {
+					"animation": "h75/citadel/town/citadel.json",
+					"area": "h75/citadel/town/area/citadel.png",
+					"border": "h75/citadel/town/border/citadel.png",
+					"x": 23,
+					"y": 193,
+					"z": 36
+				},
+				"castle": {
+					"animation": "h75/citadel/town/castle.json",
+					"area": "h75/citadel/town/area/castle.png",
+					"border": "h75/citadel/town/border/castle.png",
+					"x": 27,
+					"y": 170,
+					"z": 37
+				},
+				"marketplace": {
+					"animation": "h75/citadel/town/marketplace.json",
+					"area": "h75/citadel/town/area/marketplace.png",
+					"border": "h75/citadel/town/border/marketplace.png",
+					"x": 465,
+					"y": 234,
+					"z": 38
+				},
+				"horde1Upgr4": {
+					"animation": "h75/citadel/town/citAbundance.json",
+					"area": "h75/citadel/town/area/citAbundance.png",
+					"border": "h75/citadel/town/border/citAbundance.png",
+					"x": 600,
+					"y": 237,
+					"z": 39
+				},
+				"horde1": {
+					"animation": "h75/citadel/town/horde1.json",
+					"area": "h75/citadel/town/area/horde1.png",
+					"border": "h75/citadel/town/border/horde1.png",
+					"x": 748,
+					"y": 251,
+					"z": 40
+				},
+				"horde1Upgr5": {
+					"animation": "h75/citadel/town/citPrimitiveBuds.json",
+					"area": "h75/citadel/town/area/citPrimitiveBuds.png",
+					"border": "h75/citadel/town/border/citPrimitiveBuds.png",
+					"x": 609,
+					"y": 250,
+					"z": 41
+				},
+				"horde2Upgr4": {
+					"animation": "h75/citadel/town/citReturnPortal.json",
+					"area": "h75/citadel/town/area/citReturnPortal.png",
+					"border": "h75/citadel/town/border/citReturnPortal.png",
+					"x": 217,
+					"y": 254,
+					"z": 42
+				},
+				"blacksmith": {
+					"animation": "h75/citadel/town/blacksmith.json",
+					"area": "h75/citadel/town/area/blacksmith.png",
+					"border": "h75/citadel/town/border/blacksmith.png",
+					"x": 273,
+					"y": 248,
+					"z": 43
+				},
+				"extraCityHall": {
+					"animation": "h75/citadel/town/citAmplifier.json",
+					"area": "h75/citadel/town/area/citAmplifier.png",
+					"border": "h75/citadel/town/border/citAmplifier.png",
+					"x": 446,
+					"y": 306,
+					"z": 44
+				},
+				"horde1Upgr2": {
+					"animation": "h75/citadel/town/citCulture.json",
+					"area": "h75/citadel/town/area/citCulture.png",
+					"border": "h75/citadel/town/border/citCulture.png",
+					"x": 383,
+					"y": 265,
+					"z": 45
+				},
+				"tavern_thieves": {
+					"animation": "h75/citadel/town/tavern_thieves.json",
+					"area": "h75/citadel/town/area/tavern_thieves.png",
+					"border": "h75/citadel/town/border/tavern_thieves.png",
+					"x": 514,
+					"y": 283,
+					"z": 46
+				},
+				"dwellingUpLvl4": {
+					"animation": "h75/citadel/town/dwellingUpLvl4.json",
+					"area": "h75/citadel/town/area/dwellingUpLvl4.png",
+					"border": "h75/citadel/town/border/dwellingUpLvl4.png",
+					"x": 205,
+					"y": 282,
+					"z": 47
+				},
+				"dwellingLvl4": {
+					"animation": "h75/citadel/town/dwellingLvl4.json",
+					"area": "h75/citadel/town/area/dwellingLvl4.png",
+					"border": "h75/citadel/town/border/dwellingLvl4.png",
+					"x": 204,
+					"y": 301,
+					"z": 48
+				},
+				"horde2Upgr5": {
+					"animation": "h75/citadel/town/citCentaurCaves.json",
+					"area": "h75/citadel/town/area/citCentaurCaves.png",
+					"border": "h75/citadel/town/border/citCentaurCaves.png",
+					"x": 134,
+					"y": 299,
+					"z": 49
+				},
+				"dwellingLvl5": {
+					"animation": "h75/citadel/town/dwellingLvl5.json",
+					"area": "h75/citadel/town/area/dwellingLvl5.png",
+					"border": "h75/citadel/town/border/dwellingLvl5.png",
+					"x": 50,
+					"y": 261,
+					"z": 50
+				},
+				"dwellingUpLvl5": {
+					"animation": "h75/citadel/town/dwellingUpLvl5.json",
+					"area": "h75/citadel/town/area/dwellingUpLvl5.png",
+					"border": "h75/citadel/town/border/dwellingUpLvl5.png",
+					"x": 51,
+					"y": 256,
+					"z": 51
+				},
+				"horde1Upgr": {
+					"animation": "h75/citadel/town/citHydraGlade.json",
+					"area": "h75/citadel/town/area/citHydraGlade.png",
+					"border": "h75/citadel/town/border/citHydraGlade.png",
+					"x": 0,
+					"y": 294,
+					"z": 52
+				},
+				"dwellingLvl7": {
+					"animation": "h75/citadel/town/dwellingLvl7.json",
+					"area": "h75/citadel/town/area/dwellingLvl7.png",
+					"border": "h75/citadel/town/border/dwellingLvl7.png",
+					"x": 661,
+					"y": 256,
+					"z": 53
+				},
+				"dwellingUpLvl7": {
+					"animation": "h75/citadel/town/dwellingUpLvl7.json",
+					"area": "h75/citadel/town/area/dwellingUpLvl7.png",
+					"border": "h75/citadel/town/border/dwellingUpLvl7.png",
+					"x": 664,
+					"y": 260,
+					"z": 54
+				}
+			},
+			"mapObject": {
+				"templates": {
+					"village": {
+						"animation": "h75/citadel/map/h75CitTownVillage.def",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVBBBV",
+							"VBBBBB",
+							"VBBABB"
+						]
+					},
+					"fort": {
+						"animation": "h75/citadel/map/h75CitTownFort.def",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVBBBV",
+							"VBBBBB",
+							"VBBABB"
+						]
+					},
+					"citadel": {
+						"animation": "h75/citadel/map/h75CitTownCitadel.def",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVBBBV",
+							"VBBBBB",
+							"VBBABB"
+						]
+					},
+					"castle": {
+						"animation": "h75/citadel/map/h75CitTownCastle.def",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVBBBV",
+							"VBBBBB",
+							"VBBABB"
+						]
+					},
+					"capitol": {
+						"animation": "h75/citadel/map/h75CitTownCapitol.def",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVBBBV",
+							"VBBBBB",
+							"VBBABB"
+						]
+					}
+				},
+				"filters": {
+					"fort": [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"noneOf",
+							[
+								"citadel"
+							]
+						]
+					],
+					"citadel": [
+						"allOf",
+						[
+							"citadel"
+						],
+						[
+							"noneOf",
+							[
+								"castle"
+							]
+						]
+					],
+					"castle": [
+						"allOf",
+						[
+							"castle"
+						],
+						[
+							"noneOf",
+							[
+								"capitol"
+							]
+						]
+					]
+				}
+			},
+			"musicTheme": [
+				"music/h75/citadelTown"
+			],
+			"tavernVideo": "h75CitTavern.ogv",
+			"guildBackground": [
+				"TPMAGE.bmp"
+			],
+			"guildWindow": [
+				"h75/citadel/town/guild-window.png"
+			],
+			"hallBackground": "h75/citadel/town/hall-bg",
+			"townBackground": "h75/citadel/town/background.png",
+			"buildingsIcons": "h75/citadel/town/hall.json",
+			"icons": {
+				"village": {
+					"normal": {
+						"large": "h75/citadel/town/icons/village-large.png",
+						"small": "h75/citadel/town/icons/village-small.png"
+					},
+					"built": {
+						"large": "h75/citadel/town/icons/village-large-built.png",
+						"small": "h75/citadel/town/icons/village-small-built.png"
+					}
+				},
+				"fort": {
+					"normal": {
+						"large": "h75/citadel/town/icons/fort-large.png",
+						"small": "h75/citadel/town/icons/fort-small.png"
+					},
+					"built": {
+						"large": "h75/citadel/town/icons/fort-large-built.png",
+						"small": "h75/citadel/town/icons/fort-small-built.png"
+					}
+				}
+			}
+		}
+	}
+}

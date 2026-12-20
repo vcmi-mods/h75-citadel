@@ -1,0 +1,1239 @@
+{
+	"h75CitTlaaTlar": {
+		"class": "h75CitPriest",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Tlaa-Tlar",
+			"biography": "Tlaa-Tlar lives on the ridge of the Iron Ridges and is older than any tree that grows there. Every generation of them has learned to hold a spear before his stone steps, and all remember his words: the harder your back, the less you need to look behind you.",
+			"specialty": {
+				"name": "Iron Ridges",
+				"tooltip": "Creature Bonus: Iron Ridges",
+				"description": "Increases the Attack and Defense skills of Iron Ridges and their upgrades by 10% for every level. Speed +1."
+			}
+		},
+		"images": {
+			"large": "h75/citadel/heroes/portrait/h75CitTlaaTlar_large.png",
+			"small": "h75/citadel/heroes/portrait/h75CitTlaaTlar_small.png",
+			"specialtyLarge": "h75/citadel/heroes/specialty/h75CitTlaaTlar_large.png",
+			"specialtySmall": "h75/citadel/heroes/specialty/h75CitTlaaTlar_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75CitMolt",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75CitIronRidge",
+				"min": 9,
+				"max": 18
+			},
+			{
+				"creature": "h75CitDragonFly",
+				"min": 5,
+				"max": 10
+			}
+		],
+		"specialty": {
+			"creature": "h75CitIronRidge",
+			"stepSize": 10
+		},
+		"spellbook": [
+			"weakness"
+		]
+	},
+	"h75CitKotgoki": {
+		"class": "h75CitPriest",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Kotgoki",
+			"biography": "Kotgoki has meditated on his stone seat for so long that the mark of the Ouroboros crept onto his skin by itself. To him the end and the beginning are one and the same, and so he never worries about wounds. His army always steps out of its old skin once more.",
+			"specialty": {
+				"name": "Ouroboros",
+				"tooltip": "Secondary Skill Bonus: Reptilian Molt",
+				"description": "Reptilian Molt restores 10% more; the Ouroboros of Expert Reptilian Molt restores twice as much."
+			}
+		},
+		"images": {
+			"large": "h75/citadel/heroes/portrait/h75CitKotgoki_large.png",
+			"small": "h75/citadel/heroes/portrait/h75CitKotgoki_small.png",
+			"specialtyLarge": "h75/citadel/heroes/specialty/h75CitKotgoki_large.png",
+			"specialtySmall": "h75/citadel/heroes/specialty/h75CitKotgoki_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75CitMolt",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75CitIronRidge",
+				"min": 25,
+				"max": 51
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"molt": {
+					"type": "H75CIT_MOLTPCT_H75CT",
+					"val": 10,
+					"hidden": true
+				},
+				"ouro": {
+					"type": "H75CIT_OURO_H75CT",
+					"val": 100,
+					"hidden": true
+				}
+			}
+		},
+		"spellbook": [
+			"slow"
+		]
+	},
+	"h75CitSuaquco": {
+		"class": "h75CitPriest",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Suaquco",
+			"biography": "In his youth Suaquco was kept as a pet by a wizard for three years; he learned every one of his spells and tasted every jar in the medicine cabinet. Back in the swamp he mixed a venom of his own in a stone mortar. He never shares the recipe; he only says it gets stronger every year.",
+			"specialty": {
+				"name": "Secret Venom",
+				"tooltip": "Secondary Skill Bonus: Swamp Venom",
+				"description": "Increases the damage of Swamp Venom by 5% per hero level."
+			}
+		},
+		"images": {
+			"large": "h75/citadel/heroes/portrait/h75CitSuaquco_large.png",
+			"small": "h75/citadel/heroes/portrait/h75CitSuaquco_small.png",
+			"specialtyLarge": "h75/citadel/heroes/specialty/h75CitSuaquco_large.png",
+			"specialtySmall": "h75/citadel/heroes/specialty/h75CitSuaquco_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75CitVenom",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75CitIronRidge",
+				"min": 25,
+				"max": 51
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"venom": {
+					"type": "H75CIT_VENOMPCT_H75CT",
+					"val": 5,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL",
+					"hidden": true
+				}
+			}
+		},
+		"spellbook": [
+			"dispel"
+		]
+	},
+	"h75CitYulee": {
+		"class": "h75CitPriest",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Yulee",
+			"biography": "Yulee is the chief chosen by all the vassal tribes of the lizardmen, and every feather in his crown comes from a tribe that swore loyalty to him. The Saurians follow the feathers rather than the wearer, and he has the most of them.",
+			"specialty": {
+				"name": "Saurians",
+				"tooltip": "Creature Bonus: Saurians",
+				"description": "Increases the Attack and Defense skills of Saurians and their upgrades by 20% for every 4 levels attained. Speed +1."
+			}
+		},
+		"images": {
+			"large": "h75/citadel/heroes/portrait/h75CitYulee_large.png",
+			"small": "h75/citadel/heroes/portrait/h75CitYulee_small.png",
+			"specialtyLarge": "h75/citadel/heroes/specialty/h75CitYulee_large.png",
+			"specialtySmall": "h75/citadel/heroes/specialty/h75CitYulee_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75CitMolt",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75CitSaurian",
+				"min": 1,
+				"max": 3
+			},
+			{
+				"creature": "h75CitIronRidge",
+				"min": 18,
+				"max": 35
+			}
+		],
+		"specialty": {
+			"creature": "h75CitSaurian"
+		},
+		"spellbook": [
+			"bless"
+		]
+	},
+	"h75CitApotokurktoc": {
+		"class": "h75CitPriest",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Apotokurk",
+			"biography": "A brood of dragonflies lives in the hat of Apotokurk'toc, and no one knows who moved in first. He says dragonflies are the smallest children of the dragons, and that if treated well they remember their blood. In his army, they do indeed fly like dragons.",
+			"specialty": {
+				"name": "Dragonflies",
+				"tooltip": "Creature Bonus: Dragonflies",
+				"description": "Increases the Attack and Defense skills of Dragonflies and their upgrades by 20% for every 3 levels attained. Speed +1."
+			}
+		},
+		"images": {
+			"large": "h75/citadel/heroes/portrait/h75CitApotokurktoc_large.png",
+			"small": "h75/citadel/heroes/portrait/h75CitApotokurktoc_small.png",
+			"specialtyLarge": "h75/citadel/heroes/specialty/h75CitApotokurktoc_large.png",
+			"specialtySmall": "h75/citadel/heroes/specialty/h75CitApotokurktoc_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75CitMolt",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75CitIronRidge",
+				"min": 13,
+				"max": 27
+			},
+			{
+				"creature": "h75CitDragonFly",
+				"min": 3,
+				"max": 7
+			}
+		],
+		"specialty": {
+			"creature": "h75CitDragonFly"
+		},
+		"spellbook": [
+			"haste"
+		]
+	},
+	"h75CitGar": {
+		"class": "h75CitPriest",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Gar",
+			"biography": "Gar has kept every skin he ever shed and sewn them, layer upon layer, into the robe he wears today. He teaches his troops to harden their new scales as they molt, turning their weakest moment into their toughest. Those who tried to ambush him regret it.",
+			"specialty": {
+				"name": "Solid Molt",
+				"tooltip": "Secondary Skill Bonus: Reptilian Molt",
+				"description": "The hero's troops get +3 Attack and +3 Defense while molting."
+			}
+		},
+		"images": {
+			"large": "h75/citadel/heroes/portrait/h75CitGar_large.png",
+			"small": "h75/citadel/heroes/portrait/h75CitGar_small.png",
+			"specialtyLarge": "h75/citadel/heroes/specialty/h75CitGar_large.png",
+			"specialtySmall": "h75/citadel/heroes/specialty/h75CitGar_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75CitMolt",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75CitFetish",
+				"min": 12,
+				"max": 23
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"solid": {
+					"type": "H75CIT_SOLID_H75CT",
+					"val": 3,
+					"hidden": true
+				}
+			}
+		},
+		"spellbook": [
+			"shield"
+		]
+	},
+	"h75CitRorKoi": {
+		"class": "h75CitPriest",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Rorkoi",
+			"biography": "Rorkoi is the best healer in the swamp, and the most talkative. His broth is bitter and smells of fish, but the soldiers who drink it are sturdier than the rest. On their first day, recruits must always queue in front of his great cauldron.",
+			"specialty": {
+				"name": "Swamp Vitality",
+				"tooltip": "Creature Bonus: Health",
+				"description": "Iron Ridges, Fetishes, Dragonflies and their upgrades get +15% Health."
+			}
+		},
+		"images": {
+			"large": "h75/citadel/heroes/portrait/h75CitRorKoi_large.png",
+			"small": "h75/citadel/heroes/portrait/h75CitRorKoi_small.png",
+			"specialtyLarge": "h75/citadel/heroes/specialty/h75CitRorKoi_large.png",
+			"specialtySmall": "h75/citadel/heroes/specialty/h75CitRorKoi_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75CitMolt",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75CitFetish",
+				"min": 12,
+				"max": 23
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"health": {
+					"type": "STACK_HEALTH",
+					"val": 15,
+					"valueType": "PERCENT_TO_BASE",
+					"limiters": [
+						"anyOf",
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h75CitIronRidge",
+							"includeUpgrades": true
+						},
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h75CitFetish",
+							"includeUpgrades": true
+						},
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h75CitDragonFly",
+							"includeUpgrades": true
+						}
+					]
+				}
+			}
+		},
+		"spellbook": [
+			"cure"
+		]
+	},
+	"h75CitTakozu": {
+		"class": "h75CitPriest",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Takozu",
+			"biography": "Crowned with the bones of a beast, Takozu paces among the wounded, muttering verses no one understands. An old shaman has followed him half his life, and when Takozu stops halfway through a verse, the shaman always finishes it. The wounded say the sound works better than any medicine.",
+			"specialty": {
+				"name": "Swamp Shaman",
+				"tooltip": "Special Bonus: Swamp Shaman",
+				"description": "Starts with a Swamp Shaman. Increases its Attack and Defense skills by 20% for every 5 levels attained."
+			}
+		},
+		"images": {
+			"large": "h75/citadel/heroes/portrait/h75CitTakozu_large.png",
+			"small": "h75/citadel/heroes/portrait/h75CitTakozu_small.png",
+			"specialtyLarge": "h75/citadel/heroes/specialty/h75CitTakozu_large.png",
+			"specialtySmall": "h75/citadel/heroes/specialty/h75CitTakozu_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75CitMolt",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75CitFetish",
+				"min": 12,
+				"max": 23
+			},
+			{
+				"creature": "h75CitShaman",
+				"min": 1,
+				"max": 1
+			}
+		],
+		"specialty": {
+			"creature": "h75CitShaman",
+			"creatureLevel": 5
+		},
+		"spellbook": [
+			"precision"
+		]
+	},
+	"h75CitChoaMor": {
+		"class": "h75CitPriest",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Choamor",
+			"biography": "Choamor serves Ylath, the Dragon of Air, and claims to understand the words in every wind. His prayers are short, usually a single word, and then the sky finishes the rest for him. Few enemies who have heard one ever had the chance to repeat it.",
+			"specialty": {
+				"name": "Air Magic",
+				"tooltip": "Spell Bonus: Air Magic",
+				"description": "Increases the damage of Air spells by 5% per hero level."
+			}
+		},
+		"images": {
+			"large": "h75/citadel/heroes/portrait/h75CitChoaMor_large.png",
+			"small": "h75/citadel/heroes/portrait/h75CitChoaMor_small.png",
+			"specialtyLarge": "h75/citadel/heroes/specialty/h75CitChoaMor_large.png",
+			"specialtySmall": "h75/citadel/heroes/specialty/h75CitChoaMor_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75CitMolt",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75CitFetish",
+				"min": 7,
+				"max": 15
+			},
+			{
+				"creature": "h75CitDragonFly",
+				"min": 3,
+				"max": 6
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"air": {
+					"type": "SPELL_DAMAGE",
+					"subtype": "air",
+					"val": 5,
+					"updater": "TIMES_HERO_LEVEL"
+				}
+			}
+		},
+		"spellbook": [
+			"magicArrow"
+		]
+	},
+	"h75CitGakor": {
+		"class": "h75CitPriest",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Gakor",
+			"biography": "In the brazier of Gakor burns a fire that has not gone out in three hundred years; not even the storms of the swamp can quench it. Before every battle he throws in a handful of bone dust and pours the flames toward the enemy. It is not magic, he says, merely a greeting.",
+			"specialty": {
+				"name": "Brazier",
+				"tooltip": "Special Bonus: Brazier",
+				"description": "At the start of combat, all enemy units (except war machines) take 10 + 5 × hero level Fire damage."
+			}
+		},
+		"images": {
+			"large": "h75/citadel/heroes/portrait/h75CitGakor_large.png",
+			"small": "h75/citadel/heroes/portrait/h75CitGakor_small.png",
+			"specialtyLarge": "h75/citadel/heroes/specialty/h75CitGakor_large.png",
+			"specialtySmall": "h75/citadel/heroes/specialty/h75CitGakor_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75CitMolt",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75CitIronRidge",
+				"min": 9,
+				"max": 18
+			},
+			{
+				"creature": "h75CitFetish",
+				"min": 8,
+				"max": 17
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"brazier": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "h75CitBrazier",
+					"val": 0,
+					"hidden": true,
+					"addInfo": {
+						"kind": "brazier"
+					}
+				},
+				"heroLevel": {
+					"type": "H75CIT_BRAZIER_H75CT",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL",
+					"hidden": true
+				}
+			}
+		},
+		"spellbook": [
+			"bloodlust"
+		]
+	},
+	"h75CitJenichvo": {
+		"class": "h75CitPriest",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Jenichvo",
+			"biography": "Jenichvo has been struck by lightning seven times, and each time he stood up and demanded another. The storm clouds seem to know him by now and always linger above his head. His followers have long since learned to keep their distance when it rains.",
+			"specialty": {
+				"name": "Lightning Bolt",
+				"tooltip": "Spell Bonus: Lightning Bolt",
+				"description": "Casts Lightning Bolt with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units)."
+			}
+		},
+		"images": {
+			"large": "h75/citadel/heroes/portrait/h75CitJenichvo_large.png",
+			"small": "h75/citadel/heroes/portrait/h75CitJenichvo_small.png",
+			"specialtyLarge": "h75/citadel/heroes/specialty/h75CitJenichvo_large.png",
+			"specialtySmall": "h75/citadel/heroes/specialty/h75CitJenichvo_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75CitMolt",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75CitIronRidge",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "h75CitDragonFly",
+				"min": 4,
+				"max": 9
+			}
+		],
+		"specialty": {
+			"spellScalingPercentage": "lightningBolt",
+			"spellScalingVal": 3
+		},
+		"spellbook": [
+			"lightningBolt"
+		]
+	},
+	"h75CitLordChakduzatzal": {
+		"class": "h75CitPriest",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Lord Chakdu",
+			"biography": "Lord Chakduzatzal slept for a century in a crystal cave, and when he woke his back was covered in crystals. He breaks them off and gives them away, and new ones grow by the next day. The craftsmen of the Citadel hold him in great respect, and take a keen interest in how well he sleeps.",
+			"specialty": {
+				"name": "+1 Crystal",
+				"tooltip": "Crystal Bonus: +1 per day",
+				"description": "Gives the kingdom an extra 1 crystal per day."
+			}
+		},
+		"images": {
+			"large": "h75/citadel/heroes/portrait/h75CitLordChakduzatzal_large.png",
+			"small": "h75/citadel/heroes/portrait/h75CitLordChakduzatzal_small.png",
+			"specialtyLarge": "h75/citadel/heroes/specialty/h75CitLordChakduzatzal_large.png",
+			"specialtySmall": "h75/citadel/heroes/specialty/h75CitLordChakduzatzal_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75CitMolt",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75CitIronRidge",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "h75CitDragonFly",
+				"min": 4,
+				"max": 9
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"crystal": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "crystal",
+					"val": 1
+				}
+			}
+		},
+		"spellbook": [
+			"stoneSkin"
+		]
+	},
+	"h75CitAtoqoi": {
+		"class": "h75CitWarrior",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Atoqoi",
+			"biography": "Atoqoi survived three dry seasons alone in the rainforest on the waterskins left by his dead companions. Ever since, he has taught his troops to turn every loss into a reason to live. His soldiers always shed one skin more than anyone else: just when the enemy thinks he has finally drawn blood, he finds fresh scales again.",
+			"specialty": {
+				"name": "Lasting Molt",
+				"tooltip": "Secondary Skill Bonus: Reptilian Molt",
+				"description": "The hero's troops keep molting for 1 more round."
+			}
+		},
+		"images": {
+			"large": "h75/citadel/heroes/portrait/h75CitAtoqoi_large.png",
+			"small": "h75/citadel/heroes/portrait/h75CitAtoqoi_small.png",
+			"specialtyLarge": "h75/citadel/heroes/specialty/h75CitAtoqoi_large.png",
+			"specialtySmall": "h75/citadel/heroes/specialty/h75CitAtoqoi_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75CitMolt",
+				"level": "basic"
+			},
+			{
+				"skill": "luck",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75CitIronRidge",
+				"min": 15,
+				"max": 31
+			},
+			{
+				"creature": "h75CitTroglodon",
+				"min": 1,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"turns": {
+					"type": "H75CIT_MOLTTURNS_H75CT",
+					"val": 1,
+					"hidden": true
+				}
+			}
+		}
+	},
+	"h75CitAtusu": {
+		"class": "h75CitWarrior",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Atusu",
+			"biography": "Atusu believes the dead have no need of gold. He leads his band across ancient battlefields, digs purse after purse out of the mud and sends them to the treasury of the Citadel. Some say the ghosts follow him at night; he merely shrugs and says they have never asked for it back.",
+			"specialty": {
+				"name": "+350 Gold",
+				"tooltip": "Gold Bonus: +350 per day",
+				"description": "Gives the kingdom an extra 350 gold per day."
+			}
+		},
+		"images": {
+			"large": "h75/citadel/heroes/portrait/h75CitAtusu_large.png",
+			"small": "h75/citadel/heroes/portrait/h75CitAtusu_small.png",
+			"specialtyLarge": "h75/citadel/heroes/specialty/h75CitAtusu_large.png",
+			"specialtySmall": "h75/citadel/heroes/specialty/h75CitAtusu_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75CitMolt",
+				"level": "basic"
+			},
+			{
+				"skill": "luck",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75CitIronRidge",
+				"min": 15,
+				"max": 31
+			},
+			{
+				"creature": "h75CitTroglodon",
+				"min": 1,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"gold": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "gold",
+					"val": 350
+				}
+			}
+		}
+	},
+	"h75CitGraraa": {
+		"class": "h75CitWarrior",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Graraa",
+			"biography": "In his youth Graraa saved a Kroxigor trapped in a mire, and its kin have come to every one of his wars since. They are never early, but they always break the enemy lines when it matters most. Graraa calls it strategy; everyone else calls it luck.",
+			"specialty": {
+				"name": "Kroxigors",
+				"tooltip": "Creature Bonus: Kroxigors",
+				"description": "Increases the Attack and Defense skills of Kroxigors and their upgrades by 20% for every 6 levels attained. Speed +1."
+			}
+		},
+		"images": {
+			"large": "h75/citadel/heroes/portrait/h75CitGraraa_large.png",
+			"small": "h75/citadel/heroes/portrait/h75CitGraraa_small.png",
+			"specialtyLarge": "h75/citadel/heroes/specialty/h75CitGraraa_large.png",
+			"specialtySmall": "h75/citadel/heroes/specialty/h75CitGraraa_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75CitMolt",
+				"level": "basic"
+			},
+			{
+				"skill": "luck",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75CitIronRidge",
+				"min": 6,
+				"max": 12
+			},
+			{
+				"creature": "h75CitDragonFly",
+				"min": 2,
+				"max": 5
+			},
+			{
+				"creature": "h75CitKroxigor",
+				"min": 1,
+				"max": 1
+			}
+		],
+		"specialty": {
+			"creature": "h75CitKroxigor"
+		}
+	},
+	"h75CitPlotkoss": {
+		"class": "h75CitWarrior",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Plotkoss",
+			"biography": "The tribe of Plotkoss shares its river with the Sarcosuchus, and its children learn to fight them for fish before they learn to walk. On the day he became chief he rode into the village on the back of the largest one. To this day no one dares to ask how he tamed it.",
+			"specialty": {
+				"name": "Sarcosuchus",
+				"tooltip": "Creature Bonus: Sarcosuchus",
+				"description": "Increases the Attack and Defense skills of Sarcosuchus and their upgrades by 20% for every 6 levels attained. Speed +1."
+			}
+		},
+		"images": {
+			"large": "h75/citadel/heroes/portrait/h75CitPlotkoss_large.png",
+			"small": "h75/citadel/heroes/portrait/h75CitPlotkoss_small.png",
+			"specialtyLarge": "h75/citadel/heroes/specialty/h75CitPlotkoss_large.png",
+			"specialtySmall": "h75/citadel/heroes/specialty/h75CitPlotkoss_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75CitMolt",
+				"level": "basic"
+			},
+			{
+				"skill": "luck",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75CitIronRidge",
+				"min": 18,
+				"max": 35
+			},
+			{
+				"creature": "h75CitTroglodon",
+				"min": 2,
+				"max": 2
+			}
+		],
+		"specialty": {
+			"creature": "h75CitSarcosuchus"
+		}
+	},
+	"h75CitLordTlazmukoatui": {
+		"class": "h75CitWarrior",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Lord Tlazmu",
+			"biography": "In the old tongue, the name of Lord Tlazmukoatui means \"the last to fall\". His army grows bolder as the battle goes on, and every good strike is answered by the war cry of the whole host. Bards have tried to write songs about him, but they always stumble over the name.",
+			"specialty": {
+				"name": "Warrior Glory",
+				"tooltip": "Creature Bonus: Attack and Defense",
+				"description": "After each melee attack the whole army has a 30% chance to gain +1 Attack and a 30% chance to gain +1 Defense for the rest of the battle, up to +5 each."
+			}
+		},
+		"images": {
+			"large": "h75/citadel/heroes/portrait/h75CitLordTlazmukoatui_large.png",
+			"small": "h75/citadel/heroes/portrait/h75CitLordTlazmukoatui_small.png",
+			"specialtyLarge": "h75/citadel/heroes/specialty/h75CitLordTlazmukoatui_large.png",
+			"specialtySmall": "h75/citadel/heroes/specialty/h75CitLordTlazmukoatui_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75CitMolt",
+				"level": "basic"
+			},
+			{
+				"skill": "armorer",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75CitDragonFly",
+				"min": 9,
+				"max": 17
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"glory": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "h75CitGlory",
+					"val": 30,
+					"hidden": true,
+					"addInfo": {
+						"kind": "glory",
+						"max": 5
+					}
+				}
+			}
+		}
+	},
+	"h75CitNotke": {
+		"class": "h75CitWarrior",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Notke",
+			"biography": "Notke kept watch beside the nest of a Tyrant Lizard for a whole year, until the mother no longer wanted to eat him. He claims to have received the blessing of the Tyrant Lizards, and his proof is that he is still alive. Those that follow him understand a single command: forward.",
+			"specialty": {
+				"name": "Tyrant Lizards",
+				"tooltip": "Creature Bonus: Tyrant Lizards",
+				"description": "Increases the Attack and Defense skills of Tyrant Lizards and their upgrades by 20% for every 7 levels attained. Speed +1."
+			}
+		},
+		"images": {
+			"large": "h75/citadel/heroes/portrait/h75CitNotke_large.png",
+			"small": "h75/citadel/heroes/portrait/h75CitNotke_small.png",
+			"specialtyLarge": "h75/citadel/heroes/specialty/h75CitNotke_large.png",
+			"specialtySmall": "h75/citadel/heroes/specialty/h75CitNotke_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75CitMolt",
+				"level": "basic"
+			},
+			{
+				"skill": "armorer",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75CitFetish",
+				"min": 6,
+				"max": 14
+			},
+			{
+				"creature": "h75CitDragonFly",
+				"min": 4,
+				"max": 7
+			}
+		],
+		"specialty": {
+			"creature": "h75CitTyrant"
+		}
+	},
+	"h75CitTlorGok": {
+		"class": "h75CitWarrior",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Tlorgok",
+			"biography": "Tlorgok can hit a dragonfly in the fog, and only in the wing. He makes his shooters practise against a waterfall every day until they can pierce a single drop. No one has ever truly managed it, but their aim does keep getting better.",
+			"specialty": {
+				"name": "Archery",
+				"tooltip": "Secondary Skill Bonus: Archery",
+				"description": "Receives a 5% per level bonus to Archery skill percentage."
+			}
+		},
+		"images": {
+			"large": "h75/citadel/heroes/portrait/h75CitTlorGok_large.png",
+			"small": "h75/citadel/heroes/portrait/h75CitTlorGok_small.png",
+			"specialtyLarge": "h75/citadel/heroes/specialty/h75CitTlorGok_large.png",
+			"specialtySmall": "h75/citadel/heroes/specialty/h75CitTlorGok_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75CitMolt",
+				"level": "basic"
+			},
+			{
+				"skill": "archery",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75CitIronRidge",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "h75CitFetish",
+				"min": 5,
+				"max": 11
+			}
+		],
+		"specialty": {
+			"secondary": "archery"
+		}
+	},
+	"h75CitXoaar": {
+		"class": "h75CitWarrior",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Xoaar",
+			"biography": "Xoaar was born beside the caves of the Troglodons and used to hold staring contests with them as a child; he has yet to blink. He believes fear is the sharpest claw of all. In his army the Troglodons always walk in front, so that the enemy gets a good look.",
+			"specialty": {
+				"name": "Troglodons",
+				"tooltip": "Creature Bonus: Troglodons",
+				"description": "Increases the Attack and Defense skills of Troglodons and their upgrades by 20% for every 5 levels attained. Speed +1."
+			}
+		},
+		"images": {
+			"large": "h75/citadel/heroes/portrait/h75CitXoaar_large.png",
+			"small": "h75/citadel/heroes/portrait/h75CitXoaar_small.png",
+			"specialtyLarge": "h75/citadel/heroes/specialty/h75CitXoaar_large.png",
+			"specialtySmall": "h75/citadel/heroes/specialty/h75CitXoaar_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75CitMolt",
+				"level": "basic"
+			},
+			{
+				"skill": "armorer",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75CitFetish",
+				"min": 6,
+				"max": 14
+			},
+			{
+				"creature": "h75CitDragonFly",
+				"min": 4,
+				"max": 7
+			}
+		],
+		"specialty": {
+			"creature": "h75CitTroglodon"
+		}
+	},
+	"h75CitGroiNak": {
+		"class": "h75CitWarrior",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Groinak",
+			"biography": "Groinak wears a golden mask no one has ever seen him take off. In every battle he charges at the very front, and his troops need only follow the glint of gold. Behind him lumbers a Swamp Gargantuan with a mortar on its back, which he raised himself from the mud.",
+			"specialty": {
+				"name": "Swamp Gargantuan",
+				"tooltip": "Special Bonus: Swamp Gargantuan",
+				"description": "Starts with a Swamp Gargantuan. Increases its Attack and Defense skills by 20% for every 5 levels attained."
+			}
+		},
+		"images": {
+			"large": "h75/citadel/heroes/portrait/h75CitGroiNak_large.png",
+			"small": "h75/citadel/heroes/portrait/h75CitGroiNak_small.png",
+			"specialtyLarge": "h75/citadel/heroes/specialty/h75CitGroiNak_large.png",
+			"specialtySmall": "h75/citadel/heroes/specialty/h75CitGroiNak_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75CitMolt",
+				"level": "basic"
+			},
+			{
+				"skill": "artillery",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75CitFetish",
+				"min": 11,
+				"max": 24
+			},
+			{
+				"creature": "h75CitGargantuan",
+				"min": 1,
+				"max": 1
+			}
+		],
+		"specialty": {
+			"creature": "h75CitGargantuan",
+			"creatureLevel": 5
+		}
+	},
+	"h75CitKraqok": {
+		"class": "h75CitWarrior",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Kraqok",
+			"biography": "Kraqok hatched at the foot of a totem pole, and the Fetishes, taking it for an omen, have followed him ever since. He remembers every name carved on the totems and every shooter who never came home. With him behind the lines, their darts fly steadier and bite deeper.",
+			"specialty": {
+				"name": "Fetishes",
+				"tooltip": "Creature Bonus: Fetishes",
+				"description": "Increases the Attack and Defense skills of Fetishes and their upgrades by 20% for every 2 levels attained. Speed +1."
+			}
+		},
+		"images": {
+			"large": "h75/citadel/heroes/portrait/h75CitKraqok_large.png",
+			"small": "h75/citadel/heroes/portrait/h75CitKraqok_small.png",
+			"specialtyLarge": "h75/citadel/heroes/specialty/h75CitKraqok_large.png",
+			"specialtySmall": "h75/citadel/heroes/specialty/h75CitKraqok_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75CitMolt",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75CitIronRidge",
+				"min": 7,
+				"max": 15
+			},
+			{
+				"creature": "h75CitFetish",
+				"min": 7,
+				"max": 15
+			},
+			{
+				"creature": "h75CitSaurian",
+				"min": 1,
+				"max": 2
+			}
+		],
+		"specialty": {
+			"creature": "h75CitFetish"
+		}
+	},
+	"h75CitYinzotte": {
+		"class": "h75CitWarrior",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Yinzotte",
+			"biography": "Half of the golden scales on Yinzotte are new ones, grown back after brawls. He never turns down a challenge, not even from a hungry Sarcosuchus. The first lesson his soldiers learn is to strike first and ask for names later.",
+			"specialty": {
+				"name": "Brawler",
+				"tooltip": "Creature Bonus: Damage",
+				"description": "Increases the damage dealt by the hero's troops by 5%, plus 1% for every 2 hero levels."
+			}
+		},
+		"images": {
+			"large": "h75/citadel/heroes/portrait/h75CitYinzotte_large.png",
+			"small": "h75/citadel/heroes/portrait/h75CitYinzotte_small.png",
+			"specialtyLarge": "h75/citadel/heroes/specialty/h75CitYinzotte_large.png",
+			"specialtySmall": "h75/citadel/heroes/specialty/h75CitYinzotte_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75CitMolt",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75CitIronRidge",
+				"min": 7,
+				"max": 15
+			},
+			{
+				"creature": "h75CitFetish",
+				"min": 7,
+				"max": 15
+			},
+			{
+				"creature": "h75CitSaurian",
+				"min": 1,
+				"max": 2
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"brawlBase": {
+					"type": "GENERAL_DAMAGE_PREMY",
+					"val": 5
+				},
+				"brawl": {
+					"type": "GENERAL_DAMAGE_PREMY",
+					"val": 1,
+					"updater": {
+						"type": "GROWS_WITH_LEVEL",
+						"valPer20": 10,
+						"stepSize": 1
+					}
+				}
+			}
+		}
+	},
+	"h75CitZogogt": {
+		"class": "h75CitWarrior",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Zogogt",
+			"biography": "Zogogt has spent his life tasting the poisonous herbs of the swamp, and his tongue went numb long ago. The venom he brews is in no hurry to kill; it drains the strength from the arm first. \"An enemy who cannot lift a sword,\" he says, \"is no different from prey.\"",
+			"specialty": {
+				"name": "Vicious Venom",
+				"tooltip": "Special Bonus: Citadel Poisons",
+				"description": "Enemies infected with a poison by the hero's troops deal 20% less damage for 2 rounds."
+			}
+		},
+		"images": {
+			"large": "h75/citadel/heroes/portrait/h75CitZogogt_large.png",
+			"small": "h75/citadel/heroes/portrait/h75CitZogogt_small.png",
+			"specialtyLarge": "h75/citadel/heroes/specialty/h75CitZogogt_large.png",
+			"specialtySmall": "h75/citadel/heroes/specialty/h75CitZogogt_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75CitMolt",
+				"level": "basic"
+			},
+			{
+				"skill": "h75CitVenom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75CitIronRidge",
+				"min": 7,
+				"max": 15
+			},
+			{
+				"creature": "h75CitFetish",
+				"min": 7,
+				"max": 15
+			},
+			{
+				"creature": "h75CitSaurian",
+				"min": 1,
+				"max": 2
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"fierce": {
+					"type": "H75CIT_FIERCE_H75CT",
+					"val": 20,
+					"hidden": true
+				}
+			}
+		}
+	}
+}

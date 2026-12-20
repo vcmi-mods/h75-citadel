@@ -1,0 +1,69 @@
+{
+	"basepath": "h75/citadel/town/frames/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "citThickJungle_00.png"
+		},
+		{
+			"frame": 1,
+			"file": "citThickJungle_01.png"
+		},
+		{
+			"frame": 2,
+			"file": "citThickJungle_02.png"
+		},
+		{
+			"frame": 3,
+			"file": "citThickJungle_03.png"
+		},
+		{
+			"frame": 4,
+			"file": "citThickJungle_04.png"
+		},
+		{
+			"frame": 5,
+			"file": "citThickJungle_05.png"
+		},
+		{
+			"frame": 6,
+			"file": "citThickJungle_06.png"
+		},
+		{
+			"frame": 7,
+			"file": "citThickJungle_07.png"
+		},
+		{
+			"frame": 8,
+			"file": "citThickJungle_08.png"
+		},
+		{
+			"frame": 9,
+			"file": "citThickJungle_09.png"
+		},
+		{
+			"frame": 10,
+			"file": "citThickJungle_10.png"
+		},
+		{
+			"frame": 11,
+			"file": "citThickJungle_11.png"
+		},
+		{
+			"frame": 12,
+			"file": "citThickJungle_12.png"
+		},
+		{
+			"frame": 13,
+			"file": "citThickJungle_13.png"
+		},
+		{
+			"frame": 14,
+			"file": "citThickJungle_14.png"
+		},
+		{
+			"frame": 15,
+			"file": "citThickJungle_15.png"
+		}
+	]
+}

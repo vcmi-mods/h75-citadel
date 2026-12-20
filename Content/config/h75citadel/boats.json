@@ -1,0 +1,32 @@
+{
+	"core:boat": {
+		"types": {
+			"boatH75Citadel": {
+				"actualAnimation": "h75/citadel/boat/h75CitBoat.def",
+				"overlayAnimation": "ABM01_.def",
+				"flagAnimations": [
+					"h75/citadel/boat/h75CitBoatFL",
+					"h75/citadel/boat/h75CitBoatFG",
+					"h75/citadel/boat/h75CitBoatFR",
+					"h75/citadel/boat/h75CitBoatFD",
+					"h75/citadel/boat/h75CitBoatFB",
+					"h75/citadel/boat/h75CitBoatFP",
+					"h75/citadel/boat/h75CitBoatFW",
+					"h75/citadel/boat/h75CitBoatFK"
+				],
+				"templates": {
+					"default": {
+						"animation": "h75/citadel/boat/h75CitBoatMap",
+						"mask": [
+							"VVV",
+							"VAV"
+						],
+						"allowedTerrains": [
+							"water"
+						]
+					}
+				}
+			}
+		}
+	}
+}

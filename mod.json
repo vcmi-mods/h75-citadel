@@ -1,0 +1,68 @@
+{
+	"language": "english",
+	"name": "Heroes 7.5: Citadel",
+	"description": "The Citadel town of Heroes VII 7.5 (v1.45): seven creature lines plus second groups (Sarcosuchus, Terradon), the Saurian Centaur and the Reptilian Hydra, 20 creature forms with the original 7.5 models; 54 buildings and the original 7.5 town screen; two hero classes, Swamp Warrior and Swamp Priest, with 24 heroes; the faction skills Reptilian Molt and Swamp Venom, the spells Toxin Explosion, Summon Centaurs and Dragonfire Molt; the war machines Swamp Shaman and Swamp Gargantuan; adventure-map dwellings.\n\nCredits: the creatures, heroes, buildings, town screen, effects, sounds and music come from Might & Magic Heroes VII (© Ubisoft) and the fan-made Heroes of Might and Magic 7.5 Ultimate Edition (v1.45) by its community team; they were rendered and converted for VCMI by the author, and some images (loading screen, a few buildings, icons and cursors) were made with AI (OpenArt). This is a non-commercial fan-made mod, not affiliated with or endorsed by Ubisoft or the Heroes 7.5 team.",
+	"chinese": {
+		"name": "英雄无敌7.5：城塞",
+		"description": "英雄无敌7.5（1.45版）的城塞城镇：7级兵种线加第二组（帝鳄、翼手龙），另有半人蜥蜴和爬行九头蛇，共20种兵种形态，模型取自7.5原版；54座建筑、7.5原版城镇画面；沼泽战士、沼泽祭司两个职业，24位英雄；种族技能蜕皮和沼泽毒液，法术毒素爆炸、蜥蜴召唤、龙火蜕变；战争器械沼泽萨满、哥刚图亚；城外巢穴。\n\n素材来源：兵种、英雄、建筑、城镇画面、特效、音效和音乐取自《魔法门之英雄无敌7》（© Ubisoft）和社区同人作品《英雄无敌7.5终极版》（1.45版，7.5制作组）；由作者渲染转换到 VCMI，部分图片（载入画面、几座建筑、图标和光标）用 AI（OpenArt）绘制。本 mod 是非商业的同人作品，与 Ubisoft 和 7.5 制作组无关，也未获其认可。",
+		"translations": [
+			"config/translations/chinese.json"
+		]
+	},
+	"version": "0.1.0",
+	"author": "yche2990",
+	"contact": "https://github.com/yche2990/h75-citadel",
+	"modType": "Town",
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"changelog": {
+		"0.1.0": [
+			"First public release"
+		]
+	},
+	"softDepends": [
+		"hota.gamebalance"
+	],
+	"factions": [
+		"config/h75citadel/faction.json"
+	],
+	"creatures": [
+		"config/h75citadel/creatures.json",
+		"config/h75citadel/warmachines.json",
+		"config/h75citadel/commander.json"
+	],
+	"heroClasses": [
+		"config/h75citadel/heroClasses.json"
+	],
+	"heroes": [
+		"config/h75citadel/heroes.json"
+	],
+	"skills": [
+		"config/h75citadel/skills.json",
+		"config/h75citadel/artillery.json"
+	],
+	"spells": [
+		"config/h75citadel/spells.json",
+		"config/h75citadel/heroSpells.json"
+	],
+	"artifacts": [
+		"config/h75citadel/artifacts.json"
+	],
+	"scripts": [
+		"config/cith7/scripts.json",
+		"config/h75citadel/scripts.json"
+	],
+	"bonuses": [
+		"config/cith7/bonuses.json",
+		"config/h75citadel/bonuses.json"
+	],
+	"rumors": [
+		"config/rumors/h75CitRumors.json",
+		"config/rumors.json"
+	],
+	"objects": [
+		"config/h75citadel/dwellings.json",
+		"config/h75citadel/boats.json"
+	]
+}

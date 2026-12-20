@@ -1,0 +1,250 @@
+// Bonus types of the bundled Heroes VII library (renamed from *_H7C)
+{
+	"H7_ABE_LOG_H7T": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "%s resurrect %s: %d HP restored, %d revived.",
+			"2": "%s repair %s: %d HP restored, %d repaired.",
+			"3": "%s make a Savage Charge up to %s.",
+			"4": "%s make a Mighty Pounce onto %s.",
+			"5": "%s gather a Nova.",
+			"6": "%s raise their hammers to throw.",
+			"7": "%s ready a volley of Leaf Daggers.",
+			"8": "%s nock an Imploding Arrow.",
+			"9": "%s prepare a Scatter Shot.",
+			"10": "%s prepare an Ink Spray.",
+			"11": "%s ready a Maiming Sting.",
+			"12": "The Imploding Arrow of %s pulls %d stacks toward the target.",
+			"13": "%s are hit by a Maiming Sting and cannot retaliate.",
+			"14": "The Ink Spray of %s hits %d enemy stacks."
+		}
+	},
+	"H7_AB_USED_H7T": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"H7_ACID_H7T": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "cith7/abilities/h7AcidDot"
+		},
+		"description": "{Acid}\nTakes ${val} Earth damage at round start, halving each round."
+	},
+	"H7_ATK_MARK_H7T": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "%s seize the moment to retaliate for %d damage.",
+			"2": "%s strike through an opening for %d damage.",
+			"3": "The Piercing Snipe of %s goes through %s for %d damage.",
+			"4": "The Hammer of Arkath from %s strikes %s for %d fire damage.",
+			"5": "%s evade and retaliate with a shot for %d damage.",
+			"6": "%s move and shoot %s for %d damage.",
+			"7": "%s release absorbed magic for %d extra Prime damage.",
+			"8": "The Soulflay Breath of %s hits %s for %d Dark damage.",
+			"9": "%s go Wild.",
+			"10": "%s fly into a Fury.",
+			"11": "%s absorb %d magic damage.",
+			"12": "%s are burned by Fire Breath, taking %d fire damage.",
+			"13": "%s are burned by the Trail of Fire, taking %d fire damage."
+		}
+	},
+	"H7_AURA_CLEANSING_H7T": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "cith7/abilities/h7AuraOfCleansing"
+		},
+		"description": "{Cleansing Aura}\nDefense +${val}; removes one harmful spell at the start of each round."
+	},
+	"H7_AURA_FIRE_H7T": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "cith7/abilities/h7AuraOfFire"
+		},
+		"description": "{Fire Aura}\nImmune to harmful Earth spells."
+	},
+	"H7_AURA_HEARTDARK_H7T": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "cith7/abilities/h7HeartOfDarkness"
+		},
+		"description": "{Heart of Darkness}\nLight spell damage taken -${val}%."
+	},
+	"H7_AURA_INSPIRE_H7T": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "cith7/abilities/h7InspiringPresence"
+		},
+		"description": "{Inspiration}\nMorale +${val}, Luck +${val}."
+	},
+	"H7_AURA_MARK_H7T": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"H7_AURA_PURITY_H7T": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "cith7/abilities/h7AuraOfPurity"
+		},
+		"description": "{Aura of Purity}\nCannot be targeted by harmful spells."
+	},
+	"H7_AURA_SHIELD_H7T": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "cith7/abilities/h7SHIELDING"
+		},
+		"description": "{Raise Shields}\nAttack damage taken -${val}%; an adjacent Legionnaire takes the same amount."
+	},
+	"H7_AURA_SOULFIRE_H7T": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "cith7/abilities/h7Soulfire"
+		},
+		"description": "{Soulfire}\nMorale +1, Speed +${val} until the end of its next action."
+	},
+	"H7_AURA_TREANT_H7T": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "cith7/abilities/h7TreantSynergy"
+		},
+		"description": "{Treant Symbiosis}\nDefense +${val}."
+	},
+	"H7_BLADES_H7T": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "cith7/abilities/h7PoisonedBlades"
+		},
+		"description": "{Poisoned Blades}\nTakes ${val} Dark damage at round start, rising each round."
+	},
+	"H7_ENTANGLED_H7T": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {}
+	},
+	"H7_FOGSHROUD_H7T": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"H7_HAMMER_ARMED_H7T": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "cith7/abilities/h7ThrowingHammer"
+		},
+		"description": "{Throwing Hammer}\nThis shot: Attack +7, no range penalty."
+	},
+	"H7_IMPLODE_ARMED_H7T": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "cith7/abilities/h7ImplodingArrow"
+		},
+		"description": "{Imploding Arrow}\nOn hit, units within 3 hexes are pulled 1 hex toward the target."
+	},
+	"H7_INCAP_H7T": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "cith7/abilities/h7Incapacitated"
+		},
+		"description": "{Incapacitated}\nCannot act or retaliate until the end of its next action."
+	},
+	"H7_INK_ARMED_H7T": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "cith7/abilities/h7InkSpray"
+		},
+		"description": "{Ink Spray}\nThis melee hits the target and the enemies beside it; inked units deal half damage."
+	},
+	"H7_LEAF_ARMED_H7T": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "cith7/abilities/h7LeafDaggers"
+		},
+		"description": "{Leaf Daggers}\nThis shot pierces enemies in a line, ignoring Defense, range and walls."
+	},
+	"H7_LOG_A_H7T": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "The Cleansing Aura removes a harmful spell from %s.",
+			"2": "%s raise shields to cover %s, taking %d damage.",
+			"3": "The Aura of Purity shields %s from the harmful spell.",
+			"4": "%s heal %s for %d HP.",
+			"5": "%s are unaffected by this harmful spell.",
+			"6": "Magma Blood saves %s from losing %d HP.",
+			"7": "The Dwarven Shield Wall keeps %s from being incapacitated."
+		}
+	},
+	"H7_LOG_D_H7T": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "%s drain mana: next round your hero's spells cost %d less mana.",
+			"2": "%s plunder souls: the enemy hero will lose %d mana, and next round your hero's spells cost %d less mana.",
+			"3": "The Rune of Balance splits the damage dealt to %s (%d) among %d allied stacks.",
+			"4": "%s set down a Rune of Balance.",
+			"5": "The Rune of Balance dispels magic from %d stacks.",
+			"6": "%s teleport onto the Rune of Balance and take over its aura.",
+			"7": "%s summon a Magma Pond.",
+			"8": "%s are scorched by magma, taking %d damage.",
+			"9": "%s spread Thorns.",
+			"10": "%s are pricked by Thorns, taking %d damage.",
+			"11": "%s raise a Living Shelter: Defense +%d."
+		}
+	},
+	"H7_NOVA_ARMED_H7T": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "cith7/abilities/h7Nova"
+		},
+		"description": "{Nova}\nThis shot hits every unit in the 3x3 area around the target."
+	},
+	"H7_SCATTER_ARMED_H7T": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "cith7/abilities/h7ScatterShot"
+		},
+		"description": "{Scatter Shot}\nThis shot hits every unit in the 3x3 area around the target for half damage."
+	},
+	"H7_STATE_H7T": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "%s are incapacitated.",
+			"2": "%s take %d acid damage.",
+			"3": "%s take %d Blighting Breath damage.",
+			"4": "%s take %d Blighting Venom damage.",
+			"5": "%s take %d Poisoned Blades damage.",
+			"6": "%s are afflicted with %s.",
+			"7": "%s are incapacitated until they take damage.",
+			"8": "%s are Rooted and cannot move.",
+			"9": "%s are entangled and cannot move.",
+			"10": "Deadly Strike hits %s for %d damage.",
+			"11": "%s Backstab %s for +%d percent damage.",
+			"12": "%s take %d Pestilent Miasma damage.",
+			"20": "{Rooted}\nCannot move or use movement-related abilities.",
+			"21": "{Entangling Roots}\nCannot move or use movement abilities until the Ancient Treant moves or dies.",
+			"22": "{Bound}\nCannot move until the Kraken's next action, or until it leaves or dies."
+		}
+	},
+	"H7_STING_ARMED_H7T": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "cith7/abilities/h7CripplingSting"
+		},
+		"description": "{Maiming Sting}\nThis melee deals half damage and draws no retaliation; the target cannot retaliate."
+	},
+	"H7_VENOM_H7T": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "cith7/abilities/h7WitheringVenom"
+		},
+		"description": "{Blighting Venom}\nTakes ${val} Dark damage at round start, rising each round."
+	},
+	"H7_WITHER_H7T": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "cith7/abilities/h7WitheringBreath"
+		},
+		"description": "{Blighting Breath}\nTakes ${val} Dark damage at round start, halving each round."
+	}
+}

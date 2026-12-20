@@ -1,0 +1,303 @@
+{
+	"core:creatureGeneratorCommon": {
+		"types": {
+			"h75CitDwell1": {
+				"name": "Garrison of Ridges",
+				"creatures": [
+					[
+						"h75CitIronRidge"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/h75-citadel/h75CitDwell1",
+				"sounds": {
+					"ambient": [
+						"LOOPDEN"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "h75/citadel/map/h75CitDwell1.def",
+						"mask": [
+							"VVV",
+							"VVB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"h75CitDwell2": {
+				"name": "Temple of Contemplations",
+				"creatures": [
+					[
+						"h75CitFetish"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/h75-citadel/h75CitDwell2",
+				"sounds": {
+					"ambient": [
+						"LOOPMAGI"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "h75/citadel/map/h75CitDwell2.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"h75CitDwell3": {
+				"name": "Dark Cave",
+				"creatures": [
+					[
+						"h75CitDragonFly"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/h75-citadel/h75CitDwell3",
+				"sounds": {
+					"ambient": [
+						"LOOPSWAR"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "h75/citadel/map/h75CitDwell3.def",
+						"mask": [
+							"VVV",
+							"VVB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"h75CitDwell4": {
+				"name": "Rainforest",
+				"creatures": [
+					[
+						"h75CitSaurian"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/h75-citadel/h75CitDwell4",
+				"sounds": {
+					"ambient": [
+						"LOOPARCH"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "h75/citadel/map/h75CitDwell4.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"h75CitDwell5": {
+				"name": "Troglodon Bud",
+				"creatures": [
+					[
+						"h75CitTroglodon"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/h75-citadel/h75CitDwell5",
+				"sounds": {
+					"ambient": [
+						"LOOPMON1"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "h75/citadel/map/h75CitDwell5.def",
+						"mask": [
+							"VVV",
+							"VVB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"h75CitDwell6": {
+				"name": "Temple",
+				"creatures": [
+					[
+						"h75CitKroxigor"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/h75-citadel/h75CitDwell6",
+				"sounds": {
+					"ambient": [
+						"LOOPFOUN"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "h75/citadel/map/h75CitDwell6.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"h75CitDwell6b": {
+				"name": "Fossil Swamp",
+				"creatures": [
+					[
+						"h75CitSarcosuchus"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/h75-citadel/h75CitDwell6b",
+				"sounds": {
+					"ambient": [
+						"LOOPHYDR"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "h75/citadel/map/h75CitDwell6b.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"h75CitDwell7": {
+				"name": "Tyrant Lizard Stomping Grounds",
+				"creatures": [
+					[
+						"h75CitTyrant"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/h75-citadel/h75CitDwell7",
+				"sounds": {
+					"ambient": [
+						"LOOPBEHE"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "h75/citadel/map/h75CitDwell7.def",
+						"mask": [
+							"VVV",
+							"VVB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"h75CitDwell7b": {
+				"name": "Mountain Nests",
+				"creatures": [
+					[
+						"h75CitTerradon"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/h75-citadel/h75CitDwell7b",
+				"sounds": {
+					"ambient": [
+						"LOOPHARP"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "h75/citadel/map/h75CitDwell7b.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			}
+		}
+	}
+}

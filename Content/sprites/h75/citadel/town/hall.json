@@ -1,0 +1,221 @@
+{
+	"basepath": "h75/citadel/town/hall/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "000_mageGuild1.png"
+		},
+		{
+			"frame": 1,
+			"file": "001_mageGuild2.png"
+		},
+		{
+			"frame": 2,
+			"file": "002_mageGuild3.png"
+		},
+		{
+			"frame": 3,
+			"file": "003_mageGuild4.png"
+		},
+		{
+			"frame": 4,
+			"file": "004_mageGuild5.png"
+		},
+		{
+			"frame": 5,
+			"file": "005_tavern.png"
+		},
+		{
+			"frame": 7,
+			"file": "007_fort.png"
+		},
+		{
+			"frame": 8,
+			"file": "008_citadel.png"
+		},
+		{
+			"frame": 9,
+			"file": "009_castle.png"
+		},
+		{
+			"frame": 10,
+			"file": "010_villageHall.png"
+		},
+		{
+			"frame": 11,
+			"file": "011_townHall.png"
+		},
+		{
+			"frame": 12,
+			"file": "012_cityHall.png"
+		},
+		{
+			"frame": 13,
+			"file": "013_capitol.png"
+		},
+		{
+			"frame": 14,
+			"file": "014_marketplace.png"
+		},
+		{
+			"frame": 15,
+			"file": "015_resourceSilo.png"
+		},
+		{
+			"frame": 16,
+			"file": "016_blacksmith.png"
+		},
+		{
+			"frame": 17,
+			"file": "017_special1.png"
+		},
+		{
+			"frame": 18,
+			"file": "018_horde1.png"
+		},
+		{
+			"frame": 19,
+			"file": "019_citHydraGlade.png"
+		},
+		{
+			"frame": 21,
+			"file": "021_citHolyWind.png"
+		},
+		{
+			"frame": 22,
+			"file": "022_citJungleBounty.png"
+		},
+		{
+			"frame": 23,
+			"file": "023_citWarAxe.png"
+		},
+		{
+			"frame": 24,
+			"file": "024_horde2.png"
+		},
+		{
+			"frame": 26,
+			"file": "026_grail.png"
+		},
+		{
+			"frame": 27,
+			"file": "027_citTotem.png"
+		},
+		{
+			"frame": 28,
+			"file": "028_citAmplifier.png"
+		},
+		{
+			"frame": 29,
+			"file": "029_citThickJungle.png"
+		},
+		{
+			"frame": 30,
+			"file": "030_dwellingLvl1.png"
+		},
+		{
+			"frame": 31,
+			"file": "031_dwellingLvl2.png"
+		},
+		{
+			"frame": 32,
+			"file": "032_dwellingLvl3.png"
+		},
+		{
+			"frame": 33,
+			"file": "033_dwellingLvl4.png"
+		},
+		{
+			"frame": 34,
+			"file": "034_dwellingLvl5.png"
+		},
+		{
+			"frame": 35,
+			"file": "035_dwellingLvl6.png"
+		},
+		{
+			"frame": 36,
+			"file": "036_dwellingLvl7.png"
+		},
+		{
+			"frame": 37,
+			"file": "037_dwellingUpLvl1.png"
+		},
+		{
+			"frame": 38,
+			"file": "038_dwellingUpLvl2.png"
+		},
+		{
+			"frame": 39,
+			"file": "039_dwellingUpLvl3.png"
+		},
+		{
+			"frame": 40,
+			"file": "040_dwellingUpLvl4.png"
+		},
+		{
+			"frame": 41,
+			"file": "041_dwellingUpLvl5.png"
+		},
+		{
+			"frame": 42,
+			"file": "042_dwellingUpLvl6.png"
+		},
+		{
+			"frame": 43,
+			"file": "043_dwellingUpLvl7.png"
+		},
+		{
+			"frame": 49,
+			"file": "049_dwellingUp2Lvl6.png"
+		},
+		{
+			"frame": 50,
+			"file": "050_dwellingUp2Lvl7.png"
+		},
+		{
+			"frame": 56,
+			"file": "056_dwellingUp3Lvl6.png"
+		},
+		{
+			"frame": 57,
+			"file": "057_dwellingUp3Lvl7.png"
+		},
+		{
+			"frame": 100,
+			"file": "100_citCulture.png"
+		},
+		{
+			"frame": 101,
+			"file": "101_citHives.png"
+		},
+		{
+			"frame": 102,
+			"file": "102_citAbundance.png"
+		},
+		{
+			"frame": 103,
+			"file": "103_citPrimitiveBuds.png"
+		},
+		{
+			"frame": 110,
+			"file": "110_citYlathTemple.png"
+		},
+		{
+			"frame": 111,
+			"file": "111_citSurgingWater.png"
+		},
+		{
+			"frame": 112,
+			"file": "112_citReturnPortal.png"
+		},
+		{
+			"frame": 113,
+			"file": "113_citCentaurCaves.png"
+		},
+		{
+			"frame": 160,
+			"file": "160_tavern_thieves.png"
+		}
+	]
+}

@@ -1,0 +1,5273 @@
+{
+	"h75CitIronRidge": {
+		"name": {
+			"singular": "Iron Ridge",
+			"plural": "Iron Ridges"
+		},
+		"description": "Iron Ridges have great strength despite their frail bodies. They usually fight with a weapon that weighs up to twice as much as they do, which lets them deal heavy blows to large, slow targets.",
+		"faction": "h75Citadel",
+		"level": 1,
+		"cost": {
+			"gold": 65
+		},
+		"speed": 5,
+		"hitPoints": 7,
+		"attack": 4,
+		"defense": 6,
+		"damage": {
+			"min": 2,
+			"max": 2
+		},
+		"doubleWide": false,
+		"fightValue": 85,
+		"aiValue": 100,
+		"growth": 14,
+		"advMapAmount": {
+			"min": 20,
+			"max": 50
+		},
+		"upgrades": [
+			"h75CitSteelRidge"
+		],
+		"abilities": {
+			"h75Cit": {
+				"type": "H75_CIT_H75CT",
+				"hidden": true
+			},
+			"h75CitReptile": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitReptile",
+				"val": 5,
+				"addInfo": {
+					"kind": "reptile",
+					"turns": 3
+				},
+				"icon": "h75/abilities/h75CitReptile",
+				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+			},
+			"poisonImmunity": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "poison",
+				"hidden": true
+			},
+			"h75CitStrategic": {
+				"type": "H75CIT_STRATEGIC_H75CT",
+				"val": 1,
+				"hidden": false,
+				"icon": "h75/abilities/h75CitStrategic",
+				"description": "{Strategic Attack}\nAttacks on two-hex creatures are always lucky."
+			}
+		},
+		"graphics": {
+			"animation": "h75/IronRidge/battle.json",
+			"map": "h75/IronRidge/map.json",
+			"mapMask": [
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/IronRidge/map/atkL.png",
+			"mapAttackFromRight": "h75/IronRidge/map/atkR.png",
+			"iconLarge": "h75/IronRidge/iconLarge.png",
+			"iconSmall": "h75/IronRidge/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h75/citadel/IronRidge_attack",
+			"wince": "h75/citadel/IronRidge_wince",
+			"killed": "h75/citadel/IronRidge_killed",
+			"move": "h75/citadel/IronRidge_move",
+			"shoot": "h75/citadel/IronRidge_attack",
+			"defend": "h75/citadel/IronRidge_wince"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					10,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "CHARGE_IMMUNITY",
+					"stacking": "h75CitIronRidgeExpChargeImmunity",
+					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		],
+		"horde": 7
+	},
+	"h75CitSteelRidge": {
+		"name": {
+			"singular": "Steel Ridge",
+			"plural": "Steel Ridges"
+		},
+		"description": "Steel Ridges can coat their bodies and gear with a viscous substance that reflects no light, making them all but invisible. It is a good way to make up for the burden of their extremely heavy weapons.",
+		"faction": "h75Citadel",
+		"level": 1,
+		"cost": {
+			"gold": 85
+		},
+		"speed": 5,
+		"hitPoints": 8,
+		"attack": 5,
+		"defense": 8,
+		"damage": {
+			"min": 2,
+			"max": 3
+		},
+		"doubleWide": false,
+		"fightValue": 108,
+		"aiValue": 127,
+		"growth": 14,
+		"advMapAmount": {
+			"min": 20,
+			"max": 50
+		},
+		"abilities": {
+			"h75Cit": {
+				"type": "H75_CIT_H75CT",
+				"hidden": true
+			},
+			"h75CitReptile": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitReptile",
+				"val": 5,
+				"addInfo": {
+					"kind": "reptile",
+					"turns": 3
+				},
+				"icon": "h75/abilities/h75CitReptile",
+				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+			},
+			"poisonImmunity": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "poison",
+				"hidden": true
+			},
+			"h75CitStrategic": {
+				"type": "H75CIT_STRATEGIC_H75CT",
+				"val": 1,
+				"hidden": false,
+				"icon": "h75/abilities/h75CitStrategic",
+				"description": "{Strategic Attack}\nAttacks on two-hex creatures are always lucky."
+			}
+		},
+		"graphics": {
+			"animation": "h75/SteelRidge/battle.json",
+			"map": "h75/SteelRidge/map.json",
+			"mapMask": [
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/SteelRidge/map/atkL.png",
+			"mapAttackFromRight": "h75/SteelRidge/map/atkR.png",
+			"iconLarge": "h75/SteelRidge/iconLarge.png",
+			"iconSmall": "h75/SteelRidge/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h75/citadel/SteelRidge_attack",
+			"wince": "h75/citadel/SteelRidge_wince",
+			"killed": "h75/citadel/SteelRidge_killed",
+			"move": "h75/citadel/SteelRidge_move",
+			"shoot": "h75/citadel/SteelRidge_attack",
+			"defend": "h75/citadel/SteelRidge_wince"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					10,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "CHARGE_IMMUNITY",
+					"stacking": "h75CitSteelRidgeExpChargeImmunity",
+					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"stacking": "h75CitSteelRidgeExpAdditionalRetaliation",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			}
+		],
+		"horde": 7
+	},
+	"h75CitFetish": {
+		"name": {
+			"singular": "Fetish",
+			"plural": "Fetishes"
+		},
+		"description": "Fetishes come to guard the Temple of Ylath. Through ancestral dances they channel its magic, condense it and hurl a sphere charged with static electricity.",
+		"faction": "h75Citadel",
+		"level": 2,
+		"cost": {
+			"gold": 185
+		},
+		"speed": 4,
+		"hitPoints": 17,
+		"attack": 12,
+		"defense": 5,
+		"damage": {
+			"min": 2,
+			"max": 2
+		},
+		"doubleWide": false,
+		"fightValue": 184,
+		"aiValue": 217,
+		"growth": 8,
+		"advMapAmount": {
+			"min": 16,
+			"max": 40
+		},
+		"upgrades": [
+			"h75CitIdolater"
+		],
+		"abilities": {
+			"h75Cit": {
+				"type": "H75_CIT_H75CT",
+				"hidden": true
+			},
+			"h75CitReptile": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitReptile",
+				"val": 5,
+				"addInfo": {
+					"kind": "reptile",
+					"turns": 3
+				},
+				"icon": "h75/abilities/h75CitReptile",
+				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+			},
+			"poisonImmunity": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "poison",
+				"hidden": true
+			},
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"h75CitShortRange": {
+				"type": "LIMITED_SHOOTING_RANGE",
+				"val": 10,
+				"icon": "h75/abilities/h75CitShortRange",
+				"description": "{Short Range}\nCan only shoot enemies within 10 hexes."
+			}
+		},
+		"shots": 19,
+		"graphics": {
+			"animation": "h75/Fetish/battle.json",
+			"map": "h75/Fetish/map.json",
+			"mapMask": [
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/Fetish/map/atkL.png",
+			"mapAttackFromRight": "h75/Fetish/map/atkR.png",
+			"iconLarge": "h75/Fetish/iconLarge.png",
+			"iconSmall": "h75/Fetish/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 32,
+					"upperY": -72,
+					"middleX": 52,
+					"middleY": -54,
+					"lowerX": 14,
+					"lowerY": -36
+				},
+				"attackClimaxFrame": 5,
+				"projectile": "h75/projectiles/Fetish.json"
+			}
+		},
+		"sound": {
+			"attack": "h75/citadel/Fetish_attack",
+			"shoot": "h75/citadel/Fetish_shoot",
+			"wince": "h75/citadel/Fetish_wince",
+			"killed": "h75/citadel/Fetish_killed",
+			"move": "h75/citadel/Fetish_move",
+			"defend": "h75/citadel/Fetish_wince"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					10,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"stacking": "h75CitFetishExpNoWallPenalty",
+					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "SHOTS",
+					"stacking": "h75CitFetishExpShots",
+					"description": "{Ammunition}\nMore shots"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			}
+		],
+		"horde": 4
+	},
+	"h75CitIdolater": {
+		"name": {
+			"singular": "Idolater",
+			"plural": "Idolaters"
+		},
+		"description": "Idolaters live for more than a hundred years, and only after a century of training do they fully master the dance of lightning. The energy they channel is far more powerful: it sends their victims into spasms and leaves them barely able to move or fight.",
+		"faction": "h75Citadel",
+		"level": 2,
+		"cost": {
+			"gold": 230
+		},
+		"speed": 4,
+		"hitPoints": 18,
+		"attack": 16,
+		"defense": 5,
+		"damage": {
+			"min": 2,
+			"max": 4
+		},
+		"doubleWide": false,
+		"fightValue": 249,
+		"aiValue": 294,
+		"growth": 8,
+		"advMapAmount": {
+			"min": 16,
+			"max": 40
+		},
+		"abilities": {
+			"h75Cit": {
+				"type": "H75_CIT_H75CT",
+				"hidden": true
+			},
+			"h75CitReptile": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitReptile",
+				"val": 5,
+				"addInfo": {
+					"kind": "reptile",
+					"turns": 3
+				},
+				"icon": "h75/abilities/h75CitReptile",
+				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+			},
+			"poisonImmunity": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "poison",
+				"hidden": true
+			},
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"h75CitShortRange": {
+				"type": "LIMITED_SHOOTING_RANGE",
+				"val": 10,
+				"icon": "h75/abilities/h75CitShortRange",
+				"description": "{Short Range}\nCan only shoot enemies within 10 hexes."
+			},
+			"h75CitStatic": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitStatic",
+				"val": 2,
+				"addInfo": {
+					"kind": "static",
+					"turns": 2
+				},
+				"icon": "h75/abilities/h75CitStatic",
+				"description": "{Electrostatic Poison}\nLiving targets hit get Speed -2 for 2 rounds."
+			}
+		},
+		"shots": 19,
+		"graphics": {
+			"animation": "h75/Idolater/battle.json",
+			"map": "h75/Idolater/map.json",
+			"mapMask": [
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/Idolater/map/atkL.png",
+			"mapAttackFromRight": "h75/Idolater/map/atkR.png",
+			"iconLarge": "h75/Idolater/iconLarge.png",
+			"iconSmall": "h75/Idolater/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 33,
+					"upperY": -76,
+					"middleX": 54,
+					"middleY": -58,
+					"lowerX": 14,
+					"lowerY": -38
+				},
+				"attackClimaxFrame": 5,
+				"projectile": "h75/projectiles/Idolater.json"
+			}
+		},
+		"sound": {
+			"attack": "h75/citadel/Idolater_attack",
+			"shoot": "h75/citadel/Idolater_shoot",
+			"wince": "h75/citadel/Idolater_wince",
+			"killed": "h75/citadel/Idolater_killed",
+			"move": "h75/citadel/Idolater_move",
+			"defend": "h75/citadel/Idolater_wince"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					10,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"stacking": "h75CitIdolaterExpNoWallPenalty",
+					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "SHOTS",
+					"stacking": "h75CitIdolaterExpShots",
+					"description": "{Ammunition}\nMore shots"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_MELEE_PENALTY",
+					"stacking": "h75CitIdolaterExpNoMeleePenalty",
+					"description": "{Melee Training}\nNo damage loss in melee"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		],
+		"horde": 4
+	},
+	"h75CitDragonFly": {
+		"name": {
+			"singular": "Dragonfly",
+			"plural": "Dragonflies"
+		},
+		"description": "Perhaps the creatures most like their creator, they are imbued with a fleeting magic that comes from swimming through storms.",
+		"faction": "h75Citadel",
+		"level": 3,
+		"cost": {
+			"gold": 250
+		},
+		"speed": 13,
+		"hitPoints": 16,
+		"attack": 7,
+		"defense": 7,
+		"damage": {
+			"min": 2,
+			"max": 3
+		},
+		"doubleWide": false,
+		"fightValue": 160,
+		"aiValue": 189,
+		"growth": 8,
+		"advMapAmount": {
+			"min": 12,
+			"max": 32
+		},
+		"upgrades": [
+			"h75CitDragonSerpent"
+		],
+		"abilities": {
+			"h75Cit": {
+				"type": "H75_CIT_H75CT",
+				"hidden": true
+			},
+			"h75CitReptile": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitReptile",
+				"val": 5,
+				"addInfo": {
+					"kind": "reptile",
+					"turns": 3
+				},
+				"icon": "h75/abilities/h75CitReptile",
+				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+			},
+			"poisonImmunity": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "poison",
+				"hidden": true
+			},
+			"flying": {
+				"type": "FLYING"
+			},
+			"h75CitWeaken": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitWeaken",
+				"val": 20,
+				"addInfo": {
+					"kind": "weaken",
+					"first": true,
+					"turns": 4
+				},
+				"icon": "h75/abilities/h75CitWeaken",
+				"description": "{Debilitating Poison}\nFirst living target hit deals 20% less damage for 4 rounds."
+			}
+		},
+		"graphics": {
+			"animation": "h75/DragonFly/battle.json",
+			"map": "h75/DragonFly/map.json",
+			"mapMask": [
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/DragonFly/map/atkL.png",
+			"mapAttackFromRight": "h75/DragonFly/map/atkR.png",
+			"iconLarge": "h75/DragonFly/iconLarge.png",
+			"iconSmall": "h75/DragonFly/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h75/citadel/DragonFly_attack",
+			"defend": "h75/citadel/DragonFly_defend",
+			"killed": "h75/citadel/DragonFly_killed",
+			"wince": "h75/citadel/DragonFly_defend",
+			"move": "h75/citadel/Terradon_move",
+			"startMoving": "h75/citadel/Terradon_startMoving",
+			"endMoving": "h75/citadel/Terradon_endMoving"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					10,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"stacking": "h75CitDragonFlyExpAdditionalRetaliation",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			}
+		]
+	},
+	"h75CitDragonSerpent": {
+		"name": {
+			"singular": "Dragon Serpent",
+			"plural": "Dragon Serpents"
+		},
+		"description": "The most ancient Dragon Serpents are the essence of Asha's magic, able to weaken the mind and body of anyone who dares to attack them.",
+		"faction": "h75Citadel",
+		"level": 3,
+		"cost": {
+			"gold": 315
+		},
+		"speed": 13,
+		"hitPoints": 18,
+		"attack": 8,
+		"defense": 9,
+		"damage": {
+			"min": 3,
+			"max": 4
+		},
+		"doubleWide": false,
+		"fightValue": 214,
+		"aiValue": 291,
+		"growth": 8,
+		"advMapAmount": {
+			"min": 12,
+			"max": 32
+		},
+		"abilities": {
+			"h75Cit": {
+				"type": "H75_CIT_H75CT",
+				"hidden": true
+			},
+			"h75CitReptile": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitReptile",
+				"val": 5,
+				"addInfo": {
+					"kind": "reptile",
+					"turns": 3
+				},
+				"icon": "h75/abilities/h75CitReptile",
+				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+			},
+			"poisonImmunity": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "poison",
+				"hidden": true
+			},
+			"flying": {
+				"type": "FLYING"
+			},
+			"h75CitWeaken": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitWeaken",
+				"val": 20,
+				"addInfo": {
+					"kind": "weaken",
+					"first": true,
+					"turns": 4
+				},
+				"icon": "h75/abilities/h75CitWeaken",
+				"description": "{Debilitating Poison}\nFirst living target hit deals 20% less damage for 4 rounds."
+			},
+			"h75CitBrittle": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitBrittle",
+				"val": 20,
+				"addInfo": {
+					"kind": "brittle",
+					"first": true,
+					"turns": 4
+				},
+				"icon": "h75/abilities/h75CitBrittle",
+				"description": "{Weakening Poison}\nFirst living target hit gets maximum health -20% for 4 rounds."
+			}
+		},
+		"graphics": {
+			"animation": "h75/DragonSerpent/battle.json",
+			"map": "h75/DragonSerpent/map.json",
+			"mapMask": [
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/DragonSerpent/map/atkL.png",
+			"mapAttackFromRight": "h75/DragonSerpent/map/atkR.png",
+			"iconLarge": "h75/DragonSerpent/iconLarge.png",
+			"iconSmall": "h75/DragonSerpent/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h75/citadel/DragonSerpent_attack",
+			"defend": "h75/citadel/DragonSerpent_defend",
+			"killed": "h75/citadel/DragonSerpent_killed",
+			"wince": "h75/citadel/DragonSerpent_defend",
+			"move": "h75/citadel/Terradon_move",
+			"startMoving": "h75/citadel/Terradon_startMoving",
+			"endMoving": "h75/citadel/Terradon_endMoving"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					10,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"stacking": "h75CitDragonSerpentExpAdditionalRetaliation",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"stacking": "h75CitDragonSerpentExpMagicResistance",
+					"description": "{Magic Resistance}\nChance to resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					40
+				]
+			}
+		]
+	},
+	"h75CitSaurian": {
+		"name": {
+			"singular": "Saurian",
+			"plural": "Saurians"
+		},
+		"description": "Saurians are formidable and unpredictable warriors, able to leap behind enemy ranks and break the strongest defenses. It is best not to be underneath them when they land.",
+		"faction": "h75Citadel",
+		"level": 4,
+		"cost": {
+			"gold": 350
+		},
+		"speed": 6,
+		"hitPoints": 33,
+		"attack": 9,
+		"defense": 7,
+		"damage": {
+			"min": 5,
+			"max": 8
+		},
+		"doubleWide": true,
+		"fightValue": 401,
+		"aiValue": 473,
+		"growth": 4,
+		"advMapAmount": {
+			"min": 10,
+			"max": 24
+		},
+		"upgrades": [
+			"h75CitWarriorSaurian"
+		],
+		"abilities": {
+			"h75Cit": {
+				"type": "H75_CIT_H75CT",
+				"hidden": true
+			},
+			"h75CitReptile": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitReptile",
+				"val": 5,
+				"addInfo": {
+					"kind": "reptile",
+					"turns": 3
+				},
+				"icon": "h75/abilities/h75CitReptile",
+				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+			},
+			"poisonImmunity": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "poison",
+				"hidden": true
+			},
+			"h75CitShake": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitShake",
+				"val": 0,
+				"addInfo": {
+					"kind": "shake",
+					"min": 2,
+					"max": 2
+				},
+				"icon": "h75/abilities/h75CitShake",
+				"description": "{Shake}\nAfter its first move each round: adjacent enemies take 2×count Air damage."
+			}
+		},
+		"graphics": {
+			"animation": "h75/Saurian/battle.json",
+			"map": "h75/Saurian/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/Saurian/map/atkL.png",
+			"mapAttackFromRight": "h75/Saurian/map/atkR.png",
+			"iconLarge": "h75/Saurian/iconLarge.png",
+			"iconSmall": "h75/Saurian/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h75/citadel/Saurian_attack",
+			"wince": "h75/citadel/Saurian_wince",
+			"killed": "h75/citadel/Saurian_killed",
+			"move": "h75/citadel/Saurian_move",
+			"startMoving": "h75/citadel/Saurian_startMoving",
+			"endMoving": "h75/citadel/Saurian_endMoving",
+			"shoot": "h75/citadel/Saurian_attack",
+			"defend": "h75/citadel/Saurian_wince"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"stacking": "h75CitSaurianExpAdditionalRetaliation",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			}
+		]
+	},
+	"h75CitWarriorSaurian": {
+		"name": {
+			"singular": "Warrior Saurian",
+			"plural": "Warrior Saurians"
+		},
+		"description": "The skin of the Warrior Saurians is covered with a toxic substance. Its toxins torment the mind of anyone who touches them, making them see their worst nightmares.",
+		"faction": "h75Citadel",
+		"level": 4,
+		"cost": {
+			"gold": 440
+		},
+		"speed": 7,
+		"hitPoints": 38,
+		"attack": 11,
+		"defense": 7,
+		"damage": {
+			"min": 7,
+			"max": 9
+		},
+		"doubleWide": true,
+		"fightValue": 499,
+		"aiValue": 589,
+		"growth": 4,
+		"advMapAmount": {
+			"min": 10,
+			"max": 24
+		},
+		"abilities": {
+			"h75Cit": {
+				"type": "H75_CIT_H75CT",
+				"hidden": true
+			},
+			"h75CitReptile": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitReptile",
+				"val": 5,
+				"addInfo": {
+					"kind": "reptile",
+					"turns": 3
+				},
+				"icon": "h75/abilities/h75CitReptile",
+				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+			},
+			"poisonImmunity": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "poison",
+				"hidden": true
+			},
+			"h75CitShake": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitShake",
+				"val": 0,
+				"addInfo": {
+					"kind": "shake",
+					"min": 2,
+					"max": 2
+				},
+				"icon": "h75/abilities/h75CitShake",
+				"description": "{Shake}\nAfter its first move each round: adjacent enemies take 2×count Air damage."
+			},
+			"h75CitFear": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitFear",
+				"val": 1,
+				"addInfo": {
+					"kind": "fear",
+					"onHit": true,
+					"turns": 3
+				},
+				"icon": "h75/abilities/h75CitFear",
+				"description": "{Toxic Scale}\nLiving melee attackers get Morale -1 for 3 rounds."
+			}
+		},
+		"graphics": {
+			"animation": "h75/WarriorSaurian/battle.json",
+			"map": "h75/WarriorSaurian/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/WarriorSaurian/map/atkL.png",
+			"mapAttackFromRight": "h75/WarriorSaurian/map/atkR.png",
+			"iconLarge": "h75/WarriorSaurian/iconLarge.png",
+			"iconSmall": "h75/WarriorSaurian/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h75/citadel/WarriorSaurian_attack",
+			"wince": "h75/citadel/WarriorSaurian_wince",
+			"killed": "h75/citadel/WarriorSaurian_killed",
+			"move": "h75/citadel/WarriorSaurian_move",
+			"startMoving": "h75/citadel/WarriorSaurian_startMoving",
+			"endMoving": "h75/citadel/WarriorSaurian_endMoving",
+			"shoot": "h75/citadel/WarriorSaurian_attack",
+			"defend": "h75/citadel/WarriorSaurian_wince"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"stacking": "h75CitWarriorSaurianExpAdditionalRetaliation",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"stacking": "h75CitWarriorSaurianExpMindImmunity",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h75CitTroglodon": {
+		"name": {
+			"singular": "Troglodon",
+			"plural": "Troglodons"
+		},
+		"description": "These creatures are practically blind and hunt with other senses. A Troglodon has a keen sense of smell and tracks movement with its whiskers, while its forked tongue tastes the air. It is known to spit toxic bile that helps it locate its victim, as the liquid hisses when it eats away at flesh.",
+		"faction": "h75Citadel",
+		"level": 5,
+		"cost": {
+			"gold": 465
+		},
+		"speed": 4,
+		"hitPoints": 50,
+		"attack": 14,
+		"defense": 15,
+		"damage": {
+			"min": 10,
+			"max": 14
+		},
+		"doubleWide": true,
+		"fightValue": 860,
+		"aiValue": 1015,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 8,
+			"max": 20
+		},
+		"upgrades": [
+			"h75CitAncientTroglodon"
+		],
+		"abilities": {
+			"h75Cit": {
+				"type": "H75_CIT_H75CT",
+				"hidden": true
+			},
+			"h75CitReptile": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitReptile",
+				"val": 5,
+				"addInfo": {
+					"kind": "reptile",
+					"turns": 3
+				},
+				"icon": "h75/abilities/h75CitReptile",
+				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+			},
+			"poisonImmunity": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "poison",
+				"hidden": true
+			},
+			"h75CitVolatile": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitVolatile",
+				"val": 0,
+				"addInfo": {
+					"kind": "volatile",
+					"min": 3,
+					"max": 4,
+					"turns": 2
+				},
+				"icon": "h75/abilities/h75CitVolatile",
+				"description": "{Venomous Breath}\n3-4×count damage for 2 rounds; spreads to adjacent allies"
+			},
+			"h75CitSupport": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitSupport",
+				"val": 10,
+				"addInfo": {
+					"kind": "support"
+				},
+				"icon": "h75/abilities/h75CitSupport",
+				"description": "{Military Support}\nAllied war machines deal +10% damage."
+			}
+		},
+		"graphics": {
+			"animation": "h75/Troglodon/battle.json",
+			"map": "h75/Troglodon/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/Troglodon/map/atkL.png",
+			"mapAttackFromRight": "h75/Troglodon/map/atkR.png",
+			"iconLarge": "h75/Troglodon/iconLarge.png",
+			"iconSmall": "h75/Troglodon/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h75/citadel/Troglodon_attack",
+			"wince": "h75/citadel/Troglodon_wince",
+			"killed": "h75/citadel/Troglodon_killed",
+			"move": "h75/citadel/Troglodon_move",
+			"shoot": "h75/citadel/Troglodon_attack",
+			"defend": "h75/citadel/Troglodon_wince"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CHARGE_IMMUNITY",
+					"stacking": "h75CitTroglodonExpChargeImmunity",
+					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"stacking": "h75CitTroglodonExpAdditionalRetaliation",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			}
+		]
+	},
+	"h75CitAncientTroglodon": {
+		"name": {
+			"singular": "Ancient Troglodon",
+			"plural": "Ancient Troglodons"
+		},
+		"description": "A Troglodon goes through several stages as it grows. In the end an Ancient Troglodon develops a jaw full of hollow teeth that can spray a paralyzing venom. Once it has found a target it bites, leaving a defenseless victim.",
+		"faction": "h75Citadel",
+		"level": 5,
+		"cost": {
+			"gold": 590
+		},
+		"speed": 5,
+		"hitPoints": 55,
+		"attack": 15,
+		"defense": 16,
+		"damage": {
+			"min": 11,
+			"max": 14
+		},
+		"doubleWide": true,
+		"fightValue": 952,
+		"aiValue": 1292,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 8,
+			"max": 20
+		},
+		"abilities": {
+			"h75Cit": {
+				"type": "H75_CIT_H75CT",
+				"hidden": true
+			},
+			"h75CitReptile": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitReptile",
+				"val": 5,
+				"addInfo": {
+					"kind": "reptile",
+					"turns": 3
+				},
+				"icon": "h75/abilities/h75CitReptile",
+				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+			},
+			"poisonImmunity": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "poison",
+				"hidden": true
+			},
+			"h75CitVolatile": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitVolatile",
+				"val": 0,
+				"addInfo": {
+					"kind": "volatile",
+					"min": 3,
+					"max": 4,
+					"turns": 2
+				},
+				"icon": "h75/abilities/h75CitVolatile",
+				"description": "{Venomous Breath}\n3-4×count damage for 2 rounds; spreads to adjacent allies"
+			},
+			"h75CitSupport": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitSupport",
+				"val": 10,
+				"addInfo": {
+					"kind": "support"
+				},
+				"icon": "h75/abilities/h75CitSupport",
+				"description": "{Military Support}\nAllied war machines deal +10% damage."
+			},
+			"cast_h75CitAbParalyze": {
+				"type": "SPELLCASTER",
+				"subtype": "h75CitAbParalyze",
+				"val": 0,
+				"icon": "h75/abilities/h75CitAbParalyze",
+				"description": "{Paralytic Poison}\nOnce per battle; see the cast panel"
+			},
+			"casts_h75CitAbParalyze": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h75CitAbParalyze": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h75/AncientTroglodon/battle.json",
+			"map": "h75/AncientTroglodon/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/AncientTroglodon/map/atkL.png",
+			"mapAttackFromRight": "h75/AncientTroglodon/map/atkR.png",
+			"iconLarge": "h75/AncientTroglodon/iconLarge.png",
+			"iconSmall": "h75/AncientTroglodon/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h75/citadel/AncientTroglodon_attack",
+			"wince": "h75/citadel/AncientTroglodon_wince",
+			"killed": "h75/citadel/AncientTroglodon_killed",
+			"move": "h75/citadel/AncientTroglodon_move",
+			"shoot": "h75/citadel/AncientTroglodon_attack",
+			"defend": "h75/citadel/AncientTroglodon_wince"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CHARGE_IMMUNITY",
+					"stacking": "h75CitAncientTroglodonExpChargeImmunity",
+					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"stacking": "h75CitAncientTroglodonExpAdditionalRetaliation",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"stacking": "h75CitAncientTroglodonExpMagicResistance",
+					"description": "{Magic Resistance}\nChance to resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					40
+				]
+			}
+		]
+	},
+	"h75CitKroxigor": {
+		"name": {
+			"singular": "Kroxigor",
+			"plural": "Kroxigors"
+		},
+		"description": "Kroxigors have huge mouths and muscular limbs that can tear enemies apart and throw them in all directions, yet this is not their true strength. Long years of meditation in the storms of Ylath let them absorb some of this magic and pass it on to their allies, giving them new abilities.",
+		"faction": "h75Citadel",
+		"level": 6,
+		"cost": {
+			"gold": 1050
+		},
+		"speed": 7,
+		"hitPoints": 96,
+		"attack": 14,
+		"defense": 17,
+		"damage": {
+			"min": 19,
+			"max": 26
+		},
+		"doubleWide": false,
+		"fightValue": 1738,
+		"aiValue": 2359,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 5,
+			"max": 12
+		},
+		"upgrades": [
+			"h75CitSacredKroxigor"
+		],
+		"abilities": {
+			"h75Cit": {
+				"type": "H75_CIT_H75CT",
+				"hidden": true
+			},
+			"h75CitReptile": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitReptile",
+				"val": 5,
+				"addInfo": {
+					"kind": "reptile",
+					"turns": 3
+				},
+				"icon": "h75/abilities/h75CitReptile",
+				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+			},
+			"poisonImmunity": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "poison",
+				"hidden": true
+			},
+			"cast_h75CitAbRequest": {
+				"type": "SPELLCASTER",
+				"subtype": "h75CitAbRequest",
+				"val": 0,
+				"icon": "h75/abilities/h75CitAbRequest",
+				"description": "{Wind Dragon's Boon}\nOnce per battle; see the cast panel"
+			},
+			"casts_h75CitAbRequest": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h75CitAbRequest": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"cast_h75CitAbCare": {
+				"type": "SPELLCASTER",
+				"subtype": "h75CitAbCare",
+				"val": 0,
+				"icon": "h75/abilities/h75CitAbCare",
+				"description": "{Wind Dragon's Care}\n3 times per battle; see the cast panel"
+			},
+			"casts_h75CitAbCare": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h75CitAbCare": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"h75CitCare": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitCare",
+				"val": 0,
+				"addInfo": {
+					"kind": "care",
+					"need": 10,
+					"hp": 7
+				},
+				"icon": "h75/abilities/h75CitCare",
+				"description": "{Wind Dragon's Care}\nSecret: hero Knowledge ≥10 gives +7 HP and heals all allies."
+			}
+		},
+		"graphics": {
+			"animation": "h75/Kroxigor/battle.json",
+			"map": "h75/Kroxigor/map.json",
+			"mapMask": [
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/Kroxigor/map/atkL.png",
+			"mapAttackFromRight": "h75/Kroxigor/map/atkR.png",
+			"iconLarge": "h75/Kroxigor/iconLarge.png",
+			"iconSmall": "h75/Kroxigor/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h75/citadel/Kroxigor_attack",
+			"wince": "h75/citadel/Kroxigor_wince",
+			"killed": "h75/citadel/Kroxigor_killed",
+			"move": "h75/citadel/Kroxigor_move",
+			"shoot": "h75/citadel/Kroxigor_attack",
+			"defend": "h75/citadel/Kroxigor_wince"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"stacking": "h75CitKroxigorExpMagicResistance",
+					"description": "{Magic Resistance}\nChance to resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					40
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"stacking": "h75CitKroxigorExpAdditionalRetaliation",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			}
+		]
+	},
+	"h75CitSacredKroxigor": {
+		"name": {
+			"singular": "Sacred Kroxigor",
+			"plural": "Sacred Kroxigors"
+		},
+		"description": "Sacred Kroxigors are the longest-lived and wisest of their kind, and so they naturally lead on the battlefield. Some call it luck, others a sixth sense or even racial memory, but they are always in the right place at the right time, often at the last minute, charging howling into the enemy ranks.",
+		"faction": "h75Citadel",
+		"level": 6,
+		"cost": {
+			"gold": 1330
+		},
+		"speed": 7,
+		"hitPoints": 102,
+		"attack": 15,
+		"defense": 18,
+		"damage": {
+			"min": 21,
+			"max": 27
+		},
+		"doubleWide": false,
+		"fightValue": 1912,
+		"aiValue": 2596,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 5,
+			"max": 12
+		},
+		"abilities": {
+			"h75Cit": {
+				"type": "H75_CIT_H75CT",
+				"hidden": true
+			},
+			"h75CitReptile": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitReptile",
+				"val": 5,
+				"addInfo": {
+					"kind": "reptile",
+					"turns": 3
+				},
+				"icon": "h75/abilities/h75CitReptile",
+				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+			},
+			"poisonImmunity": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "poison",
+				"hidden": true
+			},
+			"cast_h75CitAbRequest": {
+				"type": "SPELLCASTER",
+				"subtype": "h75CitAbRequest",
+				"val": 0,
+				"icon": "h75/abilities/h75CitAbRequest",
+				"description": "{Wind Dragon's Boon}\nOnce per battle; see the cast panel"
+			},
+			"casts_h75CitAbRequest": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h75CitAbRequest": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"cast_h75CitAbCare": {
+				"type": "SPELLCASTER",
+				"subtype": "h75CitAbCare",
+				"val": 0,
+				"icon": "h75/abilities/h75CitAbCare",
+				"description": "{Wind Dragon's Care}\n3 times per battle; see the cast panel"
+			},
+			"casts_h75CitAbCare": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h75CitAbCare": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"h75CitCare": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitCare",
+				"val": 0,
+				"addInfo": {
+					"kind": "care",
+					"need": 10,
+					"hp": 7
+				},
+				"icon": "h75/abilities/h75CitCare",
+				"description": "{Wind Dragon's Care}\nSecret: hero Knowledge ≥10 gives +7 HP and heals all allies."
+			},
+			"h75CitCarapace": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitCarapace",
+				"val": 75,
+				"addInfo": {
+					"kind": "carapace"
+				},
+				"icon": "h75/abilities/h75CitCarapace",
+				"description": "{Inflexible Carapace}\nAfter defending, until its next turn: damage taken and dealt -75%."
+			}
+		},
+		"graphics": {
+			"animation": "h75/SacredKroxigor/battle.json",
+			"map": "h75/SacredKroxigor/map.json",
+			"mapMask": [
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/SacredKroxigor/map/atkL.png",
+			"mapAttackFromRight": "h75/SacredKroxigor/map/atkR.png",
+			"iconLarge": "h75/SacredKroxigor/iconLarge.png",
+			"iconSmall": "h75/SacredKroxigor/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h75/citadel/SacredKroxigor_attack",
+			"wince": "h75/citadel/SacredKroxigor_wince",
+			"killed": "h75/citadel/SacredKroxigor_killed",
+			"move": "h75/citadel/SacredKroxigor_move",
+			"shoot": "h75/citadel/SacredKroxigor_attack",
+			"defend": "h75/citadel/SacredKroxigor_wince"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"stacking": "h75CitSacredKroxigorExpMagicResistance",
+					"description": "{Magic Resistance}\nChance to resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					40
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"stacking": "h75CitSacredKroxigorExpAdditionalRetaliation",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"stacking": "h75CitSacredKroxigorExpMindImmunity",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h75CitSarcosuchus": {
+		"name": {
+			"singular": "Sarcosuchus",
+			"plural": "Sarcosuchus"
+		},
+		"description": "Not quite as experienced as the Deinosuchus, but with the same insatiable desire to smash everything, these creatures are always a great danger on the battlefield. They are rarely seen in the wild, as they are widely traded for war.",
+		"faction": "h75Citadel",
+		"level": 6,
+		"cost": {
+			"gold": 1050
+		},
+		"speed": 6,
+		"hitPoints": 104,
+		"attack": 17,
+		"defense": 15,
+		"damage": {
+			"min": 20,
+			"max": 28
+		},
+		"doubleWide": true,
+		"fightValue": 2274,
+		"aiValue": 3087,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 5,
+			"max": 12
+		},
+		"upgrades": [
+			"h75CitDeinosuchus"
+		],
+		"abilities": {
+			"h75Cit": {
+				"type": "H75_CIT_H75CT",
+				"hidden": true
+			},
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"h75CitShortRange": {
+				"type": "LIMITED_SHOOTING_RANGE",
+				"val": 10,
+				"icon": "h75/abilities/h75CitShortRange",
+				"description": "{Short Range}\nCan only shoot enemies within 10 hexes."
+			},
+			"h75CitShell": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitShell",
+				"val": 10,
+				"addInfo": {
+					"kind": "shell",
+					"max": 50
+				},
+				"icon": "h75/abilities/h75CitShell",
+				"description": "{Reptilian Shell}\nDamage taken -10% per adjacent enemy stack, up to -50%."
+			},
+			"h75CitAura": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitAura",
+				"val": 5,
+				"addInfo": {
+					"kind": "aura",
+					"need": 10,
+					"hp": 10,
+					"base": 15
+				},
+				"icon": "h75/abilities/h75CitAura",
+				"description": "{Protective Aura}\nHero Defense ≥10: +10% health, bears 5% of damage to allies"
+			},
+			"h75CitGuardian": {
+				"type": "H75CIT_GUARDIAN_H75CT",
+				"hidden": true
+			},
+			"h75CitIndomitable": {
+				"type": "MIND_IMMUNITY",
+				"icon": "h75/abilities/h75CitIndomitable",
+				"description": "{Indomitable}\nImmune to mind spells; Morale never drops below 0."
+			},
+			"h75CitIndomitableMorale": {
+				"type": "MORALE",
+				"val": 0,
+				"valueType": "AT_LEAST",
+				"hidden": true,
+				"stacking": "h7Indomitable"
+			}
+		},
+		"shots": 20,
+		"graphics": {
+			"animation": "h75/Sarcosuchus/battle.json",
+			"map": "h75/Sarcosuchus/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/Sarcosuchus/map/atkL.png",
+			"mapAttackFromRight": "h75/Sarcosuchus/map/atkR.png",
+			"iconLarge": "h75/Sarcosuchus/iconLarge.png",
+			"iconSmall": "h75/Sarcosuchus/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 69,
+					"upperY": -67,
+					"middleX": 101,
+					"middleY": -45,
+					"lowerX": 58,
+					"lowerY": -20
+				},
+				"attackClimaxFrame": 7,
+				"projectile": "h75/projectiles/Sarcosuchus.json"
+			}
+		},
+		"sound": {
+			"attack": "h75/citadel/Sarcosuchus_attack",
+			"shoot": "h75/citadel/Sarcosuchus_shoot",
+			"wince": "h75/citadel/Sarcosuchus_wince",
+			"killed": "h75/citadel/Sarcosuchus_killed",
+			"move": "h75/citadel/Sarcosuchus_move",
+			"defend": "h75/citadel/Sarcosuchus_wince"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"stacking": "h75CitSarcosuchusExpNoWallPenalty",
+					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "SHOTS",
+					"stacking": "h75CitSarcosuchusExpShots",
+					"description": "{Ammunition}\nMore shots"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			}
+		]
+	},
+	"h75CitDeinosuchus": {
+		"name": {
+			"singular": "Deinosuchus",
+			"plural": "Deinosuchus"
+		},
+		"description": "The Deinosuchus, the fearsome crocodile, is another powerful reptile from the depths of the rainforest swamps. Famous for its terrible jaws, it fears no one and tosses the bodies of dying enemies across the battlefield. It is an apex predator and has no intention of giving up its place.",
+		"faction": "h75Citadel",
+		"level": 6,
+		"cost": {
+			"gold": 1330
+		},
+		"speed": 7,
+		"hitPoints": 108,
+		"attack": 18,
+		"defense": 15,
+		"damage": {
+			"min": 22,
+			"max": 29
+		},
+		"doubleWide": true,
+		"fightValue": 2429,
+		"aiValue": 3297,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 5,
+			"max": 12
+		},
+		"abilities": {
+			"h75Cit": {
+				"type": "H75_CIT_H75CT",
+				"hidden": true
+			},
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"h75CitShortRange": {
+				"type": "LIMITED_SHOOTING_RANGE",
+				"val": 10,
+				"icon": "h75/abilities/h75CitShortRange",
+				"description": "{Short Range}\nCan only shoot enemies within 10 hexes."
+			},
+			"h75CitShell": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitShell",
+				"val": 10,
+				"addInfo": {
+					"kind": "shell",
+					"max": 50
+				},
+				"icon": "h75/abilities/h75CitShell",
+				"description": "{Reptilian Shell}\nDamage taken -10% per adjacent enemy stack, up to -50%."
+			},
+			"h75CitAura": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitAura",
+				"val": 5,
+				"addInfo": {
+					"kind": "aura",
+					"need": 10,
+					"hp": 10,
+					"base": 15
+				},
+				"icon": "h75/abilities/h75CitAura",
+				"description": "{Protective Aura}\nHero Defense ≥10: +10% health, bears 5% of damage to allies"
+			},
+			"h75CitGuardian": {
+				"type": "H75CIT_GUARDIAN_H75CT",
+				"hidden": true
+			},
+			"h75CitIndomitable": {
+				"type": "MIND_IMMUNITY",
+				"icon": "h75/abilities/h75CitIndomitable",
+				"description": "{Indomitable}\nImmune to mind spells; Morale never drops below 0."
+			},
+			"h75CitIndomitableMorale": {
+				"type": "MORALE",
+				"val": 0,
+				"valueType": "AT_LEAST",
+				"hidden": true,
+				"stacking": "h7Indomitable"
+			}
+		},
+		"shots": 20,
+		"graphics": {
+			"animation": "h75/Deinosuchus/battle.json",
+			"map": "h75/Deinosuchus/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/Deinosuchus/map/atkL.png",
+			"mapAttackFromRight": "h75/Deinosuchus/map/atkR.png",
+			"iconLarge": "h75/Deinosuchus/iconLarge.png",
+			"iconSmall": "h75/Deinosuchus/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 70,
+					"upperY": -69,
+					"middleX": 103,
+					"middleY": -46,
+					"lowerX": 59,
+					"lowerY": -20
+				},
+				"attackClimaxFrame": 7,
+				"projectile": "h75/projectiles/Deinosuchus.json"
+			}
+		},
+		"sound": {
+			"attack": "h75/citadel/Deinosuchus_attack",
+			"shoot": "h75/citadel/Deinosuchus_shoot",
+			"wince": "h75/citadel/Deinosuchus_wince",
+			"killed": "h75/citadel/Deinosuchus_killed",
+			"move": "h75/citadel/Deinosuchus_move",
+			"defend": "h75/citadel/Deinosuchus_wince"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"stacking": "h75CitDeinosuchusExpNoWallPenalty",
+					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "SHOTS",
+					"stacking": "h75CitDeinosuchusExpShots",
+					"description": "{Ammunition}\nMore shots"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_MELEE_PENALTY",
+					"stacking": "h75CitDeinosuchusExpNoMeleePenalty",
+					"description": "{Melee Training}\nNo damage loss in melee"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h75CitTyrant": {
+		"name": {
+			"singular": "Tyrant Lizard",
+			"plural": "Tyrant Lizards"
+		},
+		"description": "Tyrant Lizards are the largest predatory reptiles, terrorizing the jungles since the beginning of the world. Many consider them the ultimate jungle hunters: powerfully built, extremely aggressive beasts with long, muscular hind legs and a heavy tail that balances their oversized skulls.",
+		"faction": "h75Citadel",
+		"level": 7,
+		"cost": {
+			"gold": 2350,
+			"crystal": 1
+		},
+		"speed": 10,
+		"hitPoints": 172,
+		"attack": 14,
+		"defense": 14,
+		"damage": {
+			"min": 33,
+			"max": 36
+		},
+		"doubleWide": true,
+		"fightValue": 2831,
+		"aiValue": 3342,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 3,
+			"max": 8
+		},
+		"upgrades": [
+			"h75CitPlatedTyrant"
+		],
+		"abilities": {
+			"h75Cit": {
+				"type": "H75_CIT_H75CT",
+				"hidden": true
+			},
+			"h75CitReptile": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitReptile",
+				"val": 5,
+				"addInfo": {
+					"kind": "reptile",
+					"turns": 3
+				},
+				"icon": "h75/abilities/h75CitReptile",
+				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+			},
+			"poisonImmunity": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "poison",
+				"hidden": true
+			},
+			"flying": {
+				"type": "FLYING",
+				"hidden": true,
+				"limiters": [
+					"noneOf",
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "H75CIT_WALLED_H75CT"
+					}
+				]
+			},
+			"h75CitTrample": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitTrample",
+				"val": 0,
+				"addInfo": {
+					"kind": "trample",
+					"min": 15,
+					"max": 15
+				},
+				"icon": "h75/abilities/h75CitTrample",
+				"description": "{Trampling}\nRuns over units: 15×count Air damage; not in sieges"
+			}
+		},
+		"graphics": {
+			"animation": "h75/Tyrant/battle.json",
+			"map": "h75/Tyrant/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/Tyrant/map/atkL.png",
+			"mapAttackFromRight": "h75/Tyrant/map/atkR.png",
+			"iconLarge": "h75/Tyrant/iconLarge.png",
+			"iconSmall": "h75/Tyrant/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h75/citadel/Tyrant_attack",
+			"wince": "h75/citadel/Tyrant_wince",
+			"killed": "h75/citadel/Tyrant_killed",
+			"move": "h75/citadel/Tyrant_move",
+			"shoot": "h75/citadel/Tyrant_attack",
+			"defend": "h75/citadel/Tyrant_wince"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"stacking": "h75CitTyrantExpAdditionalRetaliation",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "CHARGE_IMMUNITY",
+					"stacking": "h75CitTyrantExpChargeImmunity",
+					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "GENERAL_DAMAGE_REDUCTION",
+					"subtype": "damageTypeAll",
+					"stacking": "h75CitTyrantExpGeneralDamageReduction",
+					"description": "{Thick Hide}\nTakes less physical damage"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					2,
+					4,
+					6,
+					8,
+					10,
+					10
+				]
+			}
+		]
+	},
+	"h75CitPlatedTyrant": {
+		"name": {
+			"singular": "Plated Tyrant",
+			"plural": "Plated Tyrants"
+		},
+		"description": "When a Tyrant Lizard senses prey or even the slightest movement, it lunges forward with massive strides, astonishingly fast for such a large animal. Plated Tyrants have gaping mouths full of dagger-like teeth and a roar that strikes fear into any opponent. Warlords cover their already thick skin with heavy armor, making them the ultimate weapon.",
+		"faction": "h75Citadel",
+		"level": 7,
+		"cost": {
+			"gold": 3020,
+			"crystal": 2,
+			"wood": 4
+		},
+		"speed": 15,
+		"hitPoints": 180,
+		"attack": 14,
+		"defense": 18,
+		"damage": {
+			"min": 34,
+			"max": 37
+		},
+		"doubleWide": true,
+		"fightValue": 3122,
+		"aiValue": 3685,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 3,
+			"max": 8
+		},
+		"abilities": {
+			"h75Cit": {
+				"type": "H75_CIT_H75CT",
+				"hidden": true
+			},
+			"h75CitReptile": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitReptile",
+				"val": 5,
+				"addInfo": {
+					"kind": "reptile",
+					"turns": 3
+				},
+				"icon": "h75/abilities/h75CitReptile",
+				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+			},
+			"poisonImmunity": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "poison",
+				"hidden": true
+			},
+			"flying": {
+				"type": "FLYING",
+				"hidden": true,
+				"limiters": [
+					"noneOf",
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "H75CIT_WALLED_H75CT"
+					}
+				]
+			},
+			"h75CitTrample": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitTrample",
+				"val": 0,
+				"addInfo": {
+					"kind": "trample",
+					"min": 15,
+					"max": 15
+				},
+				"icon": "h75/abilities/h75CitTrample",
+				"description": "{Trampling}\nRuns over units: 15×count Air damage; not in sieges"
+			},
+			"piercingClaws": {
+				"type": "ENEMY_DEFENCE_REDUCTION",
+				"val": 50,
+				"icon": "h75/abilities/h75CitClaws",
+				"description": "{Piercing Claws}\nAttacks ignore half of the target's Defense."
+			}
+		},
+		"graphics": {
+			"animation": "h75/PlatedTyrant/battle.json",
+			"map": "h75/PlatedTyrant/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/PlatedTyrant/map/atkL.png",
+			"mapAttackFromRight": "h75/PlatedTyrant/map/atkR.png",
+			"iconLarge": "h75/PlatedTyrant/iconLarge.png",
+			"iconSmall": "h75/PlatedTyrant/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h75/citadel/PlatedTyrant_attack",
+			"wince": "h75/citadel/PlatedTyrant_wince",
+			"killed": "h75/citadel/PlatedTyrant_killed",
+			"move": "h75/citadel/PlatedTyrant_move",
+			"shoot": "h75/citadel/PlatedTyrant_attack",
+			"defend": "h75/citadel/PlatedTyrant_wince"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"stacking": "h75CitPlatedTyrantExpAdditionalRetaliation",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "CHARGE_IMMUNITY",
+					"stacking": "h75CitPlatedTyrantExpChargeImmunity",
+					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"stacking": "h75CitPlatedTyrantExpMagicResistance",
+					"description": "{Magic Resistance}\nChance to resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					40
+				]
+			},
+			{
+				"bonus": {
+					"type": "GENERAL_DAMAGE_REDUCTION",
+					"subtype": "damageTypeAll",
+					"stacking": "h75CitPlatedTyrantExpGeneralDamageReduction",
+					"description": "{Thick Hide}\nTakes less physical damage"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					2,
+					4,
+					6,
+					8,
+					10,
+					10
+				]
+			}
+		]
+	},
+	"h75CitTerradon": {
+		"name": {
+			"singular": "Terradon",
+			"plural": "Terradons"
+		},
+		"description": "Terradons circle the battlefield on huge wings like sinister reptilian carrion birds. No enemy is safe from their gaze, and even less from their deadly talons. They are also excellent scouts: they see everything and pass it on to the warriors marching below.",
+		"faction": "h75Citadel",
+		"level": 7,
+		"cost": {
+			"gold": 2350,
+			"gems": 1
+		},
+		"speed": 11,
+		"hitPoints": 172,
+		"attack": 18,
+		"defense": 13,
+		"damage": {
+			"min": 28,
+			"max": 33
+		},
+		"doubleWide": true,
+		"fightValue": 2770,
+		"aiValue": 3270,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 3,
+			"max": 8
+		},
+		"upgrades": [
+			"h75CitEnragedTerradon"
+		],
+		"abilities": {
+			"h75Cit": {
+				"type": "H75_CIT_H75CT",
+				"hidden": true
+			},
+			"h75CitReptile": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitReptile",
+				"val": 5,
+				"addInfo": {
+					"kind": "reptile",
+					"turns": 3
+				},
+				"icon": "h75/abilities/h75CitReptile",
+				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+			},
+			"poisonImmunity": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "poison",
+				"hidden": true
+			},
+			"flying": {
+				"type": "FLYING"
+			},
+			"h75CitDisperse": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitDisperse",
+				"val": 30,
+				"addInfo": {
+					"kind": "disperse",
+					"min": 15,
+					"max": 18
+				},
+				"icon": "h75/abilities/h75CitDisperse",
+				"description": "{Dispersed Poison}\nAfter its turn: 15-18×count to adjacent enemies, living -30% Att/Def"
+			}
+		},
+		"graphics": {
+			"animation": "h75/Terradon/battle.json",
+			"map": "h75/Terradon/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/Terradon/map/atkL.png",
+			"mapAttackFromRight": "h75/Terradon/map/atkR.png",
+			"iconLarge": "h75/Terradon/iconLarge.png",
+			"iconSmall": "h75/Terradon/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h75/citadel/Terradon_attack",
+			"wince": "h75/citadel/Terradon_wince",
+			"killed": "h75/citadel/Terradon_killed",
+			"move": "h75/citadel/Terradon_move",
+			"startMoving": "h75/citadel/Terradon_startMoving",
+			"endMoving": "h75/citadel/Terradon_endMoving",
+			"shoot": "h75/citadel/Terradon_attack",
+			"defend": "h75/citadel/Terradon_wince"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"stacking": "h75CitTerradonExpAdditionalRetaliation",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"stacking": "h75CitTerradonExpMagicResistance",
+					"description": "{Magic Resistance}\nChance to resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					40
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"stacking": "h75CitTerradonExpMindImmunity",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h75CitEnragedTerradon": {
+		"name": {
+			"singular": "Enraged Terradon",
+			"plural": "Enraged Terradons"
+		},
+		"description": "Even more disturbing is the arrival of Enraged Terradons. You need not see them to feel suddenly uneasy, and by the time the sky darkens overhead it is usually too late. Some of them are so nimble that they leave shimmering trails of pure celestial energy behind them.",
+		"faction": "h75Citadel",
+		"level": 7,
+		"cost": {
+			"gold": 3135,
+			"gems": 2
+		},
+		"speed": 15,
+		"hitPoints": 185,
+		"attack": 19,
+		"defense": 13,
+		"damage": {
+			"min": 32,
+			"max": 40
+		},
+		"doubleWide": true,
+		"fightValue": 3184,
+		"aiValue": 4322,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 3,
+			"max": 8
+		},
+		"abilities": {
+			"h75Cit": {
+				"type": "H75_CIT_H75CT",
+				"hidden": true
+			},
+			"h75CitReptile": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitReptile",
+				"val": 5,
+				"addInfo": {
+					"kind": "reptile",
+					"turns": 3
+				},
+				"icon": "h75/abilities/h75CitReptile",
+				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+			},
+			"poisonImmunity": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "poison",
+				"hidden": true
+			},
+			"flying": {
+				"type": "FLYING"
+			},
+			"h75CitDisperse": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitDisperse",
+				"val": 30,
+				"addInfo": {
+					"kind": "disperse",
+					"min": 15,
+					"max": 18
+				},
+				"icon": "h75/abilities/h75CitDisperse",
+				"description": "{Dispersed Poison}\nAfter its turn: 15-18×count to adjacent enemies, living -30% Att/Def"
+			},
+			"cast_h75CitAbTornado": {
+				"type": "SPELLCASTER",
+				"subtype": "h75CitAbTornado",
+				"val": 0,
+				"icon": "h75/abilities/h75CitAbTornado",
+				"description": "{Tornado}\nOnce per battle; see the cast panel"
+			},
+			"casts_h75CitAbTornado": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h75CitAbTornado": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h75/EnragedTerradon/battle.json",
+			"map": "h75/EnragedTerradon/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/EnragedTerradon/map/atkL.png",
+			"mapAttackFromRight": "h75/EnragedTerradon/map/atkR.png",
+			"iconLarge": "h75/EnragedTerradon/iconLarge.png",
+			"iconSmall": "h75/EnragedTerradon/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h75/citadel/EnragedTerradon_attack",
+			"wince": "h75/citadel/EnragedTerradon_wince",
+			"killed": "h75/citadel/EnragedTerradon_killed",
+			"move": "h75/citadel/EnragedTerradon_move",
+			"startMoving": "h75/citadel/EnragedTerradon_startMoving",
+			"endMoving": "h75/citadel/EnragedTerradon_endMoving",
+			"shoot": "h75/citadel/EnragedTerradon_attack",
+			"defend": "h75/citadel/EnragedTerradon_wince"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"stacking": "h75CitEnragedTerradonExpAdditionalRetaliation",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"stacking": "h75CitEnragedTerradonExpMagicResistance",
+					"description": "{Magic Resistance}\nChance to resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					40
+				]
+			},
+			{
+				"bonus": {
+					"type": "BLOCKS_RETALIATION",
+					"stacking": "h75CitEnragedTerradonExpBlocksRetaliation",
+					"description": "{No Retaliation}\nEnemies cannot retaliate"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"stacking": "h75CitEnragedTerradonExpMindImmunity",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h75CitSaurianCentaur": {
+		"name": {
+			"singular": "Saurian Centaur",
+			"plural": "Saurian Centaurs"
+		},
+		"description": "Saurian Centaurs are not only extremely fast and strong fighters but also powerful natural mages who tap the winds of magic by instinct rather than through spells or rituals. They will never be wizards as versatile as elves or even humans, but their innate control over the winds of life is unmatched.",
+		"faction": "h75Citadel",
+		"level": 6,
+		"cost": {
+			"gold": 1200,
+			"wood": 2
+		},
+		"speed": 8,
+		"hitPoints": 115,
+		"attack": 27,
+		"defense": 25,
+		"damage": {
+			"min": 20,
+			"max": 24
+		},
+		"doubleWide": true,
+		"fightValue": 2484,
+		"aiValue": 2932,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 5,
+			"max": 12
+		},
+		"abilities": {
+			"h75Cit": {
+				"type": "H75_CIT_H75CT",
+				"hidden": true
+			},
+			"h75CitReptile": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitReptile",
+				"val": 5,
+				"addInfo": {
+					"kind": "reptile",
+					"turns": 3
+				},
+				"icon": "h75/abilities/h75CitReptile",
+				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+			},
+			"poisonImmunity": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "poison",
+				"hidden": true
+			},
+			"h75CitReflex": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitReflex",
+				"val": 0,
+				"addInfo": {
+					"kind": "reflex",
+					"chance": 30
+				},
+				"icon": "h75/abilities/h75CitReflex",
+				"description": "{Feline Reflex}\n30% each round: immune to the first damage taken that round."
+			},
+			"h75CitProtect": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitProtect",
+				"val": 36,
+				"addInfo": {
+					"kind": "protect"
+				},
+				"icon": "h75/abilities/h75CitProtect",
+				"description": "{Protecting the Reptile}\nEnd of round 1: all allies heal 36×count"
+			}
+		},
+		"graphics": {
+			"animation": "h75/SaurianCentaur/battle.json",
+			"map": "h75/SaurianCentaur/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/SaurianCentaur/map/atkL.png",
+			"mapAttackFromRight": "h75/SaurianCentaur/map/atkR.png",
+			"iconLarge": "h75/SaurianCentaur/iconLarge.png",
+			"iconSmall": "h75/SaurianCentaur/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h75/citadel/SaurianCentaur_attack",
+			"wince": "h75/citadel/SaurianCentaur_wince",
+			"killed": "h75/citadel/SaurianCentaur_killed",
+			"move": "h75/citadel/SaurianCentaur_move",
+			"shoot": "h75/citadel/SaurianCentaur_attack",
+			"defend": "h75/citadel/SaurianCentaur_wince"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"stacking": "h75CitSaurianCentaurExpAdditionalRetaliation",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"stacking": "h75CitSaurianCentaurExpMagicResistance",
+					"description": "{Magic Resistance}\nChance to resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					40
+				]
+			}
+		],
+		"special": true,
+		"excludeFromRandomization": true
+	},
+	"h75CitReptilianHydra": {
+		"name": {
+			"singular": "Reptilian Hydra",
+			"plural": "Reptilian Hydras"
+		},
+		"description": "Reptilian Hydras are voracious monsters that always seem hungry for more, no matter how much they devour. Their poisonous aura quickly turns most natural environments into barren wasteland. Their many heads deliver vicious bites as they advance, crushing enemies under their weight while draining their life energy.",
+		"faction": "h75Citadel",
+		"level": 8,
+		"cost": {
+			"gold": 3555,
+			"mercury": 5
+		},
+		"speed": 12,
+		"hitPoints": 270,
+		"attack": 15,
+		"defense": 25,
+		"damage": {
+			"min": 45,
+			"max": 50
+		},
+		"doubleWide": true,
+		"fightValue": 5001,
+		"aiValue": 5903,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 3,
+			"max": 8
+		},
+		"abilities": {
+			"h75Cit": {
+				"type": "H75_CIT_H75CT",
+				"hidden": true
+			},
+			"h75CitReptile": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitReptile",
+				"val": 5,
+				"addInfo": {
+					"kind": "reptile",
+					"turns": 3
+				},
+				"icon": "h75/abilities/h75CitReptile",
+				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+			},
+			"poisonImmunity": {
+				"type": "SPELL_IMMUNITY",
+				"subtype": "poison",
+				"hidden": true
+			},
+			"h75CitRevital": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75CitRevital",
+				"val": 0,
+				"addInfo": {
+					"kind": "revital",
+					"min": 14,
+					"max": 18,
+					"turns": 2
+				},
+				"icon": "h75/abilities/h75CitRevital",
+				"description": "{Revitalizing Poison}\nLiving targets hit heal it 14-18×count per round, 2 rounds"
+			},
+			"h75CitRevitalSrc": {
+				"type": "H75CIT_REVITAL_SRC_H75CT",
+				"hidden": true
+			},
+			"cast_h75CitAbVibrate": {
+				"type": "SPELLCASTER",
+				"subtype": "h75CitAbVibrate",
+				"val": 0,
+				"icon": "h75/abilities/h75CitAbVibrate",
+				"description": "{Poisonous Vibration}\nOnce per battle; see the cast panel"
+			},
+			"casts_h75CitAbVibrate": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h75CitAbVibrate": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			},
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "boneDragon",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h75/ReptilianHydra/battle.json",
+			"map": "h75/ReptilianHydra/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/ReptilianHydra/map/atkL.png",
+			"mapAttackFromRight": "h75/ReptilianHydra/map/atkR.png",
+			"iconLarge": "h75/ReptilianHydra/iconLarge.png",
+			"iconSmall": "h75/ReptilianHydra/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h75/citadel/ReptilianHydra_attack",
+			"wince": "h75/citadel/ReptilianHydra_wince",
+			"defend": "h75/citadel/ReptilianHydra_defend",
+			"killed": "h75/citadel/ReptilianHydra_killed",
+			"move": "h75/citadel/ReptilianHydra_move",
+			"shoot": "h75/citadel/ReptilianHydra_attack"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					45
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"stacking": "h75CitReptilianHydraExpAdditionalRetaliation",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "CHARGE_IMMUNITY",
+					"stacking": "h75CitReptilianHydraExpChargeImmunity",
+					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"stacking": "h75CitReptilianHydraExpMagicResistance",
+					"description": "{Magic Resistance}\nChance to resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					40
+				]
+			},
+			{
+				"bonus": {
+					"type": "GENERAL_DAMAGE_REDUCTION",
+					"subtype": "damageTypeAll",
+					"stacking": "h75CitReptilianHydraExpGeneralDamageReduction",
+					"description": "{Thick Hide}\nTakes less physical damage"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					2,
+					4,
+					6,
+					8,
+					10,
+					10
+				]
+			}
+		],
+		"special": true,
+		"excludeFromRandomization": true
+	}
+}

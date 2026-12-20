@@ -1,0 +1,69 @@
+{
+	"basepath": "h75/citadel/town/frames/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "citWarAxe_00.png"
+		},
+		{
+			"frame": 1,
+			"file": "citWarAxe_01.png"
+		},
+		{
+			"frame": 2,
+			"file": "citWarAxe_02.png"
+		},
+		{
+			"frame": 3,
+			"file": "citWarAxe_03.png"
+		},
+		{
+			"frame": 4,
+			"file": "citWarAxe_04.png"
+		},
+		{
+			"frame": 5,
+			"file": "citWarAxe_05.png"
+		},
+		{
+			"frame": 6,
+			"file": "citWarAxe_06.png"
+		},
+		{
+			"frame": 7,
+			"file": "citWarAxe_07.png"
+		},
+		{
+			"frame": 8,
+			"file": "citWarAxe_08.png"
+		},
+		{
+			"frame": 9,
+			"file": "citWarAxe_09.png"
+		},
+		{
+			"frame": 10,
+			"file": "citWarAxe_10.png"
+		},
+		{
+			"frame": 11,
+			"file": "citWarAxe_11.png"
+		},
+		{
+			"frame": 12,
+			"file": "citWarAxe_12.png"
+		},
+		{
+			"frame": 13,
+			"file": "citWarAxe_13.png"
+		},
+		{
+			"frame": 14,
+			"file": "citWarAxe_14.png"
+		},
+		{
+			"frame": 15,
+			"file": "citWarAxe_15.png"
+		}
+	]
+}

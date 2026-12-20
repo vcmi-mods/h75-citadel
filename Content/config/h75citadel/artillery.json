@@ -1,0 +1,230 @@
+{
+	"core:artillery": {
+		"base": {
+			"effects": {
+				"h75CitShamanChance": {
+					"type": "BONUS_DAMAGE_CHANCE",
+					"subtype": "h75CitShaman",
+					"valueType": "BASE_NUMBER"
+				},
+				"h75CitShamanPower": {
+					"type": "BONUS_DAMAGE_PERCENTAGE",
+					"subtype": "h75CitShaman",
+					"valueType": "BASE_NUMBER"
+				},
+				"h75CitShamanAttacks": {
+					"type": "ADDITIONAL_ATTACK",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h75CitShaman",
+							"includeUpgrades": true
+						}
+					],
+					"valueType": "BASE_NUMBER"
+				},
+				"h75CitShamanManual": {
+					"type": "MANUAL_CONTROL",
+					"subtype": "h75CitShaman",
+					"val": 100
+				},
+				"h75CitShamanDamageCap": {
+					"type": "DAMAGE_RECEIVED_CAP",
+					"valueType": "AT_MOST",
+					"val": 40,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h75CitShaman",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"comboArcheryh75CitShaman": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageBoth",
+					"val": 5,
+					"valueType": "ADDITIVE_VALUE",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "PERCENTAGE_DAMAGE_BOOST",
+							"bonusSubtype": "damageTypeRanged",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "archery"
+						},
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h75CitShaman",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"comboBallisticsh75CitShaman": {
+					"type": "ADDITIONAL_ATTACK",
+					"val": 1,
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "CATAPULT_EXTRA_SHOTS",
+							"bonusSubtype": "catapultShot",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "ballistics"
+						},
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h75CitShaman",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"h75CitGargantuanChance": {
+					"type": "BONUS_DAMAGE_CHANCE",
+					"subtype": "h75CitGargantuan",
+					"valueType": "BASE_NUMBER"
+				},
+				"h75CitGargantuanPower": {
+					"type": "BONUS_DAMAGE_PERCENTAGE",
+					"subtype": "h75CitGargantuan",
+					"valueType": "BASE_NUMBER"
+				},
+				"h75CitGargantuanAttacks": {
+					"type": "ADDITIONAL_ATTACK",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h75CitGargantuan",
+							"includeUpgrades": true
+						}
+					],
+					"valueType": "BASE_NUMBER"
+				},
+				"h75CitGargantuanManual": {
+					"type": "MANUAL_CONTROL",
+					"subtype": "h75CitGargantuan",
+					"val": 100
+				},
+				"h75CitGargantuanDamageCap": {
+					"type": "DAMAGE_RECEIVED_CAP",
+					"valueType": "AT_MOST",
+					"val": 40,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h75CitGargantuan",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"comboArcheryh75CitGargantuan": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageBoth",
+					"val": 5,
+					"valueType": "ADDITIVE_VALUE",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "PERCENTAGE_DAMAGE_BOOST",
+							"bonusSubtype": "damageTypeRanged",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "archery"
+						},
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h75CitGargantuan",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"comboBallisticsh75CitGargantuan": {
+					"type": "ADDITIONAL_ATTACK",
+					"val": 1,
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "CATAPULT_EXTRA_SHOTS",
+							"bonusSubtype": "catapultShot",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "ballistics"
+						},
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h75CitGargantuan",
+							"includeUpgrades": true
+						}
+					]
+				}
+			}
+		},
+		"basic": {
+			"effects": {
+				"h75CitShamanChance": {
+					"val": 50
+				},
+				"h75CitShamanPower": {
+					"val": 100
+				},
+				"h75CitShamanAttacks": {
+					"val": 0
+				},
+				"h75CitGargantuanChance": {
+					"val": 50
+				},
+				"h75CitGargantuanPower": {
+					"val": 100
+				},
+				"h75CitGargantuanAttacks": {
+					"val": 0
+				}
+			}
+		},
+		"advanced": {
+			"effects": {
+				"h75CitShamanChance": {
+					"val": 75
+				},
+				"h75CitShamanPower": {
+					"val": 100
+				},
+				"h75CitShamanAttacks": {
+					"val": 1
+				},
+				"h75CitGargantuanChance": {
+					"val": 75
+				},
+				"h75CitGargantuanPower": {
+					"val": 100
+				},
+				"h75CitGargantuanAttacks": {
+					"val": 1
+				}
+			}
+		},
+		"expert": {
+			"effects": {
+				"h75CitShamanChance": {
+					"val": 100
+				},
+				"h75CitShamanPower": {
+					"val": 150
+				},
+				"h75CitShamanAttacks": {
+					"val": 1
+				},
+				"h75CitGargantuanChance": {
+					"val": 100
+				},
+				"h75CitGargantuanPower": {
+					"val": 150
+				},
+				"h75CitGargantuanAttacks": {
+					"val": 1
+				}
+			}
+		}
+	}
+}

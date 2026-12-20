@@ -1,0 +1,69 @@
+{
+	"basepath": "h75/citadel/town/frames/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "citSurgingWater_00.png"
+		},
+		{
+			"frame": 1,
+			"file": "citSurgingWater_01.png"
+		},
+		{
+			"frame": 2,
+			"file": "citSurgingWater_02.png"
+		},
+		{
+			"frame": 3,
+			"file": "citSurgingWater_03.png"
+		},
+		{
+			"frame": 4,
+			"file": "citSurgingWater_04.png"
+		},
+		{
+			"frame": 5,
+			"file": "citSurgingWater_05.png"
+		},
+		{
+			"frame": 6,
+			"file": "citSurgingWater_06.png"
+		},
+		{
+			"frame": 7,
+			"file": "citSurgingWater_07.png"
+		},
+		{
+			"frame": 8,
+			"file": "citSurgingWater_08.png"
+		},
+		{
+			"frame": 9,
+			"file": "citSurgingWater_09.png"
+		},
+		{
+			"frame": 10,
+			"file": "citSurgingWater_10.png"
+		},
+		{
+			"frame": 11,
+			"file": "citSurgingWater_11.png"
+		},
+		{
+			"frame": 12,
+			"file": "citSurgingWater_12.png"
+		},
+		{
+			"frame": 13,
+			"file": "citSurgingWater_13.png"
+		},
+		{
+			"frame": 14,
+			"file": "citSurgingWater_14.png"
+		},
+		{
+			"frame": 15,
+			"file": "citSurgingWater_15.png"
+		}
+	]
+}

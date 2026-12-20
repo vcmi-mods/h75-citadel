@@ -1,0 +1,1264 @@
+{
+	"h75CitTick": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitTick",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitShake": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitElite",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"radius": {
+					"type": "number"
+				},
+				"kind": {
+					"type": "string"
+				},
+				"chance": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				},
+				"need": {
+					"type": "number"
+				},
+				"hp": {
+					"type": "number"
+				},
+				"base": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitSupport": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitElite",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"radius": {
+					"type": "number"
+				},
+				"kind": {
+					"type": "string"
+				},
+				"chance": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				},
+				"need": {
+					"type": "number"
+				},
+				"hp": {
+					"type": "number"
+				},
+				"base": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitCarapace": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitElite",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"radius": {
+					"type": "number"
+				},
+				"kind": {
+					"type": "string"
+				},
+				"chance": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				},
+				"need": {
+					"type": "number"
+				},
+				"hp": {
+					"type": "number"
+				},
+				"base": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitShell": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitElite",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"radius": {
+					"type": "number"
+				},
+				"kind": {
+					"type": "string"
+				},
+				"chance": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				},
+				"need": {
+					"type": "number"
+				},
+				"hp": {
+					"type": "number"
+				},
+				"base": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitAura": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitElite",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"radius": {
+					"type": "number"
+				},
+				"kind": {
+					"type": "string"
+				},
+				"chance": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				},
+				"need": {
+					"type": "number"
+				},
+				"hp": {
+					"type": "number"
+				},
+				"base": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitWard": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitElite",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"radius": {
+					"type": "number"
+				},
+				"kind": {
+					"type": "string"
+				},
+				"chance": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				},
+				"need": {
+					"type": "number"
+				},
+				"hp": {
+					"type": "number"
+				},
+				"base": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitTrample": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitElite",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"radius": {
+					"type": "number"
+				},
+				"kind": {
+					"type": "string"
+				},
+				"chance": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				},
+				"need": {
+					"type": "number"
+				},
+				"hp": {
+					"type": "number"
+				},
+				"base": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitDisperse": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitElite",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"radius": {
+					"type": "number"
+				},
+				"kind": {
+					"type": "string"
+				},
+				"chance": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				},
+				"need": {
+					"type": "number"
+				},
+				"hp": {
+					"type": "number"
+				},
+				"base": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitReflex": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitElite",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"radius": {
+					"type": "number"
+				},
+				"kind": {
+					"type": "string"
+				},
+				"chance": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				},
+				"need": {
+					"type": "number"
+				},
+				"hp": {
+					"type": "number"
+				},
+				"base": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitProtect": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitElite",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"radius": {
+					"type": "number"
+				},
+				"kind": {
+					"type": "string"
+				},
+				"chance": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				},
+				"need": {
+					"type": "number"
+				},
+				"hp": {
+					"type": "number"
+				},
+				"base": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitRequest": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitElite",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"radius": {
+					"type": "number"
+				},
+				"kind": {
+					"type": "string"
+				},
+				"chance": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				},
+				"need": {
+					"type": "number"
+				},
+				"hp": {
+					"type": "number"
+				},
+				"base": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitReptile": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitElite",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"radius": {
+					"type": "number"
+				},
+				"kind": {
+					"type": "string"
+				},
+				"chance": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				},
+				"need": {
+					"type": "number"
+				},
+				"hp": {
+					"type": "number"
+				},
+				"base": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitCare": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitElite",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"radius": {
+					"type": "number"
+				},
+				"kind": {
+					"type": "string"
+				},
+				"chance": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				},
+				"need": {
+					"type": "number"
+				},
+				"hp": {
+					"type": "number"
+				},
+				"base": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitMiasma": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitElite",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"radius": {
+					"type": "number"
+				},
+				"kind": {
+					"type": "string"
+				},
+				"chance": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				},
+				"need": {
+					"type": "number"
+				},
+				"hp": {
+					"type": "number"
+				},
+				"base": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitWrath": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitElite",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"radius": {
+					"type": "number"
+				},
+				"kind": {
+					"type": "string"
+				},
+				"chance": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				},
+				"need": {
+					"type": "number"
+				},
+				"hp": {
+					"type": "number"
+				},
+				"base": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitStatic": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitPoison",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"first": {
+					"type": "boolean"
+				},
+				"onHit": {
+					"type": "boolean"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitWeaken": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitPoison",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"first": {
+					"type": "boolean"
+				},
+				"onHit": {
+					"type": "boolean"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitBrittle": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitPoison",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"first": {
+					"type": "boolean"
+				},
+				"onHit": {
+					"type": "boolean"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitFear": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitPoison",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"first": {
+					"type": "boolean"
+				},
+				"onHit": {
+					"type": "boolean"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitVolatile": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitPoison",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"first": {
+					"type": "boolean"
+				},
+				"onHit": {
+					"type": "boolean"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitRevital": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitPoison",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"first": {
+					"type": "boolean"
+				},
+				"onHit": {
+					"type": "boolean"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitTotem": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitTown",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitJungle": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitTown",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitGlade": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitTown",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitMolt": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitHero",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"vigor": {
+					"type": "number"
+				},
+				"luck": {
+					"type": "number"
+				},
+				"ouro": {
+					"type": "number"
+				},
+				"skin": {
+					"type": "number"
+				},
+				"shooter": {
+					"type": "number"
+				},
+				"all": {
+					"type": "number"
+				},
+				"need": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitMoltBase": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitHero",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"vigor": {
+					"type": "number"
+				},
+				"luck": {
+					"type": "number"
+				},
+				"ouro": {
+					"type": "number"
+				},
+				"skin": {
+					"type": "number"
+				},
+				"shooter": {
+					"type": "number"
+				},
+				"all": {
+					"type": "number"
+				},
+				"need": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitVenom": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitHero",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"vigor": {
+					"type": "number"
+				},
+				"luck": {
+					"type": "number"
+				},
+				"ouro": {
+					"type": "number"
+				},
+				"skin": {
+					"type": "number"
+				},
+				"shooter": {
+					"type": "number"
+				},
+				"all": {
+					"type": "number"
+				},
+				"need": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitGlory": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitHero",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"vigor": {
+					"type": "number"
+				},
+				"luck": {
+					"type": "number"
+				},
+				"ouro": {
+					"type": "number"
+				},
+				"skin": {
+					"type": "number"
+				},
+				"shooter": {
+					"type": "number"
+				},
+				"all": {
+					"type": "number"
+				},
+				"need": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitBrazier": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitHero",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"vigor": {
+					"type": "number"
+				},
+				"luck": {
+					"type": "number"
+				},
+				"ouro": {
+					"type": "number"
+				},
+				"skin": {
+					"type": "number"
+				},
+				"shooter": {
+					"type": "number"
+				},
+				"all": {
+					"type": "number"
+				},
+				"need": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitSurvivor": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitHero",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"vigor": {
+					"type": "number"
+				},
+				"luck": {
+					"type": "number"
+				},
+				"ouro": {
+					"type": "number"
+				},
+				"skin": {
+					"type": "number"
+				},
+				"shooter": {
+					"type": "number"
+				},
+				"all": {
+					"type": "number"
+				},
+				"need": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitFanatic": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitHero",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"vigor": {
+					"type": "number"
+				},
+				"luck": {
+					"type": "number"
+				},
+				"ouro": {
+					"type": "number"
+				},
+				"skin": {
+					"type": "number"
+				},
+				"shooter": {
+					"type": "number"
+				},
+				"all": {
+					"type": "number"
+				},
+				"need": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitRenew": {
+		"implements": "battleEvent",
+		"script": "combat/h75CitShaman",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75CitNova": {
+		"implements": "spellEffect",
+		"script": "spells/h75CitNova",
+		"patches": [],
+		"schema": {
+			"properties": {
+				"type": {},
+				"indirect": {},
+				"optional": {},
+				"kind": {
+					"type": "string"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"radius": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		}
+	},
+	"h75CitAid": {
+		"implements": "spellEffect",
+		"script": "spells/h75CitAid",
+		"patches": [],
+		"schema": {
+			"properties": {
+				"type": {},
+				"indirect": {},
+				"optional": {},
+				"kind": {
+					"type": "string"
+				},
+				"val": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		}
+	},
+	"h75CitBurst": {
+		"implements": "spellEffect",
+		"script": "spells/h75CitBurst",
+		"patches": [],
+		"schema": {
+			"properties": {
+				"type": {},
+				"indirect": {},
+				"optional": {},
+				"base": {
+					"type": "number"
+				},
+				"perPower": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		}
+	},
+	"h75CitRebirth": {
+		"implements": "spellEffect",
+		"script": "spells/h75CitRebirth",
+		"patches": [],
+		"schema": {
+			"properties": {
+				"type": {},
+				"indirect": {},
+				"optional": {},
+				"base": {
+					"type": "number"
+				},
+				"perPower": {
+					"type": "number"
+				},
+				"shield": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		}
+	},
+	"h75CitSummonFx": {
+		"implements": "spellEffect",
+		"script": "spells/h75CitSummonFx",
+		"patches": [],
+		"schema": {
+			"properties": {
+				"type": {},
+				"indirect": {},
+				"optional": {}
+			},
+			"additionalProperties": false
+		}
+	},
+	"core:damageCalculator": {
+		"patches": {
+			"appendItems": [
+				"damage/h75CitStrategic"
+			]
+		}
+	}
+}

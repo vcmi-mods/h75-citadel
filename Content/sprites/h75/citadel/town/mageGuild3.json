@@ -1,0 +1,69 @@
+{
+	"basepath": "h75/citadel/town/frames/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "mageGuild3_00.png"
+		},
+		{
+			"frame": 1,
+			"file": "mageGuild3_01.png"
+		},
+		{
+			"frame": 2,
+			"file": "mageGuild3_02.png"
+		},
+		{
+			"frame": 3,
+			"file": "mageGuild3_03.png"
+		},
+		{
+			"frame": 4,
+			"file": "mageGuild3_04.png"
+		},
+		{
+			"frame": 5,
+			"file": "mageGuild3_05.png"
+		},
+		{
+			"frame": 6,
+			"file": "mageGuild3_06.png"
+		},
+		{
+			"frame": 7,
+			"file": "mageGuild3_07.png"
+		},
+		{
+			"frame": 8,
+			"file": "mageGuild3_08.png"
+		},
+		{
+			"frame": 9,
+			"file": "mageGuild3_09.png"
+		},
+		{
+			"frame": 10,
+			"file": "mageGuild3_10.png"
+		},
+		{
+			"frame": 11,
+			"file": "mageGuild3_11.png"
+		},
+		{
+			"frame": 12,
+			"file": "mageGuild3_12.png"
+		},
+		{
+			"frame": 13,
+			"file": "mageGuild3_13.png"
+		},
+		{
+			"frame": 14,
+			"file": "mageGuild3_14.png"
+		},
+		{
+			"frame": 15,
+			"file": "mageGuild3_15.png"
+		}
+	]
+}

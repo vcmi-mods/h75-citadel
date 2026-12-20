@@ -1,0 +1,69 @@
+{
+	"basepath": "h75/citadel/town/frames/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "capitol_00.png"
+		},
+		{
+			"frame": 1,
+			"file": "capitol_01.png"
+		},
+		{
+			"frame": 2,
+			"file": "capitol_02.png"
+		},
+		{
+			"frame": 3,
+			"file": "capitol_03.png"
+		},
+		{
+			"frame": 4,
+			"file": "capitol_04.png"
+		},
+		{
+			"frame": 5,
+			"file": "capitol_05.png"
+		},
+		{
+			"frame": 6,
+			"file": "capitol_06.png"
+		},
+		{
+			"frame": 7,
+			"file": "capitol_07.png"
+		},
+		{
+			"frame": 8,
+			"file": "capitol_08.png"
+		},
+		{
+			"frame": 9,
+			"file": "capitol_09.png"
+		},
+		{
+			"frame": 10,
+			"file": "capitol_10.png"
+		},
+		{
+			"frame": 11,
+			"file": "capitol_11.png"
+		},
+		{
+			"frame": 12,
+			"file": "capitol_12.png"
+		},
+		{
+			"frame": 13,
+			"file": "capitol_13.png"
+		},
+		{
+			"frame": 14,
+			"file": "capitol_14.png"
+		},
+		{
+			"frame": 15,
+			"file": "capitol_15.png"
+		}
+	]
+}

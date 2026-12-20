@@ -1,0 +1,21 @@
+{
+	"language": "english",
+	"name": "Citadel Wiki Page",
+	"description": "Adds a page to the glossary of the in-game wiki explaining the Citadel: creatures and the either-or dwellings, poisons, the racial skills Reptilian Molt and Swamp Venom, heroes, buildings, war machines and the Grail.",
+	"chinese": {
+		"name": "城塞百科",
+		"description": "在游戏百科的词汇表里加入一页，讲解城塞的兵种和二选一巢穴、毒素、种族技能蜕皮和沼泽毒液、英雄、建筑、战争器械和圣杯。",
+		"translations": [
+			"config/translations/chinese.json"
+		]
+	},
+	"translations": [
+		"config/translations/english.json"
+	],
+	"author": "yche2990",
+	"version": "1.0.0",
+	"modType": "Other",
+	"compatibility": {
+		"min": "1.8.0"
+	}
+}

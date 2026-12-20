@@ -1,0 +1,168 @@
+{
+	"h75CitWarrior": {
+		"name": "Swamp Warrior",
+		"faction": "h75Citadel",
+		"affinity": "might",
+		"commander": "h75CitCommander",
+		"primarySkills": {
+			"attack": 2,
+			"defence": 2,
+			"spellpower": 1,
+			"knowledge": 1
+		},
+		"lowLevelChance": {
+			"attack": 35,
+			"defence": 40,
+			"spellpower": 12,
+			"knowledge": 13
+		},
+		"highLevelChance": {
+			"attack": 30,
+			"defence": 30,
+			"spellpower": 20,
+			"knowledge": 20
+		},
+		"secondarySkills": {
+			"pathfinding": 6,
+			"archery": 6,
+			"logistics": 6,
+			"scouting": 4,
+			"diplomacy": 2,
+			"navigation": 4,
+			"leadership": 3,
+			"wisdom": 2,
+			"mysticism": 2,
+			"luck": 5,
+			"ballistics": 4,
+			"eagleEye": 2,
+			"necromancy": 0,
+			"estates": 2,
+			"fireMagic": 1,
+			"airMagic": 3,
+			"waterMagic": 3,
+			"earthMagic": 2,
+			"scholar": 2,
+			"tactics": 6,
+			"artillery": 5,
+			"learning": 3,
+			"offence": 8,
+			"armorer": 9,
+			"intelligence": 1,
+			"sorcery": 1,
+			"resistance": 5,
+			"firstAid": 5,
+			"h75CitMolt": 10,
+			"h75CitVenom": 10
+		},
+		"defaultTavern": 5,
+		"tavern": {
+			"castle": 5,
+			"rampart": 5,
+			"tower": 5,
+			"inferno": 5,
+			"necropolis": 5,
+			"dungeon": 5,
+			"stronghold": 5,
+			"fortress": 5,
+			"conflux": 5,
+			"h75Citadel": 6
+		},
+		"animation": {
+			"battle": {
+				"male": "h75/citadel/heroes/warrior/battle.json",
+				"female": "h75/citadel/heroes/warrior/battle.json"
+			}
+		},
+		"mapObject": {
+			"templates": {
+				"default": {
+					"animation": "h75/citadel/heroes/warrior/map.json",
+					"editorAnimation": "h75/citadel/heroes/warrior/mapE.json"
+				}
+			}
+		}
+	},
+	"h75CitPriest": {
+		"name": "Swamp Priest",
+		"faction": "h75Citadel",
+		"affinity": "magic",
+		"commander": "h75CitCommander",
+		"primarySkills": {
+			"attack": 0,
+			"defence": 1,
+			"spellpower": 2,
+			"knowledge": 2
+		},
+		"lowLevelChance": {
+			"attack": 10,
+			"defence": 10,
+			"spellpower": 40,
+			"knowledge": 40
+		},
+		"highLevelChance": {
+			"attack": 20,
+			"defence": 20,
+			"spellpower": 30,
+			"knowledge": 30
+		},
+		"secondarySkills": {
+			"pathfinding": 6,
+			"archery": 1,
+			"logistics": 4,
+			"scouting": 4,
+			"diplomacy": 2,
+			"navigation": 4,
+			"leadership": 3,
+			"wisdom": 8,
+			"mysticism": 5,
+			"luck": 5,
+			"ballistics": 4,
+			"eagleEye": 2,
+			"necromancy": 0,
+			"estates": 2,
+			"fireMagic": 1,
+			"airMagic": 9,
+			"waterMagic": 3,
+			"earthMagic": 2,
+			"scholar": 4,
+			"tactics": 2,
+			"artillery": 5,
+			"learning": 3,
+			"offence": 2,
+			"armorer": 3,
+			"intelligence": 6,
+			"sorcery": 6,
+			"resistance": 5,
+			"firstAid": 5,
+			"h75CitMolt": 10,
+			"h75CitVenom": 10
+		},
+		"defaultTavern": 5,
+		"tavern": {
+			"castle": 5,
+			"rampart": 5,
+			"tower": 5,
+			"inferno": 5,
+			"necropolis": 5,
+			"dungeon": 5,
+			"stronghold": 5,
+			"fortress": 5,
+			"conflux": 5,
+			"h75Citadel": 6
+		},
+		"animation": {
+			"battle": {
+				"male": "h75/citadel/heroes/priest/battle.json",
+				"female": "h75/citadel/heroes/priest/battle.json"
+			}
+		},
+		"mapObject": {
+			"templates": {
+				"default": {
+					"animation": "h75/citadel/heroes/priest/map.json",
+					"editorAnimation": "h75/citadel/heroes/priest/mapE.json"
+				}
+			}
+		}
+	}
+}

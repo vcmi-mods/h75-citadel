@@ -1,0 +1,343 @@
+{
+	"h75CitMolt": {
+		"name": "Reptilian Molt",
+		"gainChance": {
+			"might": 0,
+			"magic": 0
+		},
+		"specialty": [],
+		"tags": {
+			"wisdom": false,
+			"special": false,
+			"onlyOnWaterMap": false,
+			"bannedForUniversity": true,
+			"bannedForWitchHut": true,
+			"bannedForScholar": true,
+			"spellSchool": true
+		},
+		"base": {
+			"effects": {
+				"mark": {
+					"type": "STACKS_SPEED",
+					"val": 0,
+					"hidden": true
+				},
+				"comboFirstAid": {
+					"type": "H75CIT_MOLTPCT_H75CT",
+					"val": 5,
+					"hidden": true,
+					"limiters": [
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "SPECIFIC_SPELL_POWER",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "firstAid"
+						}
+					]
+				},
+				"comboVial": {
+					"type": "H75CIT_MOLTPCT_H75CT",
+					"val": 5,
+					"hidden": true,
+					"limiters": [
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "STACK_HEALTH",
+							"bonusSourceType": "ARTIFACT",
+							"bonusSourceID": "vialOfLifeblood"
+						}
+					]
+				},
+				"comboHydra1": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack",
+					"val": 2,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h75CitReptilianHydra",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"comboHydra2": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence",
+					"val": 2,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h75CitReptilianHydra",
+							"includeUpgrades": false
+						}
+					]
+				}
+			}
+		},
+		"basic": {
+			"description": "{Basic Reptilian Molt}\n\nFor the first 3 rounds, at the start of the next round each stack regains 10% of what it lost, resurrecting fallen creatures (not undead, constructs, war machines or summoned stacks).\n{#C5FFA5|Renewal of Forces}: single-hex units get +1 base damage for the first 3 rounds, and +2 until the end of the next round after acting twice in one round.\n\n {#F800F8|Combo effects} \n {#D7D7D7|First Aid}: Reptilian Molt restores 5% more.\n {#D7D7D7|Swamp Venom}: Swamp Venom damage +10%.\n {#002366|Reptilian Hydra}: Reptilian Hydras get +2 Attack and Defense.\n {#FFE4B9|Vial of Lifeblood}: Reptilian Molt restores 5% more.",
+			"effects": {
+				"ratio": {
+					"type": "H75CIT_MOLTPCT_H75CT",
+					"val": 10,
+					"hidden": true
+				},
+				"trigger": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "h75CitMolt",
+					"val": 0,
+					"hidden": true,
+					"addInfo": {
+						"kind": "molt",
+						"vigor": 3
+					}
+				}
+			},
+			"images": {
+				"small": "h75/citadel/skills/h75CitMolt_basic_32",
+				"medium": "h75/citadel/skills/h75CitMolt_basic_44",
+				"large": "h75/citadel/skills/h75CitMolt_basic_82",
+				"scenarioBonus": "h75/citadel/skills/h75CitMolt_basic_82"
+			}
+		},
+		"advanced": {
+			"description": "{Advanced Reptilian Molt}\n\nFor the first 3 rounds, at the start of the next round each stack regains 15% of what it lost, resurrecting fallen creatures (not undead, constructs, war machines or summoned stacks).\n{#C5FFA5|Renewal of Forces}: single-hex units get +1 base damage for the first 3 rounds, and +2 until the end of the next round after acting twice in one round.\n{#C5FFA5|Ephemeral Luck}: +2 Luck in the first round.\n\n {#F800F8|Combo effects} \n {#D7D7D7|First Aid}: Reptilian Molt restores 5% more.\n {#D7D7D7|Swamp Venom}: Swamp Venom damage +10%.\n {#002366|Reptilian Hydra}: Reptilian Hydras get +2 Attack and Defense.\n {#FFE4B9|Vial of Lifeblood}: Reptilian Molt restores 5% more.",
+			"effects": {
+				"ratio": {
+					"type": "H75CIT_MOLTPCT_H75CT",
+					"val": 15,
+					"hidden": true
+				},
+				"trigger": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "h75CitMolt",
+					"val": 0,
+					"hidden": true,
+					"addInfo": {
+						"kind": "molt",
+						"vigor": 3,
+						"luck": 2
+					}
+				}
+			},
+			"images": {
+				"small": "h75/citadel/skills/h75CitMolt_advanced_32",
+				"medium": "h75/citadel/skills/h75CitMolt_advanced_44",
+				"large": "h75/citadel/skills/h75CitMolt_advanced_82",
+				"scenarioBonus": "h75/citadel/skills/h75CitMolt_advanced_82"
+			}
+		},
+		"expert": {
+			"description": "{Expert Reptilian Molt}\n\nFor the first 3 rounds, at the start of the next round each stack regains 20% of what it lost, resurrecting fallen creatures (not undead, constructs, war machines or summoned stacks).\n{#C5FFA5|Renewal of Forces}: single-hex units get +1 base damage for the first 3 rounds, and +2 until the end of the next round after acting twice in one round.\n{#C5FFA5|Ephemeral Luck}: +2 Luck in the first round.\n{#C5FFA5|Ouroboros}: once the molt is over, a stack that acts twice in one round regains 10% of what it lost in this battle.\n\n {#F800F8|Combo effects} \n {#D7D7D7|First Aid}: Reptilian Molt restores 5% more.\n {#D7D7D7|Swamp Venom}: Swamp Venom damage +10%.\n {#002366|Reptilian Hydra}: Reptilian Hydras get +2 Attack and Defense.\n {#FFE4B9|Vial of Lifeblood}: Reptilian Molt restores 5% more.",
+			"effects": {
+				"ratio": {
+					"type": "H75CIT_MOLTPCT_H75CT",
+					"val": 20,
+					"hidden": true
+				},
+				"trigger": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "h75CitMolt",
+					"val": 0,
+					"hidden": true,
+					"addInfo": {
+						"kind": "molt",
+						"vigor": 3,
+						"luck": 2,
+						"ouro": 10
+					}
+				}
+			},
+			"images": {
+				"small": "h75/citadel/skills/h75CitMolt_expert_32",
+				"medium": "h75/citadel/skills/h75CitMolt_expert_44",
+				"large": "h75/citadel/skills/h75CitMolt_expert_82",
+				"scenarioBonus": "h75/citadel/skills/h75CitMolt_expert_82"
+			}
+		}
+	},
+	"h75CitVenom": {
+		"name": "Swamp Venom",
+		"gainChance": {
+			"might": 0,
+			"magic": 0
+		},
+		"specialty": [],
+		"tags": {
+			"wisdom": false,
+			"special": false,
+			"onlyOnWaterMap": false,
+			"bannedForUniversity": true,
+			"bannedForWitchHut": true,
+			"bannedForScholar": true,
+			"spellSchool": true
+		},
+		"base": {
+			"effects": {
+				"mark": {
+					"type": "STACKS_SPEED",
+					"val": 0,
+					"hidden": true
+				},
+				"comboMolt": {
+					"type": "H75CIT_VENOMPCT_H75CT",
+					"val": 10,
+					"hidden": true,
+					"limiters": [
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "H75CIT_MOLTPCT_H75CT",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "h75CitMolt"
+						}
+					]
+				},
+				"comboAir": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "spellpower",
+					"val": 1,
+					"limiters": [
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "MAGIC_SCHOOL_SKILL",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "airMagic"
+						}
+					]
+				},
+				"comboScales": {
+					"type": "H75CIT_VENOMPCT_H75CT",
+					"val": 20,
+					"hidden": true,
+					"limiters": [
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "PRIMARY_SKILL",
+							"bonusSourceType": "ARTIFACT",
+							"bonusSourceID": "scalesOfTheGreaterBasilisk"
+						}
+					]
+				},
+				"comboTerradon1": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack",
+					"val": 2,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h75CitEnragedTerradon",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"comboTerradon2": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence",
+					"val": 2,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h75CitEnragedTerradon",
+							"includeUpgrades": false
+						}
+					]
+				}
+			}
+		},
+		"basic": {
+			"description": "{Basic Swamp Venom}\n\nSwamp Venom deals 5 + 3 × hero level Air damage to a living target at the start of each round for 2 rounds.\n{#C5FFA5|Toxic Skin}: the first time each stack is attacked in melee in a battle, it poisons the attacker.\n\n {#F800F8|Combo effects} \n {#D7D7D7|Reptilian Molt}: Swamp Venom damage +10%.\n {#D7D7D7|Air Magic}: hero Spell Power +1.\n {#002366|Enraged Terradon}: Enraged Terradons get +2 Attack and Defense.\n {#FFE4B9|Scales of the Greater Basilisk}: Swamp Venom damage +20%.",
+			"effects": {
+				"level": {
+					"type": "H75CIT_LEVEL_H75CT",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL",
+					"hidden": true
+				},
+				"trigger": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "h75CitVenom",
+					"val": 0,
+					"hidden": true,
+					"addInfo": {
+						"kind": "venom",
+						"skin": 1
+					}
+				}
+			},
+			"images": {
+				"small": "h75/citadel/skills/h75CitVenom_basic_32",
+				"medium": "h75/citadel/skills/h75CitVenom_basic_44",
+				"large": "h75/citadel/skills/h75CitVenom_basic_82",
+				"scenarioBonus": "h75/citadel/skills/h75CitVenom_basic_82"
+			}
+		},
+		"advanced": {
+			"description": "{Advanced Swamp Venom}\n\nSwamp Venom deals 5 + 3 × hero level Air damage to a living target at the start of each round for 2 rounds.\n{#C5FFA5|Toxic Skin}: the first time each stack is attacked in melee in a battle, it poisons the attacker.\n{#C5FFA5|Toxic Projectile}: shooters and war machines have a 30% chance to poison their target.\n\n {#F800F8|Combo effects} \n {#D7D7D7|Reptilian Molt}: Swamp Venom damage +10%.\n {#D7D7D7|Air Magic}: hero Spell Power +1.\n {#002366|Enraged Terradon}: Enraged Terradons get +2 Attack and Defense.\n {#FFE4B9|Scales of the Greater Basilisk}: Swamp Venom damage +20%.",
+			"effects": {
+				"level": {
+					"type": "H75CIT_LEVEL_H75CT",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL",
+					"hidden": true
+				},
+				"trigger": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "h75CitVenom",
+					"val": 0,
+					"hidden": true,
+					"addInfo": {
+						"kind": "venom",
+						"skin": 1,
+						"shooter": 30
+					}
+				}
+			},
+			"images": {
+				"small": "h75/citadel/skills/h75CitVenom_advanced_32",
+				"medium": "h75/citadel/skills/h75CitVenom_advanced_44",
+				"large": "h75/citadel/skills/h75CitVenom_advanced_82",
+				"scenarioBonus": "h75/citadel/skills/h75CitVenom_advanced_82"
+			}
+		},
+		"expert": {
+			"description": "{Expert Swamp Venom}\n\nSwamp Venom deals 5 + 3 × hero level Air damage to a living target at the start of each round for 2 rounds.\n{#C5FFA5|Toxic Skin}: the first time each stack is attacked in melee in a battle, it poisons the attacker.\n{#C5FFA5|Toxic Projectile}: shooters and war machines have a 30% chance to poison their target.\n{#C5FFA5|Swamp Creatures}: all units have a 20% chance to poison their target.\n{#C5FFA5|Toxin Explosion}: the hero can detonate the poisons on enemy units.\n{#C5FFA5|Master of Poisons}: from hero level 20, each enemy infected with Swamp Venom at the start of a round gives the army +1 Attack, up to +5.\n\n {#F800F8|Combo effects} \n {#D7D7D7|Reptilian Molt}: Swamp Venom damage +10%.\n {#D7D7D7|Air Magic}: hero Spell Power +1.\n {#002366|Enraged Terradon}: Enraged Terradons get +2 Attack and Defense.\n {#FFE4B9|Scales of the Greater Basilisk}: Swamp Venom damage +20%.",
+			"effects": {
+				"level": {
+					"type": "H75CIT_LEVEL_H75CT",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL",
+					"hidden": true
+				},
+				"spell": {
+					"type": "SPELL",
+					"subtype": "h75CitToxinBurst",
+					"val": 3,
+					"addInfo": true
+				},
+				"trigger": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "h75CitVenom",
+					"val": 0,
+					"hidden": true,
+					"addInfo": {
+						"kind": "venom",
+						"skin": 1,
+						"shooter": 30,
+						"all": 20,
+						"need": 20,
+						"max": 5
+					}
+				}
+			},
+			"images": {
+				"small": "h75/citadel/skills/h75CitVenom_expert_32",
+				"medium": "h75/citadel/skills/h75CitVenom_expert_44",
+				"large": "h75/citadel/skills/h75CitVenom_expert_82",
+				"scenarioBonus": "h75/citadel/skills/h75CitVenom_expert_82"
+			}
+		}
+	}
+}

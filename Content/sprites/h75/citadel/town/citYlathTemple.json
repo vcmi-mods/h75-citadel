@@ -1,0 +1,69 @@
+{
+	"basepath": "h75/citadel/town/frames/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "citYlathTemple_00.png"
+		},
+		{
+			"frame": 1,
+			"file": "citYlathTemple_01.png"
+		},
+		{
+			"frame": 2,
+			"file": "citYlathTemple_02.png"
+		},
+		{
+			"frame": 3,
+			"file": "citYlathTemple_03.png"
+		},
+		{
+			"frame": 4,
+			"file": "citYlathTemple_04.png"
+		},
+		{
+			"frame": 5,
+			"file": "citYlathTemple_05.png"
+		},
+		{
+			"frame": 6,
+			"file": "citYlathTemple_06.png"
+		},
+		{
+			"frame": 7,
+			"file": "citYlathTemple_07.png"
+		},
+		{
+			"frame": 8,
+			"file": "citYlathTemple_08.png"
+		},
+		{
+			"frame": 9,
+			"file": "citYlathTemple_09.png"
+		},
+		{
+			"frame": 10,
+			"file": "citYlathTemple_10.png"
+		},
+		{
+			"frame": 11,
+			"file": "citYlathTemple_11.png"
+		},
+		{
+			"frame": 12,
+			"file": "citYlathTemple_12.png"
+		},
+		{
+			"frame": 13,
+			"file": "citYlathTemple_13.png"
+		},
+		{
+			"frame": 14,
+			"file": "citYlathTemple_14.png"
+		},
+		{
+			"frame": 15,
+			"file": "citYlathTemple_15.png"
+		}
+	]
+}

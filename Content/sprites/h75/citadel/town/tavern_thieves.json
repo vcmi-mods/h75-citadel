@@ -1,0 +1,69 @@
+{
+	"basepath": "h75/citadel/town/frames/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "tavern_thieves_00.png"
+		},
+		{
+			"frame": 1,
+			"file": "tavern_thieves_01.png"
+		},
+		{
+			"frame": 2,
+			"file": "tavern_thieves_02.png"
+		},
+		{
+			"frame": 3,
+			"file": "tavern_thieves_03.png"
+		},
+		{
+			"frame": 4,
+			"file": "tavern_thieves_04.png"
+		},
+		{
+			"frame": 5,
+			"file": "tavern_thieves_05.png"
+		},
+		{
+			"frame": 6,
+			"file": "tavern_thieves_06.png"
+		},
+		{
+			"frame": 7,
+			"file": "tavern_thieves_07.png"
+		},
+		{
+			"frame": 8,
+			"file": "tavern_thieves_08.png"
+		},
+		{
+			"frame": 9,
+			"file": "tavern_thieves_09.png"
+		},
+		{
+			"frame": 10,
+			"file": "tavern_thieves_10.png"
+		},
+		{
+			"frame": 11,
+			"file": "tavern_thieves_11.png"
+		},
+		{
+			"frame": 12,
+			"file": "tavern_thieves_12.png"
+		},
+		{
+			"frame": 13,
+			"file": "tavern_thieves_13.png"
+		},
+		{
+			"frame": 14,
+			"file": "tavern_thieves_14.png"
+		},
+		{
+			"frame": 15,
+			"file": "tavern_thieves_15.png"
+		}
+	]
+}
