@@ -3,7 +3,7 @@ local X = require("h75-citadel:combat/h75CitLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 
---- Heroes VII 7.5 Citadel: "Renewal" of the Swamp Shaman (war machine) (7.5 A_shaman_Support: heals one ally for several rounds; no effect on undead and constructs).
+--- Heroes VII 7.5 Citadel: "Renewal" of the Totem Bearer (war machine) (7.5 A_shaman_Support: heals one ally for several rounds; no effect on undead and constructs).
 --- At each round start: first heal the allies with Renewal, then give Renewal to the most wounded living ally that lacks it (healed once right away). Heals only, no resurrection.
 ---   min base amount, max extra per point of hero Power, turns number of heals
 

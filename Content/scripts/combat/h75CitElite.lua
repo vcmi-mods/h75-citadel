@@ -18,6 +18,8 @@ Script.__index = Script
 ---   request   the half of Ylath's Request placed on the ally: at the end of its action, if it did not attack this time, it shoots the nearest enemy for val% damage
 
 ---   reptile   Reptile (whole faction): attack damage taken -val% in the first `turns` rounds (poison immunity comes from the hidden bonus H75_CIT_H75CT)
+---             Strategic Attack (Ironback line, hidden bonus H75CIT_STRATEGIC_H75CT) also hooks in here: before hitting a two-hex unit it plays the luck animation and sound and writes the battle log;
+---             the damage doubling is in damage/h75CitStrategic; this strike gets NO_LUCK so real luck is not rolled and nothing plays twice
 ---   miasma    Swamp Miasma (Citadel guardian): at the start of each round enemies within radius hexes get Swamp Venom, val air damage per round
 ---   wrath     Wrath of the Brood (Citadel guardian): +val Attack for each allied stack wiped out, at most +max
 ---   care      secret ability of Wind Dragon's Care (lizard line): with hero Knowledge >= need, +hp health and the heal goes to all allies (spells/h75CitAid)
@@ -288,7 +290,18 @@ end
 
 -- ---- Attack, being hit, death -----------------------------------------------------------------
 
+local SURE = "h75CitSureLuck"
+function Script:onBeforeAttack(server, battle, unit, other, payload)
+	if self.kind ~= "reptile" or not X.has(unit, "H75CIT_STRATEGIC_H75CT") then return end
+	X.drop(server, battle, unit, SURE, { "NO_LUCK" })
+	if other == nil or not unit:isAlive() or not other:getCreature():isDoubleWide() then return end
+	X.add(server, battle, unit, { type = "NO_LUCK", val = 0, hidden = true }, SURE, 1)
+	if server:describeChanges() then server:showBattleAnimation(battle, { { unit = unit } }, "C09SPA0", "GOODLUCK", 1.0, true) end
+	X.log(server, battle, 45, { X.name(unit) }, {})
+end
+
 function Script:onAfterAttack(server, battle, unit, other, payload)
+	if self.kind == "reptile" then X.drop(server, battle, unit, SURE, { "NO_LUCK" }); return end
 	if self.kind == "request" and not payload.isCounter then A.setMark(server, battle, unit, "h75CitStruck", 1, 1) end
 end
 

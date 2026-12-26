@@ -990,8 +990,8 @@
 	},
 	"h75CitDragonFly": {
 		"name": {
-			"singular": "Dragonfly",
-			"plural": "Dragonflies"
+			"singular": "Meganeura",
+			"plural": "Meganeuras"
 		},
 		"description": "Perhaps the creatures most like their creator, they are imbued with a fleeting magic that comes from swimming through storms.",
 		"faction": "h75Citadel",

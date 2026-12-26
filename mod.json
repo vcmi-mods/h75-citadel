@@ -1,7 +1,7 @@
 {
 	"language": "english",
 	"name": "Heroes 7.5: Citadel",
-	"description": "The Citadel town of Heroes VII 7.5 (v1.45): seven creature lines plus second groups (Sarcosuchus, Terradon), the Saurian Centaur and the Reptilian Hydra, 20 creature forms with the original 7.5 models; 54 buildings and the original 7.5 town screen; two hero classes, Swamp Warrior and Swamp Priest, with 24 heroes; the faction skills Reptilian Molt and Swamp Venom, the spells Toxin Explosion, Summon Centaurs and Dragonfire Molt; the war machines Swamp Shaman and Swamp Gargantuan; adventure-map dwellings.\n\nCredits: the creatures, heroes, buildings, town screen, effects, sounds and music come from Might & Magic Heroes VII (© Ubisoft) and the fan-made Heroes of Might and Magic 7.5 Ultimate Edition (v1.45) by its community team; they were rendered and converted for VCMI by the author, and some images (loading screen, a few buildings, icons and cursors) were made with AI (OpenArt). This is a non-commercial fan-made mod, not affiliated with or endorsed by Ubisoft or the Heroes 7.5 team.",
+	"description": "The Citadel town of Heroes VII 7.5 (v1.45): seven creature lines plus second groups (Sarcosuchus, Terradon), the Saurian Centaur and the Reptilian Hydra, 20 creature forms with the original 7.5 models; 54 buildings and the original 7.5 town screen; two hero classes, Scaleborn and Animist, with 24 heroes; the faction skills Reptilian Molt and Swamp Venom, the spells Toxin Explosion, Summon Centaurs and Dragonfire Molt; the war machines Totem Bearer and Swamp Gargantuan; adventure-map dwellings.\n\nCredits: the creatures, heroes, buildings, town screen, effects, sounds and music come from Might & Magic Heroes VII (© Ubisoft) and the fan-made Heroes of Might and Magic 7.5 Ultimate Edition (v1.45) by its community team; they were rendered and converted for VCMI by the author, and some images (loading screen, a few buildings, icons and cursors) were made with AI (OpenArt). This is a non-commercial fan-made mod, not affiliated with or endorsed by Ubisoft or the Heroes 7.5 team.",
 	"chinese": {
 		"name": "英雄无敌7.5：城塞",
 		"description": "英雄无敌7.5（1.45版）的城塞城镇：7级兵种线加第二组（帝鳄、翼手龙），另有半人蜥蜴和爬行九头蛇，共20种兵种形态，模型取自7.5原版；54座建筑、7.5原版城镇画面；沼泽战士、沼泽祭司两个职业，24位英雄；种族技能蜕皮和沼泽毒液，法术毒素爆炸、蜥蜴召唤、龙火蜕变；战争器械沼泽萨满、哥刚图亚；城外巢穴。\n\n素材来源：兵种、英雄、建筑、城镇画面、特效、音效和音乐取自《魔法门之英雄无敌7》（© Ubisoft）和社区同人作品《英雄无敌7.5终极版》（1.45版，7.5制作组）；由作者渲染转换到 VCMI，部分图片（载入画面、几座建筑、图标和光标）用 AI（OpenArt）绘制。本 mod 是非商业的同人作品，与 Ubisoft 和 7.5 制作组无关，也未获其认可。",
@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/h75-citadel",
 	"modType": "Town",
@@ -19,6 +19,15 @@
 	"changelog": {
 		"0.1.0": [
 			"First public release"
+		],
+		"0.1.1": [
+			"Adventure map towns redrawn: no more hard base plate; the town sits on an original-style earth mound with a short road and two player-coloured flags at the gate (a third flag on the capitol); the small town in the creature backgrounds of the town screen matches",
+			"Battle creatures now cast ground shadows",
+			"Ready-made outline images added for the remaining battle animations",
+			"English names: Dragonfly is now Meganeura, the Swamp Warrior and Swamp Priest hero classes are now Scaleborn and Animist, and the Swamp Shaman war machine is now the Totem Bearer (names suggested by Matrix4767 on Discord)",
+			"Strategic Attack (Iron Ridge line) now shows the luck animation and sound and writes a battle log line when it doubles the damage against a two-hex creature",
+			"Sound effects and town music re-exported (slightly shorter, same loudness)",
+			"Removed an unused capital guardian icon"
 		]
 	},
 	"softDepends": [

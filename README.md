@@ -7,14 +7,14 @@
 ## Contents
 
 - 7 creature levels with base and upgraded forms, 20 creature forms in all, from the original 7.5 models
-  - Iron Ridge, Fetish, Dragonfly, Saurian, Troglodon, Kroxigor or Sarcosuchus (either-or), Tyrant Lizard or Terradon (either-or)
+  - Iron Ridge, Fetish, Meganeura, Saurian, Troglodon, Kroxigor or Sarcosuchus (either-or), Tyrant Lizard or Terradon (either-or)
   - the Saurian Centaur (summoned by a spell learned in town) and the Reptilian Hydra (called by the Hydra Glade)
 - **Poisons**: Citadel creatures are reptiles immune to poison, and their attacks spread many kinds of venom
-- 2 hero classes (Swamp Warrior, Swamp Priest) with 24 heroes and the commander Toad Elder
+- 2 hero classes (Scaleborn, Animist) with 24 heroes and the commander Toad Elder
 - 2 racial skills: **Reptilian Molt** (regain losses in the first rounds) and **Swamp Venom** (with the Toxin Explosion ultimate)
 - Spells Toxin Explosion, Summon Centaurs and Dragonfire Molt
 - Town: 54 buildings with the original 7.5 town screen, hall, siege screen, puzzle map, music and boat; the Grail building Arkath's Eternal Flame
-- War machines Swamp Shaman and Swamp Gargantuan
+- War machines Totem Bearer and Swamp Gargantuan
 - 9 adventure-map dwellings
 - Tavern rumors
 

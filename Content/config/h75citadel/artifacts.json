@@ -8,8 +8,8 @@
 		"slot": "MACH1",
 		"value": 2000,
 		"text": {
-			"name": "Swamp Shaman",
-			"description": "{Swamp Shaman}\n\nWar machine whose damage grows with the hero's Attack. At the start of each round it casts Renewal on the most wounded living ally, healing it three times for 20+5×Spell Power health (no resurrection). With Artillery the hero aims it himself.",
+			"name": "Totem Bearer",
+			"description": "{Totem Bearer}\n\nWar machine whose damage grows with the hero's Attack. At the start of each round it casts Renewal on the most wounded living ally, healing it three times for 20+5×Spell Power health (no resurrection). With Artillery the hero aims it himself.",
 			"event": "An old lizard shaman sits by a fire at the edge of the swamp. He looks over your army, picks up his staff and follows without a word."
 		},
 		"graphics": {

@@ -596,7 +596,7 @@
 				},
 				"blacksmith": {
 					"name": "Blacksmith",
-					"description": "The Blacksmith provides your army with a Swamp Shaman.",
+					"description": "The Blacksmith provides your army with a Totem Bearer.",
 					"cost": {
 						"gold": 1000,
 						"ore": 5
@@ -747,7 +747,7 @@
 				},
 				"horde1Upgr3": {
 					"name": "Hives",
-					"description": "Dragonfly and Dragon Serpent growth +4 per week. Excludes the Temple of the Swamp.",
+					"description": "Meganeura and Dragon Serpent growth +4 per week. Excludes the Temple of the Swamp.",
 					"cost": {
 						"gold": 1700,
 						"ore": 5,
@@ -1283,7 +1283,7 @@
 				},
 				"dwellingLvl3": {
 					"name": "Dark Cave",
-					"description": "The Dark Cave lets you recruit Dragonflies.",
+					"description": "The Dark Cave lets you recruit Meganeuras.",
 					"cost": {
 						"gold": 1400,
 						"wood": 5
