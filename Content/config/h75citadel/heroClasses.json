@@ -1,6 +1,6 @@
 {
 	"h75CitWarrior": {
-		"name": "Swamp Warrior",
+		"name": "Scaleborn",
 		"faction": "h75Citadel",
 		"affinity": "might",
 		"commander": "h75CitCommander",
@@ -83,7 +83,7 @@
 		}
 	},
 	"h75CitPriest": {
-		"name": "Swamp Priest",
+		"name": "Animist",
 		"faction": "h75Citadel",
 		"affinity": "magic",
 		"commander": "h75CitCommander",

@@ -209,9 +209,9 @@
 			"name": "Apotokurk",
 			"biography": "A brood of dragonflies lives in the hat of Apotokurk'toc, and no one knows who moved in first. He says dragonflies are the smallest children of the dragons, and that if treated well they remember their blood. In his army, they do indeed fly like dragons.",
 			"specialty": {
-				"name": "Dragonflies",
-				"tooltip": "Creature Bonus: Dragonflies",
-				"description": "Increases the Attack and Defense skills of Dragonflies and their upgrades by 20% for every 3 levels attained. Speed +1."
+				"name": "Meganeuras",
+				"tooltip": "Creature Bonus: Meganeuras",
+				"description": "Increases the Attack and Defense skills of Meganeuras and their upgrades by 20% for every 3 levels attained. Speed +1."
 			}
 		},
 		"images": {
@@ -308,7 +308,7 @@
 			"specialty": {
 				"name": "Swamp Vitality",
 				"tooltip": "Creature Bonus: Health",
-				"description": "Iron Ridges, Fetishes, Dragonflies and their upgrades get +15% Health."
+				"description": "Iron Ridges, Fetishes, Meganeuras and their upgrades get +15% Health."
 			}
 		},
 		"images": {
@@ -373,9 +373,9 @@
 			"name": "Takozu",
 			"biography": "Crowned with the bones of a beast, Takozu paces among the wounded, muttering verses no one understands. An old shaman has followed him half his life, and when Takozu stops halfway through a verse, the shaman always finishes it. The wounded say the sound works better than any medicine.",
 			"specialty": {
-				"name": "Swamp Shaman",
-				"tooltip": "Special Bonus: Swamp Shaman",
-				"description": "Starts with a Swamp Shaman. Increases its Attack and Defense skills by 20% for every 5 levels attained."
+				"name": "Totem Bearer",
+				"tooltip": "Special Bonus: Totem Bearer",
+				"description": "Starts with a Totem Bearer. Increases its Attack and Defense skills by 20% for every 5 levels attained."
 			}
 		},
 		"images": {

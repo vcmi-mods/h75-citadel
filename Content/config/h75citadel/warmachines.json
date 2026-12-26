@@ -1,8 +1,8 @@
 {
 	"h75CitShaman": {
 		"name": {
-			"singular": "Swamp Shaman",
-			"plural": "Swamp Shamans"
+			"singular": "Totem Bearer",
+			"plural": "Totem Bearers"
 		},
 		"description": "The shamans keep away from the front line, yet they watch over the whole battlefield. They are said to link the mind of the commander with those of the fighters, so they always know first which troops need help, and their healing magic pulls them back from the brink.\n\nWar machine whose damage grows with the hero's Attack. At the start of each round it casts Renewal on the most wounded living ally, healing it three times for 20+5×Spell Power health (no resurrection). With Artillery the hero aims it himself.",
 		"faction": "h75Citadel",

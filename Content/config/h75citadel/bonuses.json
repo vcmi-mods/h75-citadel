@@ -37,7 +37,7 @@
 			"28": "Warrior Glory inspires the whole army: Attack +%d, Defense +%d.",
 			"29": "The brazier burns %s for %d Fire damage.",
 			"30": "Toxin Explosion hits %s for %d Air damage.",
-			"31": "The Swamp Shaman's Renewal heals %s for %d.",
+			"31": "The Totem Bearer's Renewal heals %s for %d.",
 			"32": "Dragonfire burns the old skin away: %s regain %d health.",
 			"33": "%s and their comrades begin to molt: for %d rounds they regain %d% of the losses of the previous round.",
 			"34": "The Protective Totem lights up: the defenders deal +%d% damage for %d rounds.",
@@ -50,7 +50,8 @@
 			"41": "Vicious Venom eats into %s: damage dealt -%d%.",
 			"42": "Dragonfire engulfs the army: for %d rounds it burns back at enemies who strike it in melee.",
 			"43": "%d Saurian Centaur(s) answer the call; %d now fight on the field.",
-			"44": "The fall of its allies stirs the Wrath of the Brood in %s: Attack +%d."
+			"44": "The fall of its allies stirs the Wrath of the Brood in %s: Attack +%d.",
+			"45": "Strategic Attack: %s strike a lucky blow."
 		}
 	},
 	"H75CIT_STRATEGIC_H75CT": {
