@@ -2,7 +2,9 @@
 
 **英雄无敌7.5：城塞** — the Citadel town of the fan-made *Heroes of Might and Magic 7.5* (v1.45) for [VCMI](https://vcmi.eu): the jungle home of the reptilian peoples, who worship Ylath, Dragon of Air.
 
-![Loading screen](screenshots/01-citadel-loading.png)
+![Town](screenshots/01-town.png)
+
+![Creatures and their upgrades](screenshots/03-creatures-high.png)
 
 ## Contents
 
