@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.1.1",
+	"version": "0.1.2",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/h75-citadel",
 	"modType": "Town",
@@ -28,6 +28,11 @@
 			"Strategic Attack (Iron Ridge line) now shows the luck animation and sound and writes a battle log line when it doubles the damage against a two-hex creature",
 			"Sound effects and town music re-exported (slightly shorter, same loudness)",
 			"Removed an unused capital guardian icon"
+		],
+		"0.1.2": [
+			"Scripted attacks count an attack and defence difference of up to 100 points, up from 60, like normal attacks",
+			"The computer's damage estimates follow the engine's higher limit on the attack and defence difference",
+			"Images use 256-colour palettes, so the download is much smaller; the game looks the same"
 		]
 	},
 	"softDepends": [

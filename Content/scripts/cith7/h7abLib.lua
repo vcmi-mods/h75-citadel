@@ -294,7 +294,7 @@ function L.reviveHeal(unit, amount)
 	return amount, ENUM.HealLevel.resurrect
 end
 
---- Stack size x random damage (above 10 creatures sampled as 10 and scaled up) x attack/defense modifier (+5% per point of higher attack, at most +300%; -2.5% per point of higher defense, at most -70%) x pct%
+--- Stack size x random damage (above 10 creatures sampled as 10 and scaled up) x attack/defense modifier (+5% per point of higher attack, at most +500%; -2.5% per point of higher defense, at most -70%) x pct%
 --- H7 audit A3: reductions on the target that engine attack damage also applies (armorer / magicShield / petrification of damageCalculator, multiplied together):
 --- armor-type all-damage reduction (non-spell sources: Raise Shields, Rune of Balance, Shadow Cloak etc.), shield / air shield depending on range, all-damage reduction from spells such as Petrify.
 --- Ranged attacks on targets inside a Mist Veil (H7_FOGSHROUD_H7T) are 0 (as damage/h7FogShroudPatch). Returns a multiplier from 0 to 1.
@@ -330,7 +330,7 @@ function L.rollDamage(server, attacker, target, attackBonus, pct, ranged)
 	local diff = attacker:getAttack(ranged or false) + (attackBonus or 0) - target:getDefense(ranged or false)
 	local factor
 	if diff > 0 then
-		factor = 1 + 0.05 * math.min(diff, 60)
+		factor = 1 + 0.05 * math.min(diff, 100)
 	else
 		factor = 1 - 0.025 * math.min(-diff, 28)
 	end

@@ -267,7 +267,7 @@ local function reductionFactor(target, ranged)
 end
 M.reductionFactor = reductionFactor
 
---- Normal attack damage: stack size x random damage x attack/defense modifier (+5% per point of higher attack, at most +300%; -2.5% per point of higher defense, at most -70%) x pct% x target reduction (see above).
+--- Normal attack damage: stack size x random damage x attack/defense modifier (+5% per point of higher attack, at most +500%; -2.5% per point of higher defense, at most -70%) x pct% x target reduction (see above).
 --- Luck, Morale and other attack bonuses are not counted. Ranged on targets in a Mist Veil is 0 (returns 0, callers treat it as "cannot hit").
 function M.attackDamage(server, attacker, target, pct, ranged)
 	local red = reductionFactor(target, ranged)
@@ -276,7 +276,7 @@ function M.attackDamage(server, attacker, target, pct, ranged)
 	local diff = attacker:getAttack(ranged) - target:getDefense(ranged)
 	local factor
 	if diff > 0 then
-		factor = 1 + 0.05 * math.min(diff, 60)
+		factor = 1 + 0.05 * math.min(diff, 100)
 	else
 		factor = 1 - 0.025 * math.min(-diff, 28)
 	end

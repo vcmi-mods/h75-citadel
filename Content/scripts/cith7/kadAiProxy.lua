@@ -99,7 +99,7 @@ function P.attackEstimate(attacker, target, pct, ranged)
 	local hi = math.max(lo, attacker:getMaxDamage(ranged))
 	local diff = attacker:getAttack(ranged) - target:getDefense(ranged)
 	local f
-	if diff > 0 then f = 1 + 0.05 * math.min(diff, 60) else f = 1 - 0.025 * math.min(-diff, 28) end
+	if diff > 0 then f = 1 + 0.05 * math.min(diff, 100) else f = 1 - 0.025 * math.min(-diff, 28) end
 	return attacker:getCount() * (lo + hi) / 2 * f * (pct or 100) / 100
 end
 
