@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.1.2",
+	"version": "0.1.3",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/h75-citadel",
 	"modType": "Town",
@@ -33,6 +33,13 @@
 			"Scripted attacks count an attack and defence difference of up to 100 points, up from 60, like normal attacks",
 			"The computer's damage estimates follow the engine's higher limit on the attack and defence difference",
 			"Images use 256-colour palettes, so the download is much smaller; the game looks the same"
+		],
+		"0.1.3": [
+			"New walking animations for the Saurians, made from the models' own movement",
+			"Joins between animations of several creatures cleaned up, including Iron Ridge and the Ancient Troglodon",
+			"Creature cards now say what the once per battle abilities and each poison do",
+			"Skill texts say when creatures are resurrected and when they are not",
+			"The wiki page matches the current rules, in English and Chinese"
 		]
 	},
 	"softDepends": [

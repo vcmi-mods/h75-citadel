@@ -75,7 +75,7 @@
 			}
 		},
 		"basic": {
-			"description": "{Basic Reptilian Molt}\n\nFor the first 3 rounds, at the start of the next round each stack regains 10% of what it lost, resurrecting fallen creatures (not undead, constructs, war machines or summoned stacks).\n{#C5FFA5|Renewal of Forces}: single-hex units get +1 base damage for the first 3 rounds, and +2 until the end of the next round after acting twice in one round.\n\n {#F800F8|Combo effects} \n {#D7D7D7|First Aid}: Reptilian Molt restores 5% more.\n {#D7D7D7|Swamp Venom}: Swamp Venom damage +10%.\n {#002366|Reptilian Hydra}: Reptilian Hydras get +2 Attack and Defense.\n {#FFE4B9|Vial of Lifeblood}: Reptilian Molt restores 5% more.",
+			"description": "{Basic Reptilian Molt}\n\nFor the first 3 rounds, at the start of the next round each stack regains 10% of what it lost, resurrecting fallen creatures (not undead, constructs, war machines or summoned stacks).\n{#C5FFA5|Renewal of Forces}: single-hex units get +1 base damage for the first 3 rounds, and +3 in total until the end of the next round after acting twice in one round.\n\n {#F800F8|Combo effects} \n {#D7D7D7|First Aid}: Reptilian Molt restores 5% more.\n {#D7D7D7|Swamp Venom}: Swamp Venom damage +10%.\n {#002366|Reptilian Hydra}: Reptilian Hydras get +2 Attack and Defense.\n {#FFE4B9|Vial of Lifeblood}: Reptilian Molt restores 5% more.",
 			"effects": {
 				"ratio": {
 					"type": "H75CIT_MOLTPCT_H75CT",
@@ -101,7 +101,7 @@
 			}
 		},
 		"advanced": {
-			"description": "{Advanced Reptilian Molt}\n\nFor the first 3 rounds, at the start of the next round each stack regains 15% of what it lost, resurrecting fallen creatures (not undead, constructs, war machines or summoned stacks).\n{#C5FFA5|Renewal of Forces}: single-hex units get +1 base damage for the first 3 rounds, and +2 until the end of the next round after acting twice in one round.\n{#C5FFA5|Ephemeral Luck}: +2 Luck in the first round.\n\n {#F800F8|Combo effects} \n {#D7D7D7|First Aid}: Reptilian Molt restores 5% more.\n {#D7D7D7|Swamp Venom}: Swamp Venom damage +10%.\n {#002366|Reptilian Hydra}: Reptilian Hydras get +2 Attack and Defense.\n {#FFE4B9|Vial of Lifeblood}: Reptilian Molt restores 5% more.",
+			"description": "{Advanced Reptilian Molt}\n\nFor the first 3 rounds, at the start of the next round each stack regains 15% of what it lost, resurrecting fallen creatures (not undead, constructs, war machines or summoned stacks).\n{#C5FFA5|Renewal of Forces}: single-hex units get +1 base damage for the first 3 rounds, and +3 in total until the end of the next round after acting twice in one round.\n{#C5FFA5|Ephemeral Luck}: +2 Luck in the first round.\n\n {#F800F8|Combo effects} \n {#D7D7D7|First Aid}: Reptilian Molt restores 5% more.\n {#D7D7D7|Swamp Venom}: Swamp Venom damage +10%.\n {#002366|Reptilian Hydra}: Reptilian Hydras get +2 Attack and Defense.\n {#FFE4B9|Vial of Lifeblood}: Reptilian Molt restores 5% more.",
 			"effects": {
 				"ratio": {
 					"type": "H75CIT_MOLTPCT_H75CT",
@@ -128,7 +128,7 @@
 			}
 		},
 		"expert": {
-			"description": "{Expert Reptilian Molt}\n\nFor the first 3 rounds, at the start of the next round each stack regains 20% of what it lost, resurrecting fallen creatures (not undead, constructs, war machines or summoned stacks).\n{#C5FFA5|Renewal of Forces}: single-hex units get +1 base damage for the first 3 rounds, and +2 until the end of the next round after acting twice in one round.\n{#C5FFA5|Ephemeral Luck}: +2 Luck in the first round.\n{#C5FFA5|Ouroboros}: once the molt is over, a stack that acts twice in one round regains 10% of what it lost in this battle.\n\n {#F800F8|Combo effects} \n {#D7D7D7|First Aid}: Reptilian Molt restores 5% more.\n {#D7D7D7|Swamp Venom}: Swamp Venom damage +10%.\n {#002366|Reptilian Hydra}: Reptilian Hydras get +2 Attack and Defense.\n {#FFE4B9|Vial of Lifeblood}: Reptilian Molt restores 5% more.",
+			"description": "{Expert Reptilian Molt}\n\nFor the first 3 rounds, at the start of the next round each stack regains 20% of what it lost, resurrecting fallen creatures (not undead, constructs, war machines or summoned stacks).\n{#C5FFA5|Renewal of Forces}: single-hex units get +1 base damage for the first 3 rounds, and +3 in total until the end of the next round after acting twice in one round.\n{#C5FFA5|Ephemeral Luck}: +2 Luck in the first round.\n{#C5FFA5|Ouroboros}: once the molt is over, a stack that acts twice in one round regains 10% of what it lost in this battle.\n\n {#F800F8|Combo effects} \n {#D7D7D7|First Aid}: Reptilian Molt restores 5% more.\n {#D7D7D7|Swamp Venom}: Swamp Venom damage +10%.\n {#002366|Reptilian Hydra}: Reptilian Hydras get +2 Attack and Defense.\n {#FFE4B9|Vial of Lifeblood}: Reptilian Molt restores 5% more.",
 			"effects": {
 				"ratio": {
 					"type": "H75CIT_MOLTPCT_H75CT",
@@ -302,7 +302,7 @@
 			}
 		},
 		"expert": {
-			"description": "{Expert Swamp Venom}\n\nSwamp Venom deals 5 + 3 × hero level Air damage to a living target at the start of each round for 2 rounds.\n{#C5FFA5|Toxic Skin}: the first time each stack is attacked in melee in a battle, it poisons the attacker.\n{#C5FFA5|Toxic Projectile}: shooters and war machines have a 30% chance to poison their target.\n{#C5FFA5|Swamp Creatures}: all units have a 20% chance to poison their target.\n{#C5FFA5|Toxin Explosion}: the hero can detonate the poisons on enemy units.\n{#C5FFA5|Master of Poisons}: from hero level 20, each enemy infected with Swamp Venom at the start of a round gives the army +1 Attack, up to +5.\n\n {#F800F8|Combo effects} \n {#D7D7D7|Reptilian Molt}: Swamp Venom damage +10%.\n {#D7D7D7|Air Magic}: hero Spell Power +1.\n {#002366|Enraged Terradon}: Enraged Terradons get +2 Attack and Defense.\n {#FFE4B9|Scales of the Greater Basilisk}: Swamp Venom damage +20%.",
+			"description": "{Expert Swamp Venom}\n\nA poisoned living target takes 5 + 3 × hero level damage at the start of each round for 2 rounds. Enemies are poisoned by:\n{#C5FFA5|Toxic Skin}: the first melee attack each stack suffers in a battle.\n{#C5FFA5|Toxic Projectile}: shots, 30% chance.\n{#C5FFA5|Swamp Creatures}: any attack, 20% chance.\n\n{#C5FFA5|Toxin Explosion}: the hero can detonate the poisons on enemy units.\n{#C5FFA5|Master of Poisons}: from hero level 20, the army gets +1 Attack per enemy with Swamp Venom, up to +5.\n\nThe Citadel has 8 poisons: Swamp, Volatile, Revitalizing, Electrostatic, Debilitating, Weakening, Fear and Corrosive. See the creatures' abilities.\n\n {#F800F8|Combo effects} \n {#D7D7D7|Reptilian Molt}: Swamp Venom damage +10%.\n {#D7D7D7|Air Magic}: hero Spell Power +1.\n {#002366|Enraged Terradon}: Enraged Terradons get +2 Attack and Defense.\n {#FFE4B9|Scales of the Greater Basilisk}: Swamp Venom damage +20%.",
 			"effects": {
 				"level": {
 					"type": "H75CIT_LEVEL_H75CT",
