@@ -15,28 +15,6 @@
    ]
   },
   {
-   "group": 20,
-   "frames": [
-    "moveStart_01.png",
-    "moveStart_02.png",
-    "moveStart_03.png",
-    "moveStart_04.png",
-    "moveStart_05.png",
-    "moveStart_06.png"
-   ]
-  },
-  {
-   "group": 21,
-   "frames": [
-    "moveEnd_01.png",
-    "moveEnd_02.png",
-    "moveEnd_03.png",
-    "moveEnd_04.png",
-    "moveEnd_05.png",
-    "moveEnd_06.png"
-   ]
-  },
-  {
    "group": 2,
    "frames": [
     "stand_01.png",

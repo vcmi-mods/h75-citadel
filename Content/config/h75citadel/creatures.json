@@ -1751,7 +1751,7 @@
 					"turns": 3
 				},
 				"icon": "h75/abilities/h75CitFear",
-				"description": "{Toxic Scale}\nLiving melee attackers get Morale -1 for 3 rounds."
+				"description": "{Toxic Scale}\nLiving melee attackers get Poison of Fear: Morale -1, 3 rounds."
 			}
 		},
 		"graphics": {
@@ -1992,7 +1992,7 @@
 					"turns": 2
 				},
 				"icon": "h75/abilities/h75CitVolatile",
-				"description": "{Venomous Breath}\n3-4×count damage for 2 rounds; spreads to adjacent allies"
+				"description": "{Venomous Breath}\nVolatile Poison: 3-4×count damage for 2 rounds; spreads to adjacent allies"
 			},
 			"h75CitSupport": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2238,7 +2238,7 @@
 					"turns": 2
 				},
 				"icon": "h75/abilities/h75CitVolatile",
-				"description": "{Venomous Breath}\n3-4×count damage for 2 rounds; spreads to adjacent allies"
+				"description": "{Venomous Breath}\nVolatile Poison: 3-4×count damage for 2 rounds; spreads to adjacent allies"
 			},
 			"h75CitSupport": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2255,7 +2255,7 @@
 				"subtype": "h75CitAbParalyze",
 				"val": 0,
 				"icon": "h75/abilities/h75CitAbParalyze",
-				"description": "{Paralytic Poison}\nOnce per battle; see the cast panel"
+				"description": "{Paralytic Poison}\nOnce per battle:\nenemies with Volatile Poison cannot act or retaliate"
 			},
 			"casts_h75CitAbParalyze": {
 				"type": "CASTS",
@@ -2515,7 +2515,7 @@
 				"subtype": "h75CitAbRequest",
 				"val": 0,
 				"icon": "h75/abilities/h75CitAbRequest",
-				"description": "{Wind Dragon's Boon}\nOnce per battle; see the cast panel"
+				"description": "{Wind Dragon's Boon}\nOnce per battle:\nyour strongest ally auto-shoots at 50% when it does not attack"
 			},
 			"casts_h75CitAbRequest": {
 				"type": "CASTS",
@@ -2530,7 +2530,7 @@
 				"subtype": "h75CitAbCare",
 				"val": 0,
 				"icon": "h75/abilities/h75CitAbCare",
-				"description": "{Wind Dragon's Care}\n3 times per battle; see the cast panel"
+				"description": "{Wind Dragon's Care}\n3 times per battle:\nheals the most wounded ally (no resurrection)"
 			},
 			"casts_h75CitAbCare": {
 				"type": "CASTS",
@@ -2779,7 +2779,7 @@
 				"subtype": "h75CitAbRequest",
 				"val": 0,
 				"icon": "h75/abilities/h75CitAbRequest",
-				"description": "{Wind Dragon's Boon}\nOnce per battle; see the cast panel"
+				"description": "{Wind Dragon's Boon}\nOnce per battle:\nyour strongest ally auto-shoots at 50% when it does not attack"
 			},
 			"casts_h75CitAbRequest": {
 				"type": "CASTS",
@@ -2794,7 +2794,7 @@
 				"subtype": "h75CitAbCare",
 				"val": 0,
 				"icon": "h75/abilities/h75CitAbCare",
-				"description": "{Wind Dragon's Care}\n3 times per battle; see the cast panel"
+				"description": "{Wind Dragon's Care}\n3 times per battle:\nheals the most wounded ally (no resurrection)"
 			},
 			"casts_h75CitAbCare": {
 				"type": "CASTS",
@@ -4229,7 +4229,7 @@
 					"max": 18
 				},
 				"icon": "h75/abilities/h75CitDisperse",
-				"description": "{Dispersed Poison}\nAfter its turn: 15-18×count to adjacent enemies, living -30% Att/Def"
+				"description": "{Dispersed Poison}\nAfter its turn: 15-18×count to adjacent enemies; the living get Corrosive Poison: -30% Att/Def"
 			}
 		},
 		"graphics": {
@@ -4489,14 +4489,14 @@
 					"max": 18
 				},
 				"icon": "h75/abilities/h75CitDisperse",
-				"description": "{Dispersed Poison}\nAfter its turn: 15-18×count to adjacent enemies, living -30% Att/Def"
+				"description": "{Dispersed Poison}\nAfter its turn: 15-18×count to adjacent enemies; the living get Corrosive Poison: -30% Att/Def"
 			},
 			"cast_h75CitAbTornado": {
 				"type": "SPELLCASTER",
 				"subtype": "h75CitAbTornado",
 				"val": 0,
 				"icon": "h75/abilities/h75CitAbTornado",
-				"description": "{Tornado}\nOnce per battle; see the cast panel"
+				"description": "{Tornado}\nOnce per battle:\ndamages the densest enemy group and the ring around it"
 			},
 			"casts_h75CitAbTornado": {
 				"type": "CASTS",
@@ -5039,7 +5039,7 @@
 				"subtype": "h75CitAbVibrate",
 				"val": 0,
 				"icon": "h75/abilities/h75CitAbVibrate",
-				"description": "{Poisonous Vibration}\nOnce per battle; see the cast panel"
+				"description": "{Poisonous Vibration}\nOnce per battle:\ndamages all enemies, once more per kind of poison on them"
 			},
 			"casts_h75CitAbVibrate": {
 				"type": "CASTS",
