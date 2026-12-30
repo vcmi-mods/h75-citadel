@@ -43,7 +43,7 @@
 					"turns": 3
 				},
 				"icon": "h75/abilities/h75CitReptile",
-				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+				"description": "{Reptile}\nImmune to poison. Reduces damage from attacks by 5% for the first 3 rounds."
 			},
 			"poisonImmunity": {
 				"type": "SPELL_IMMUNITY",
@@ -195,7 +195,7 @@
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
 					"stacking": "h75CitIronRidgeExpChargeImmunity",
-					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage"
+					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage."
 				},
 				"values": [
 					false,
@@ -254,7 +254,7 @@
 					"turns": 3
 				},
 				"icon": "h75/abilities/h75CitReptile",
-				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+				"description": "{Reptile}\nImmune to poison. Reduces damage from attacks by 5% for the first 3 rounds."
 			},
 			"poisonImmunity": {
 				"type": "SPELL_IMMUNITY",
@@ -406,7 +406,7 @@
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
 					"stacking": "h75CitSteelRidgeExpChargeImmunity",
-					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage"
+					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage."
 				},
 				"values": [
 					false,
@@ -425,7 +425,7 @@
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
 					"stacking": "h75CitSteelRidgeExpAdditionalRetaliation",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -487,7 +487,7 @@
 					"turns": 3
 				},
 				"icon": "h75/abilities/h75CitReptile",
-				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+				"description": "{Reptile}\nImmune to poison. Reduces damage from attacks by 5% for the first 3 rounds."
 			},
 			"poisonImmunity": {
 				"type": "SPELL_IMMUNITY",
@@ -665,7 +665,7 @@
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
 					"stacking": "h75CitFetishExpNoWallPenalty",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -684,7 +684,7 @@
 				"bonus": {
 					"type": "SHOTS",
 					"stacking": "h75CitFetishExpShots",
-					"description": "{Ammunition}\nMore shots"
+					"description": "{Ammunition}\nHas more shots."
 				},
 				"values": [
 					0,
@@ -743,7 +743,7 @@
 					"turns": 3
 				},
 				"icon": "h75/abilities/h75CitReptile",
-				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+				"description": "{Reptile}\nImmune to poison. Reduces damage from attacks by 5% for the first 3 rounds."
 			},
 			"poisonImmunity": {
 				"type": "SPELL_IMMUNITY",
@@ -768,7 +768,7 @@
 					"turns": 2
 				},
 				"icon": "h75/abilities/h75CitStatic",
-				"description": "{Electrostatic Poison}\nLiving targets hit get Speed -2 for 2 rounds."
+				"description": "{Electrostatic Poison}\nAttacks reduce the Speed of living targets by 2 for 2 rounds."
 			}
 		},
 		"shots": 19,
@@ -932,7 +932,7 @@
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
 					"stacking": "h75CitIdolaterExpNoWallPenalty",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -951,7 +951,7 @@
 				"bonus": {
 					"type": "SHOTS",
 					"stacking": "h75CitIdolaterExpShots",
-					"description": "{Ammunition}\nMore shots"
+					"description": "{Ammunition}\nHas more shots."
 				},
 				"values": [
 					0,
@@ -970,7 +970,7 @@
 				"bonus": {
 					"type": "NO_MELEE_PENALTY",
 					"stacking": "h75CitIdolaterExpNoMeleePenalty",
-					"description": "{Melee Training}\nNo damage loss in melee"
+					"description": "{Melee Training}\nThis ranged unit deals full damage in melee."
 				},
 				"values": [
 					false,
@@ -1032,7 +1032,7 @@
 					"turns": 3
 				},
 				"icon": "h75/abilities/h75CitReptile",
-				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+				"description": "{Reptile}\nImmune to poison. Reduces damage from attacks by 5% for the first 3 rounds."
 			},
 			"poisonImmunity": {
 				"type": "SPELL_IMMUNITY",
@@ -1193,7 +1193,7 @@
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
 					"stacking": "h75CitDragonFlyExpAdditionalRetaliation",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -1251,7 +1251,7 @@
 					"turns": 3
 				},
 				"icon": "h75/abilities/h75CitReptile",
-				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+				"description": "{Reptile}\nImmune to poison. Reduces damage from attacks by 5% for the first 3 rounds."
 			},
 			"poisonImmunity": {
 				"type": "SPELL_IMMUNITY",
@@ -1283,7 +1283,7 @@
 					"turns": 4
 				},
 				"icon": "h75/abilities/h75CitBrittle",
-				"description": "{Weakening Poison}\nFirst living target hit gets maximum health -20% for 4 rounds."
+				"description": "{Weakening Poison}\nThe first living target it hits loses 20% of its maximum health for 4 rounds."
 			}
 		},
 		"graphics": {
@@ -1424,7 +1424,7 @@
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
 					"stacking": "h75CitDragonSerpentExpAdditionalRetaliation",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -1443,7 +1443,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h75CitDragonSerpentExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -1504,7 +1504,7 @@
 					"turns": 3
 				},
 				"icon": "h75/abilities/h75CitReptile",
-				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+				"description": "{Reptile}\nImmune to poison. Reduces damage from attacks by 5% for the first 3 rounds."
 			},
 			"poisonImmunity": {
 				"type": "SPELL_IMMUNITY",
@@ -1521,7 +1521,7 @@
 					"max": 2
 				},
 				"icon": "h75/abilities/h75CitShake",
-				"description": "{Shake}\nAfter its first move each round: adjacent enemies take 2×count Air damage."
+				"description": "{Shake}\nAfter its first move each round, deals 2 air damage per creature to adjacent enemies."
 			}
 		},
 		"graphics": {
@@ -1664,7 +1664,7 @@
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
 					"stacking": "h75CitSaurianExpAdditionalRetaliation",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -1722,7 +1722,7 @@
 					"turns": 3
 				},
 				"icon": "h75/abilities/h75CitReptile",
-				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+				"description": "{Reptile}\nImmune to poison. Reduces damage from attacks by 5% for the first 3 rounds."
 			},
 			"poisonImmunity": {
 				"type": "SPELL_IMMUNITY",
@@ -1739,7 +1739,7 @@
 					"max": 2
 				},
 				"icon": "h75/abilities/h75CitShake",
-				"description": "{Shake}\nAfter its first move each round: adjacent enemies take 2×count Air damage."
+				"description": "{Shake}\nAfter its first move each round, deals 2 air damage per creature to adjacent enemies."
 			},
 			"h75CitFear": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1751,7 +1751,7 @@
 					"turns": 3
 				},
 				"icon": "h75/abilities/h75CitFear",
-				"description": "{Toxic Scale}\nLiving melee attackers get Poison of Fear: Morale -1, 3 rounds."
+				"description": "{Toxic Scale}\nLiving melee attackers are poisoned and lose 1 morale for 3 rounds."
 			}
 		},
 		"graphics": {
@@ -1894,7 +1894,7 @@
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
 					"stacking": "h75CitWarriorSaurianExpAdditionalRetaliation",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -1913,7 +1913,7 @@
 				"bonus": {
 					"type": "MIND_IMMUNITY",
 					"stacking": "h75CitWarriorSaurianExpMindImmunity",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -1974,7 +1974,7 @@
 					"turns": 3
 				},
 				"icon": "h75/abilities/h75CitReptile",
-				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+				"description": "{Reptile}\nImmune to poison. Reduces damage from attacks by 5% for the first 3 rounds."
 			},
 			"poisonImmunity": {
 				"type": "SPELL_IMMUNITY",
@@ -1992,7 +1992,7 @@
 					"turns": 2
 				},
 				"icon": "h75/abilities/h75CitVolatile",
-				"description": "{Venomous Breath}\nVolatile Poison: 3-4×count damage for 2 rounds; spreads to adjacent allies"
+				"description": "{Venomous Breath}\nPoisons for 2 rounds, 3-4 damage per creature each. Spreads to adjacent units."
 			},
 			"h75CitSupport": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2002,7 +2002,7 @@
 					"kind": "support"
 				},
 				"icon": "h75/abilities/h75CitSupport",
-				"description": "{Military Support}\nAllied war machines deal +10% damage."
+				"description": "{Military Support}\nAllied war machines deal 10% extra damage."
 			}
 		},
 		"graphics": {
@@ -2143,7 +2143,7 @@
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
 					"stacking": "h75CitTroglodonExpChargeImmunity",
-					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage"
+					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage."
 				},
 				"values": [
 					false,
@@ -2162,7 +2162,7 @@
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
 					"stacking": "h75CitTroglodonExpAdditionalRetaliation",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -2220,7 +2220,7 @@
 					"turns": 3
 				},
 				"icon": "h75/abilities/h75CitReptile",
-				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+				"description": "{Reptile}\nImmune to poison. Reduces damage from attacks by 5% for the first 3 rounds."
 			},
 			"poisonImmunity": {
 				"type": "SPELL_IMMUNITY",
@@ -2238,7 +2238,7 @@
 					"turns": 2
 				},
 				"icon": "h75/abilities/h75CitVolatile",
-				"description": "{Venomous Breath}\nVolatile Poison: 3-4×count damage for 2 rounds; spreads to adjacent allies"
+				"description": "{Venomous Breath}\nPoisons for 2 rounds, 3-4 damage per creature each. Spreads to adjacent units."
 			},
 			"h75CitSupport": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2248,14 +2248,14 @@
 					"kind": "support"
 				},
 				"icon": "h75/abilities/h75CitSupport",
-				"description": "{Military Support}\nAllied war machines deal +10% damage."
+				"description": "{Military Support}\nAllied war machines deal 10% extra damage."
 			},
 			"cast_h75CitAbParalyze": {
 				"type": "SPELLCASTER",
 				"subtype": "h75CitAbParalyze",
 				"val": 0,
 				"icon": "h75/abilities/h75CitAbParalyze",
-				"description": "{Paralytic Poison}\nOnce per battle:\nenemies with Volatile Poison cannot act or retaliate"
+				"description": "{Paralytic Poison}\nOnce per battle, enemies with Volatile Poison cannot act or retaliate."
 			},
 			"casts_h75CitAbParalyze": {
 				"type": "CASTS",
@@ -2404,7 +2404,7 @@
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
 					"stacking": "h75CitAncientTroglodonExpChargeImmunity",
-					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage"
+					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage."
 				},
 				"values": [
 					false,
@@ -2423,7 +2423,7 @@
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
 					"stacking": "h75CitAncientTroglodonExpAdditionalRetaliation",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -2442,7 +2442,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h75CitAncientTroglodonExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -2503,7 +2503,7 @@
 					"turns": 3
 				},
 				"icon": "h75/abilities/h75CitReptile",
-				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+				"description": "{Reptile}\nImmune to poison. Reduces damage from attacks by 5% for the first 3 rounds."
 			},
 			"poisonImmunity": {
 				"type": "SPELL_IMMUNITY",
@@ -2515,7 +2515,7 @@
 				"subtype": "h75CitAbRequest",
 				"val": 0,
 				"icon": "h75/abilities/h75CitAbRequest",
-				"description": "{Wind Dragon's Boon}\nOnce per battle:\nyour strongest ally auto-shoots at 50% when it does not attack"
+				"description": "{Wind Dragon's Boon}\nOnce per battle, your strongest ally shoots at 50% damage whenever it does not attack."
 			},
 			"casts_h75CitAbRequest": {
 				"type": "CASTS",
@@ -2530,7 +2530,7 @@
 				"subtype": "h75CitAbCare",
 				"val": 0,
 				"icon": "h75/abilities/h75CitAbCare",
-				"description": "{Wind Dragon's Care}\n3 times per battle:\nheals the most wounded ally (no resurrection)"
+				"description": "{Wind Dragon's Care}\nHeals the most wounded ally 3 times per battle. Cannot resurrect."
 			},
 			"casts_h75CitAbCare": {
 				"type": "CASTS",
@@ -2550,7 +2550,7 @@
 					"hp": 7
 				},
 				"icon": "h75/abilities/h75CitCare",
-				"description": "{Wind Dragon's Care}\nSecret: hero Knowledge ≥10 gives +7 HP and heals all allies."
+				"description": "{Wind Dragon's Care}\nWith hero Knowledge 10 or more, gains +7 health and heals all allies."
 			}
 		},
 		"graphics": {
@@ -2690,7 +2690,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h75CitKroxigorExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -2709,7 +2709,7 @@
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
 					"stacking": "h75CitKroxigorExpAdditionalRetaliation",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -2767,7 +2767,7 @@
 					"turns": 3
 				},
 				"icon": "h75/abilities/h75CitReptile",
-				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+				"description": "{Reptile}\nImmune to poison. Reduces damage from attacks by 5% for the first 3 rounds."
 			},
 			"poisonImmunity": {
 				"type": "SPELL_IMMUNITY",
@@ -2779,7 +2779,7 @@
 				"subtype": "h75CitAbRequest",
 				"val": 0,
 				"icon": "h75/abilities/h75CitAbRequest",
-				"description": "{Wind Dragon's Boon}\nOnce per battle:\nyour strongest ally auto-shoots at 50% when it does not attack"
+				"description": "{Wind Dragon's Boon}\nOnce per battle, your strongest ally shoots at 50% damage whenever it does not attack."
 			},
 			"casts_h75CitAbRequest": {
 				"type": "CASTS",
@@ -2794,7 +2794,7 @@
 				"subtype": "h75CitAbCare",
 				"val": 0,
 				"icon": "h75/abilities/h75CitAbCare",
-				"description": "{Wind Dragon's Care}\n3 times per battle:\nheals the most wounded ally (no resurrection)"
+				"description": "{Wind Dragon's Care}\nHeals the most wounded ally 3 times per battle. Cannot resurrect."
 			},
 			"casts_h75CitAbCare": {
 				"type": "CASTS",
@@ -2814,7 +2814,7 @@
 					"hp": 7
 				},
 				"icon": "h75/abilities/h75CitCare",
-				"description": "{Wind Dragon's Care}\nSecret: hero Knowledge ≥10 gives +7 HP and heals all allies."
+				"description": "{Wind Dragon's Care}\nWith hero Knowledge 10 or more, gains +7 health and heals all allies."
 			},
 			"h75CitCarapace": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2824,7 +2824,7 @@
 					"kind": "carapace"
 				},
 				"icon": "h75/abilities/h75CitCarapace",
-				"description": "{Inflexible Carapace}\nAfter defending, until its next turn: damage taken and dealt -75%."
+				"description": "{Inflexible Carapace}\nAfter defending, reduces damage taken and dealt by 75% until its next turn."
 			}
 		},
 		"graphics": {
@@ -2964,7 +2964,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h75CitSacredKroxigorExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -2983,7 +2983,7 @@
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
 					"stacking": "h75CitSacredKroxigorExpAdditionalRetaliation",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -3002,7 +3002,7 @@
 				"bonus": {
 					"type": "MIND_IMMUNITY",
 					"stacking": "h75CitSacredKroxigorExpMindImmunity",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -3072,7 +3072,7 @@
 					"max": 50
 				},
 				"icon": "h75/abilities/h75CitShell",
-				"description": "{Reptilian Shell}\nDamage taken -10% per adjacent enemy stack, up to -50%."
+				"description": "{Reptilian Shell}\nEach adjacent enemy reduces damage taken by 10%, up to 50%."
 			},
 			"h75CitAura": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3085,7 +3085,7 @@
 					"base": 15
 				},
 				"icon": "h75/abilities/h75CitAura",
-				"description": "{Protective Aura}\nHero Defense ≥10: +10% health, bears 5% of damage to allies"
+				"description": "{Protective Aura}\nWith hero Defense 10 or more, +10% health and takes 5% of the damage dealt to allies."
 			},
 			"h75CitGuardian": {
 				"type": "H75CIT_GUARDIAN_H75CT",
@@ -3094,7 +3094,7 @@
 			"h75CitIndomitable": {
 				"type": "MIND_IMMUNITY",
 				"icon": "h75/abilities/h75CitIndomitable",
-				"description": "{Indomitable}\nImmune to mind spells; Morale never drops below 0."
+				"description": "{Indomitable}\nImmune to mind spells. Morale never drops below 0."
 			},
 			"h75CitIndomitableMorale": {
 				"type": "MORALE",
@@ -3266,7 +3266,7 @@
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
 					"stacking": "h75CitSarcosuchusExpNoWallPenalty",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -3285,7 +3285,7 @@
 				"bonus": {
 					"type": "SHOTS",
 					"stacking": "h75CitSarcosuchusExpShots",
-					"description": "{Ammunition}\nMore shots"
+					"description": "{Ammunition}\nHas more shots."
 				},
 				"values": [
 					0,
@@ -3352,7 +3352,7 @@
 					"max": 50
 				},
 				"icon": "h75/abilities/h75CitShell",
-				"description": "{Reptilian Shell}\nDamage taken -10% per adjacent enemy stack, up to -50%."
+				"description": "{Reptilian Shell}\nEach adjacent enemy reduces damage taken by 10%, up to 50%."
 			},
 			"h75CitAura": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3365,7 +3365,7 @@
 					"base": 15
 				},
 				"icon": "h75/abilities/h75CitAura",
-				"description": "{Protective Aura}\nHero Defense ≥10: +10% health, bears 5% of damage to allies"
+				"description": "{Protective Aura}\nWith hero Defense 10 or more, +10% health and takes 5% of the damage dealt to allies."
 			},
 			"h75CitGuardian": {
 				"type": "H75CIT_GUARDIAN_H75CT",
@@ -3374,7 +3374,7 @@
 			"h75CitIndomitable": {
 				"type": "MIND_IMMUNITY",
 				"icon": "h75/abilities/h75CitIndomitable",
-				"description": "{Indomitable}\nImmune to mind spells; Morale never drops below 0."
+				"description": "{Indomitable}\nImmune to mind spells. Morale never drops below 0."
 			},
 			"h75CitIndomitableMorale": {
 				"type": "MORALE",
@@ -3546,7 +3546,7 @@
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
 					"stacking": "h75CitDeinosuchusExpNoWallPenalty",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -3565,7 +3565,7 @@
 				"bonus": {
 					"type": "SHOTS",
 					"stacking": "h75CitDeinosuchusExpShots",
-					"description": "{Ammunition}\nMore shots"
+					"description": "{Ammunition}\nHas more shots."
 				},
 				"values": [
 					0,
@@ -3584,7 +3584,7 @@
 				"bonus": {
 					"type": "NO_MELEE_PENALTY",
 					"stacking": "h75CitDeinosuchusExpNoMeleePenalty",
-					"description": "{Melee Training}\nNo damage loss in melee"
+					"description": "{Melee Training}\nThis ranged unit deals full damage in melee."
 				},
 				"values": [
 					false,
@@ -3646,7 +3646,7 @@
 					"turns": 3
 				},
 				"icon": "h75/abilities/h75CitReptile",
-				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+				"description": "{Reptile}\nImmune to poison. Reduces damage from attacks by 5% for the first 3 rounds."
 			},
 			"poisonImmunity": {
 				"type": "SPELL_IMMUNITY",
@@ -3674,7 +3674,7 @@
 					"max": 15
 				},
 				"icon": "h75/abilities/h75CitTrample",
-				"description": "{Trampling}\nRuns over units: 15×count Air damage; not in sieges"
+				"description": "{Trampling}\nCrossed enemies take 15 air damage per creature. Cannot cross units in sieges."
 			}
 		},
 		"graphics": {
@@ -3815,7 +3815,7 @@
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
 					"stacking": "h75CitTyrantExpAdditionalRetaliation",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -3834,7 +3834,7 @@
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
 					"stacking": "h75CitTyrantExpChargeImmunity",
-					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage"
+					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage."
 				},
 				"values": [
 					false,
@@ -3854,7 +3854,7 @@
 					"type": "GENERAL_DAMAGE_REDUCTION",
 					"subtype": "damageTypeAll",
 					"stacking": "h75CitTyrantExpGeneralDamageReduction",
-					"description": "{Thick Hide}\nTakes less physical damage"
+					"description": "{Thick Hide}\nTakes less physical damage."
 				},
 				"values": [
 					0,
@@ -3914,7 +3914,7 @@
 					"turns": 3
 				},
 				"icon": "h75/abilities/h75CitReptile",
-				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+				"description": "{Reptile}\nImmune to poison. Reduces damage from attacks by 5% for the first 3 rounds."
 			},
 			"poisonImmunity": {
 				"type": "SPELL_IMMUNITY",
@@ -3942,7 +3942,7 @@
 					"max": 15
 				},
 				"icon": "h75/abilities/h75CitTrample",
-				"description": "{Trampling}\nRuns over units: 15×count Air damage; not in sieges"
+				"description": "{Trampling}\nCrossed enemies take 15 air damage per creature. Cannot cross units in sieges."
 			},
 			"piercingClaws": {
 				"type": "ENEMY_DEFENCE_REDUCTION",
@@ -4089,7 +4089,7 @@
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
 					"stacking": "h75CitPlatedTyrantExpAdditionalRetaliation",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -4108,7 +4108,7 @@
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
 					"stacking": "h75CitPlatedTyrantExpChargeImmunity",
-					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage"
+					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage."
 				},
 				"values": [
 					false,
@@ -4127,7 +4127,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h75CitPlatedTyrantExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -4147,7 +4147,7 @@
 					"type": "GENERAL_DAMAGE_REDUCTION",
 					"subtype": "damageTypeAll",
 					"stacking": "h75CitPlatedTyrantExpGeneralDamageReduction",
-					"description": "{Thick Hide}\nTakes less physical damage"
+					"description": "{Thick Hide}\nTakes less physical damage."
 				},
 				"values": [
 					0,
@@ -4209,7 +4209,7 @@
 					"turns": 3
 				},
 				"icon": "h75/abilities/h75CitReptile",
-				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+				"description": "{Reptile}\nImmune to poison. Reduces damage from attacks by 5% for the first 3 rounds."
 			},
 			"poisonImmunity": {
 				"type": "SPELL_IMMUNITY",
@@ -4229,7 +4229,7 @@
 					"max": 18
 				},
 				"icon": "h75/abilities/h75CitDisperse",
-				"description": "{Dispersed Poison}\nAfter its turn: 15-18×count to adjacent enemies; the living get Corrosive Poison: -30% Att/Def"
+				"description": "{Dispersed Poison}\nAfter acting, deals 15-18 per creature nearby. -30% Attack and Defense."
 			}
 		},
 		"graphics": {
@@ -4372,7 +4372,7 @@
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
 					"stacking": "h75CitTerradonExpAdditionalRetaliation",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -4391,7 +4391,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h75CitTerradonExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -4410,7 +4410,7 @@
 				"bonus": {
 					"type": "MIND_IMMUNITY",
 					"stacking": "h75CitTerradonExpMindImmunity",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -4469,7 +4469,7 @@
 					"turns": 3
 				},
 				"icon": "h75/abilities/h75CitReptile",
-				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+				"description": "{Reptile}\nImmune to poison. Reduces damage from attacks by 5% for the first 3 rounds."
 			},
 			"poisonImmunity": {
 				"type": "SPELL_IMMUNITY",
@@ -4489,14 +4489,14 @@
 					"max": 18
 				},
 				"icon": "h75/abilities/h75CitDisperse",
-				"description": "{Dispersed Poison}\nAfter its turn: 15-18×count to adjacent enemies; the living get Corrosive Poison: -30% Att/Def"
+				"description": "{Dispersed Poison}\nAfter acting, deals 15-18 per creature nearby. -30% Attack and Defense."
 			},
 			"cast_h75CitAbTornado": {
 				"type": "SPELLCASTER",
 				"subtype": "h75CitAbTornado",
 				"val": 0,
 				"icon": "h75/abilities/h75CitAbTornado",
-				"description": "{Tornado}\nOnce per battle:\ndamages the densest enemy group and the ring around it"
+				"description": "{Tornado}\nOnce per battle, damages the largest group of enemies and all around it."
 			},
 			"casts_h75CitAbTornado": {
 				"type": "CASTS",
@@ -4647,7 +4647,7 @@
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
 					"stacking": "h75CitEnragedTerradonExpAdditionalRetaliation",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -4666,7 +4666,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h75CitEnragedTerradonExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -4685,7 +4685,7 @@
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
 					"stacking": "h75CitEnragedTerradonExpBlocksRetaliation",
-					"description": "{No Retaliation}\nEnemies cannot retaliate"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -4704,7 +4704,7 @@
 				"bonus": {
 					"type": "MIND_IMMUNITY",
 					"stacking": "h75CitEnragedTerradonExpMindImmunity",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -4763,7 +4763,7 @@
 					"turns": 3
 				},
 				"icon": "h75/abilities/h75CitReptile",
-				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+				"description": "{Reptile}\nImmune to poison. Reduces damage from attacks by 5% for the first 3 rounds."
 			},
 			"poisonImmunity": {
 				"type": "SPELL_IMMUNITY",
@@ -4779,7 +4779,7 @@
 					"chance": 30
 				},
 				"icon": "h75/abilities/h75CitReflex",
-				"description": "{Feline Reflex}\n30% each round: immune to the first damage taken that round."
+				"description": "{Feline Reflex}\nEach round has a 30% chance to ignore the first damage it takes."
 			},
 			"h75CitProtect": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -4789,7 +4789,7 @@
 					"kind": "protect"
 				},
 				"icon": "h75/abilities/h75CitProtect",
-				"description": "{Protecting the Reptile}\nEnd of round 1: all allies heal 36×count"
+				"description": "{Protecting the Reptile}\nAt the end of the first round, heals all allies by 36 hit points per creature."
 			}
 		},
 		"graphics": {
@@ -4930,7 +4930,7 @@
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
 					"stacking": "h75CitSaurianCentaurExpAdditionalRetaliation",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -4949,7 +4949,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h75CitSaurianCentaurExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -5010,7 +5010,7 @@
 					"turns": 3
 				},
 				"icon": "h75/abilities/h75CitReptile",
-				"description": "{Reptile}\nImmune to poisons; attacks deal 5% less damage to it for 3 rounds."
+				"description": "{Reptile}\nImmune to poison. Reduces damage from attacks by 5% for the first 3 rounds."
 			},
 			"poisonImmunity": {
 				"type": "SPELL_IMMUNITY",
@@ -5028,7 +5028,7 @@
 					"turns": 2
 				},
 				"icon": "h75/abilities/h75CitRevital",
-				"description": "{Revitalizing Poison}\nLiving targets hit heal it 14-18×count per round, 2 rounds"
+				"description": "{Revitalizing Poison}\nPoisons living targets for 2 rounds, healing itself by 14-18 per creature each round."
 			},
 			"h75CitRevitalSrc": {
 				"type": "H75CIT_REVITAL_SRC_H75CT",
@@ -5039,7 +5039,7 @@
 				"subtype": "h75CitAbVibrate",
 				"val": 0,
 				"icon": "h75/abilities/h75CitAbVibrate",
-				"description": "{Poisonous Vibration}\nOnce per battle:\ndamages all enemies, once more per kind of poison on them"
+				"description": "{Poisonous Vibration}\nOnce per battle, damages all enemies, once more for each poison they suffer."
 			},
 			"casts_h75CitAbVibrate": {
 				"type": "CASTS",
@@ -5193,7 +5193,7 @@
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
 					"stacking": "h75CitReptilianHydraExpAdditionalRetaliation",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -5212,7 +5212,7 @@
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
 					"stacking": "h75CitReptilianHydraExpChargeImmunity",
-					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage"
+					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage."
 				},
 				"values": [
 					false,
@@ -5231,7 +5231,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h75CitReptilianHydraExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -5251,7 +5251,7 @@
 					"type": "GENERAL_DAMAGE_REDUCTION",
 					"subtype": "damageTypeAll",
 					"stacking": "h75CitReptilianHydraExpGeneralDamageReduction",
-					"description": "{Thick Hide}\nTakes less physical damage"
+					"description": "{Thick Hide}\nTakes less physical damage."
 				},
 				"values": [
 					0,

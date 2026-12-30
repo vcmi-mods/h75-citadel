@@ -55,7 +55,7 @@
 		"graphics": {
 			"icon": "cith7/abilities/h7AuraOfCleansing"
 		},
-		"description": "{Cleansing Aura}\nDefense +${val}; removes one harmful spell at the start of each round."
+		"description": "{Cleansing Aura}\nIncreases Defense by ${val} and removes one negative spell every round."
 	},
 	"H7_AURA_FIRE_H7T": {
 		"creatureNature": false,
@@ -69,14 +69,14 @@
 		"graphics": {
 			"icon": "cith7/abilities/h7HeartOfDarkness"
 		},
-		"description": "{Heart of Darkness}\nLight spell damage taken -${val}%."
+		"description": "{Heart of Darkness}\nReduces Light spell damage taken by ${val}%."
 	},
 	"H7_AURA_INSPIRE_H7T": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "cith7/abilities/h7InspiringPresence"
 		},
-		"description": "{Inspiration}\nMorale +${val}, Luck +${val}."
+		"description": "{Inspiration}\nIncreases morale by ${val} and luck by ${val}."
 	},
 	"H7_AURA_MARK_H7T": {
 		"hidden": true,
@@ -94,21 +94,21 @@
 		"graphics": {
 			"icon": "cith7/abilities/h7SHIELDING"
 		},
-		"description": "{Raise Shields}\nAttack damage taken -${val}%; an adjacent Legionnaire takes the same amount."
+		"description": "{Raise Shields}\nReduces damage from attacks by ${val}%. An adjacent Legionnaire takes as much."
 	},
 	"H7_AURA_SOULFIRE_H7T": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "cith7/abilities/h7Soulfire"
 		},
-		"description": "{Soulfire}\nMorale +1, Speed +${val} until the end of its next action."
+		"description": "{Soulfire}\nIncreases morale by 1 and Speed by ${val} until its next action ends."
 	},
 	"H7_AURA_TREANT_H7T": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "cith7/abilities/h7TreantSynergy"
 		},
-		"description": "{Treant Symbiosis}\nDefense +${val}."
+		"description": "{Treant Symbiosis}\nIncreases Defense by ${val}."
 	},
 	"H7_BLADES_H7T": {
 		"creatureNature": false,
@@ -131,7 +131,7 @@
 		"graphics": {
 			"icon": "cith7/abilities/h7ThrowingHammer"
 		},
-		"description": "{Throwing Hammer}\nThis shot: Attack +7, no range penalty."
+		"description": "{Throwing Hammer}\nThis shot has +7 Attack and no range penalty."
 	},
 	"H7_IMPLODE_ARMED_H7T": {
 		"creatureNature": false,
@@ -145,14 +145,14 @@
 		"graphics": {
 			"icon": "cith7/abilities/h7Incapacitated"
 		},
-		"description": "{Incapacitated}\nCannot act or retaliate until the end of its next action."
+		"description": "{Incapacitated}\nThis unit cannot act or retaliate until its next action ends."
 	},
 	"H7_INK_ARMED_H7T": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "cith7/abilities/h7InkSpray"
 		},
-		"description": "{Ink Spray}\nThis melee hits the target and the enemies beside it; inked units deal half damage."
+		"description": "{Ink Spray}\nThis attack also hits enemies beside the target. They deal half melee damage."
 	},
 	"H7_LEAF_ARMED_H7T": {
 		"creatureNature": false,
@@ -231,7 +231,7 @@
 		"graphics": {
 			"icon": "cith7/abilities/h7CripplingSting"
 		},
-		"description": "{Maiming Sting}\nThis melee deals half damage and draws no retaliation; the target cannot retaliate."
+		"description": "{Maiming Sting}\nThis attack deals half damage. No retaliation from either side."
 	},
 	"H7_VENOM_H7T": {
 		"creatureNature": false,
