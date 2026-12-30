@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.1.3",
+	"version": "0.1.4",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/h75-citadel",
 	"modType": "Town",
@@ -40,6 +40,12 @@
 			"Creature cards now say what the once per battle abilities and each poison do",
 			"Skill texts say when creatures are resurrected and when they are not",
 			"The wiki page matches the current rules, in English and Chinese"
+		],
+		"0.1.4": [
+			"The town hall's build screen is rearranged (thanks to Niewiem on Discord). Tavern, Fort, Mage Guild, Marketplace and Blacksmith can now be built in any order from the first day",
+			"Dwellings run from level 1 to 7 in order, and either/or buildings stand side by side with new arrows",
+			"The Watchtowers show up after the Blacksmith, and the Hydra Glade as soon as the Castle is built",
+			"Costs, requirements and effects of the buildings are unchanged"
 		]
 	},
 	"softDepends": [
