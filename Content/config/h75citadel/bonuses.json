@@ -77,7 +77,7 @@
 		"graphics": {
 			"icon": "h75/abilities/h75CitStatic"
 		},
-		"description": "{Electrostatic Poison}\nSpeed reduced, ${val} round(s) left.",
+		"description": "{Electrostatic Poison}\nReduces Speed for ${val} round(s).",
 		"hidden": true
 	},
 	"H75CIT_WEAKEN_H75CT": {
@@ -85,7 +85,7 @@
 		"graphics": {
 			"icon": "h75/abilities/h75CitWeaken"
 		},
-		"description": "{Debilitating Poison}\nDeals less damage, ${val} round(s) left.",
+		"description": "{Debilitating Poison}\nReduces damage dealt for ${val} round(s).",
 		"hidden": true
 	},
 	"H75CIT_BRITTLE_H75CT": {
@@ -93,7 +93,7 @@
 		"graphics": {
 			"icon": "h75/abilities/h75CitBrittle"
 		},
-		"description": "{Weakening Poison}\nMaximum health reduced, ${val} round(s) left.",
+		"description": "{Weakening Poison}\nReduces maximum health for ${val} round(s).",
 		"hidden": true
 	},
 	"H75CIT_FEAR_H75CT": {
@@ -101,7 +101,7 @@
 		"graphics": {
 			"icon": "h75/abilities/h75CitFear"
 		},
-		"description": "{Poison of Fear}\nMorale reduced, ${val} round(s) left.",
+		"description": "{Poison of Fear}\nReduces morale for ${val} round(s).",
 		"hidden": true
 	},
 	"H75CIT_CORRODE_H75CT": {
@@ -109,7 +109,7 @@
 		"graphics": {
 			"icon": "h75/abilities/h75CitCorrode"
 		},
-		"description": "{Corrosive Poison}\nAttack and Defense reduced, ${val} round(s) left.",
+		"description": "{Corrosive Poison}\nReduces Attack and Defense for ${val} round(s).",
 		"hidden": true
 	},
 	"H75CIT_VOLATILE_H75CT": {
@@ -117,7 +117,7 @@
 		"graphics": {
 			"icon": "h75/abilities/h75CitVolatile"
 		},
-		"description": "{Volatile Poison}\nTakes damage each round and spreads it to adjacent allies. ${val} round(s) left.",
+		"description": "{Volatile Poison}\nTakes damage every round and spreads it to adjacent allies for ${val} round(s).",
 		"hidden": true
 	},
 	"H75CIT_REVITAL_H75CT": {
@@ -125,7 +125,7 @@
 		"graphics": {
 			"icon": "h75/abilities/h75CitRevital"
 		},
-		"description": "{Revitalizing Poison}\nHeals the enemy Hydras each round. ${val} round(s) left.",
+		"description": "{Revitalizing Poison}\nHeals the enemy Hydras every round for ${val} round(s).",
 		"hidden": true
 	},
 	"H75CIT_REPTILE_H75CT": {
@@ -141,7 +141,7 @@
 		"graphics": {
 			"icon": "h75/abilities/h75CitAura"
 		},
-		"description": "{Protective Aura}\nDamage taken from attacks -${val}%, borne by the crocodiles."
+		"description": "{Protective Aura}\nReduces damage taken from attacks by ${val}%. The crocodiles take it instead."
 	},
 	"H75CIT_CARAPACE_H75CT": {
 		"creatureNature": false,
@@ -160,7 +160,7 @@
 		"graphics": {
 			"icon": "h75/abilities/h75CitSupport"
 		},
-		"description": "{Military Support}\nDamage +${val}%."
+		"description": "{Military Support}\nIncreases damage by ${val}%."
 	},
 	"H75CIT_GLADE_H75CT": {
 		"creatureNature": false,
@@ -171,7 +171,7 @@
 		"graphics": {
 			"icon": "h75/abilities/h75CitTotem"
 		},
-		"description": "{Protective Totem}\nDamage dealt +${val}% (first 3 rounds).",
+		"description": "{Protective Totem}\nDeals ${val}% extra damage for the first 3 rounds.",
 		"hidden": true
 	},
 	"H75CIT_JUNGLE_H75CT": {
@@ -179,7 +179,7 @@
 		"graphics": {
 			"icon": "h75/abilities/h75CitJungle"
 		},
-		"description": "{Thick Jungle}\nSpeed and Morale -${val}.",
+		"description": "{Thick Jungle}\nReduces Speed and morale by ${val}.",
 		"hidden": true
 	},
 	"H75CIT_MOLTTURNS_H75CT": {
@@ -223,14 +223,14 @@
 		"graphics": {
 			"icon": "h75/abilities/h75CitMolt"
 		},
-		"description": "{Molting}\nAt the start of each round regains ${val}% of what it lost in the last one."
+		"description": "{Molting}\nEach round heals ${val}% of the health it lost in the previous round."
 	},
 	"H75CIT_SWAMP_H75CT": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h75/abilities/h75CitSwamp"
 		},
-		"description": "{Swamp Venom}\nTakes Air damage at the start of each round, ${val} round(s) left.",
+		"description": "{Swamp Venom}\nTakes air damage every round for ${val} round(s).",
 		"hidden": true
 	},
 	"H75CIT_MASTER_H75CT": {
@@ -238,21 +238,21 @@
 		"graphics": {
 			"icon": "h75/abilities/h75CitMaster"
 		},
-		"description": "{Master of Poisons}\nAttack +${val}: +1 for each poisoned enemy."
+		"description": "{Master of Poisons}\nIncreases Attack by ${val}, 1 for each poisoned enemy."
 	},
 	"H75CIT_GLORY_H75CT": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h75/abilities/h75CitGlory"
 		},
-		"description": "{Warrior Glory}\n+${val} Attack and Defense in total."
+		"description": "{Warrior Glory}\nIncreases Attack and Defense by ${val} in total."
 	},
 	"H75CIT_SURVIVOR_H75CT": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h75/abilities/h75CitSurvivor"
 		},
-		"description": "{Survivalist}\nHealth +${val}% until the end of the next round.",
+		"description": "{Survivalist}\nIncreases health by ${val}% until the end of the next round.",
 		"hidden": true
 	},
 	"H75CIT_FIERCED_H75CT": {
@@ -268,14 +268,14 @@
 		"graphics": {
 			"icon": "h75/abilities/h75CitRenew"
 		},
-		"description": "{Renewal}\nRestores ${val} health at the start of each round."
+		"description": "{Renewal}\nHeals ${val} hit points every round."
 	},
 	"H75CIT_SECRET_H75CT": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h75/abilities/h75CitSecret"
 		},
-		"description": "{Secret Ability}\nThe hero meets the requirement: the secret ability is active."
+		"description": "{Secret Ability}\nThe hero meets the requirement. The secret ability is active."
 	},
 	"H75CIT_STATUS_H75CT": {
 		"creatureNature": false,

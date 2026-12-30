@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.1.4",
+	"version": "0.1.5",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/h75-citadel",
 	"modType": "Town",
@@ -46,6 +46,9 @@
 			"Dwellings run from level 1 to 7 in order, and either/or buildings stand side by side with new arrows",
 			"The Watchtowers show up after the Blacksmith, and the Hydra Glade as soon as the Castle is built",
 			"Costs, requirements and effects of the buildings are unchanged"
+		],
+		"0.1.5": [
+			"Creature abilities, hero specialties and skills are described in the style of the original game: short full sentences instead of notes and symbols. No rules or numbers changed"
 		]
 	},
 	"softDepends": [

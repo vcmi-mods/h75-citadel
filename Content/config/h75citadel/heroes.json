@@ -9,7 +9,7 @@
 			"specialty": {
 				"name": "Iron Ridges",
 				"tooltip": "Creature Bonus: Iron Ridges",
-				"description": "Increases the Attack and Defense skills of Iron Ridges and their upgrades by 10% for every level. Speed +1."
+				"description": "Increases the Speed of Iron Ridges and their upgrades by 1, and their Attack and Defense skills by 10% for every level attained."
 			}
 		},
 		"images": {
@@ -163,7 +163,7 @@
 			"specialty": {
 				"name": "Saurians",
 				"tooltip": "Creature Bonus: Saurians",
-				"description": "Increases the Attack and Defense skills of Saurians and their upgrades by 20% for every 4 levels attained. Speed +1."
+				"description": "Increases the Speed of Saurians and their upgrades by 1, and their Attack and Defense skills by 20% for every 4 levels attained."
 			}
 		},
 		"images": {
@@ -211,7 +211,7 @@
 			"specialty": {
 				"name": "Meganeuras",
 				"tooltip": "Creature Bonus: Meganeuras",
-				"description": "Increases the Attack and Defense skills of Meganeuras and their upgrades by 20% for every 3 levels attained. Speed +1."
+				"description": "Increases the Speed of Meganeuras and their upgrades by 1, and their Attack and Defense skills by 20% for every 3 levels attained."
 			}
 		},
 		"images": {
@@ -593,7 +593,7 @@
 			"specialty": {
 				"name": "+1 Crystal",
 				"tooltip": "Crystal Bonus: +1 per day",
-				"description": "Gives the kingdom an extra 1 crystal per day."
+				"description": "Adds 1 crystal to the kingdom each day."
 			}
 		},
 		"images": {
@@ -698,7 +698,7 @@
 			"specialty": {
 				"name": "+350 Gold",
 				"tooltip": "Gold Bonus: +350 per day",
-				"description": "Gives the kingdom an extra 350 gold per day."
+				"description": "Adds 350 gold to the kingdom each day."
 			}
 		},
 		"images": {
@@ -749,7 +749,7 @@
 			"specialty": {
 				"name": "Kroxigors",
 				"tooltip": "Creature Bonus: Kroxigors",
-				"description": "Increases the Attack and Defense skills of Kroxigors and their upgrades by 20% for every 6 levels attained. Speed +1."
+				"description": "Increases the Speed of Kroxigors and their upgrades by 1, and their Attack and Defense skills by 20% for every 6 levels attained."
 			}
 		},
 		"images": {
@@ -799,7 +799,7 @@
 			"specialty": {
 				"name": "Sarcosuchus",
 				"tooltip": "Creature Bonus: Sarcosuchus",
-				"description": "Increases the Attack and Defense skills of Sarcosuchus and their upgrades by 20% for every 6 levels attained. Speed +1."
+				"description": "Increases the Speed of Sarcosuchus and their upgrades by 1, and their Attack and Defense skills by 20% for every 6 levels attained."
 			}
 		},
 		"images": {
@@ -895,7 +895,7 @@
 			"specialty": {
 				"name": "Tyrant Lizards",
 				"tooltip": "Creature Bonus: Tyrant Lizards",
-				"description": "Increases the Attack and Defense skills of Tyrant Lizards and their upgrades by 20% for every 7 levels attained. Speed +1."
+				"description": "Increases the Speed of Tyrant Lizards and their upgrades by 1, and their Attack and Defense skills by 20% for every 7 levels attained."
 			}
 		},
 		"images": {
@@ -985,7 +985,7 @@
 			"specialty": {
 				"name": "Troglodons",
 				"tooltip": "Creature Bonus: Troglodons",
-				"description": "Increases the Attack and Defense skills of Troglodons and their upgrades by 20% for every 5 levels attained. Speed +1."
+				"description": "Increases the Speed of Troglodons and their upgrades by 1, and their Attack and Defense skills by 20% for every 5 levels attained."
 			}
 		},
 		"images": {
@@ -1076,7 +1076,7 @@
 			"specialty": {
 				"name": "Fetishes",
 				"tooltip": "Creature Bonus: Fetishes",
-				"description": "Increases the Attack and Defense skills of Fetishes and their upgrades by 20% for every 2 levels attained. Speed +1."
+				"description": "Increases the Speed of Fetishes and their upgrades by 1, and their Attack and Defense skills by 20% for every 2 levels attained."
 			}
 		},
 		"images": {
