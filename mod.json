@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.1.5",
+	"version": "0.1.6",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/h75-citadel",
 	"modType": "Town",
@@ -49,6 +49,9 @@
 		],
 		"0.1.5": [
 			"Creature abilities, hero specialties and skills are described in the style of the original game: short full sentences instead of notes and symbols. No rules or numbers changed"
+		],
+		"0.1.6": [
+			"The spell book shows the full damage of Toxin Explosion (30 was missing). The damage dealt has not changed"
 		]
 	},
 	"softDepends": [
