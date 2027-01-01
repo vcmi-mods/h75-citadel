@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.1.7",
+	"version": "0.1.8",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/h75-citadel",
 	"modType": "Town",
@@ -55,6 +55,9 @@
 		],
 		"0.1.7": [
 			"The town screen has richer colours instead of the washed-out grey look"
+		],
+		"0.1.8": [
+			"Softer town screen colours than in 0.1.7"
 		]
 	},
 	"softDepends": [
